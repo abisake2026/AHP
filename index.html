@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SYJIVAN – Redefining Technology for Generations</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c0c0c;
+  --bg2:#141414;
+  --bg3:#1a1a1a;
+  --bg4:#222;
+  --border:#2a2a2a;
+  --border2:#333;
+  --green:#b5f23d;
+  --green2:#c9ff5a;
+  --green-dim:rgba(181,242,61,0.12);
+  --green-dim2:rgba(181,242,61,0.06);
+  --white:#f5f5f5;
+  --white2:#a0a0a0;
+  --white3:#666;
+  --text:#e8e8e8;
+  --r:12px;
+  --r2:8px;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Geist',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:2px;}
+
+/* ── NAVBAR ── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:9000;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid transparent;transition:all .3s;}
+.nav.scrolled{background:rgba(12,12,12,.92);backdrop-filter:blur(20px);border-bottom-color:var(--border);}
+.nav-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.4px;}
+.nav-logo-dot{width:8px;height:8px;background:var(--green);border-radius:50%;}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;}
+.nav-links a{padding:7px 14px;font-size:14px;color:var(--white2);border-radius:var(--r2);transition:all .2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--white);background:var(--bg3);}
+.nav-right{display:flex;align-items:center;gap:10px;}
+.nav-btn{padding:9px 20px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:14px;font-weight:600;transition:all .2s;border:none;cursor:pointer;}
+.nav-btn:hover{background:var(--green2);transform:translateY(-1px);}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
+.hamburger span{width:22px;height:1.5px;background:var(--white2);border-radius:2px;transition:all .3s;}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+
+/* MOBILE MENU */
+.mob-menu{position:fixed;inset:0;z-index:8999;background:rgba(12,12,12,.98);backdrop-filter:blur(20px);display:none;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;transition:opacity .3s;}
+.mob-menu.open{display:flex;}
+.mob-menu.visible{opacity:1;}
+.mob-menu a{font-size:28px;font-weight:600;color:var(--white2);transition:color .2s;}
+.mob-menu a:hover{color:var(--green);}
+.mob-close{position:absolute;top:20px;right:24px;background:var(--bg3);border:1px solid var(--border);color:var(--white2);width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 48px 80px;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(181,242,61,.07) 0%,transparent 60%);pointer-events:none;}
+.hero-grid{display:none;}
+
+/* Stars canvas */
+#hero-stars{position:absolute;inset:0;pointer-events:none;z-index:0;width:100%!important;height:100%!important;}
+
+/* ── SOLAR SYSTEM ── */
+.hero{perspective:1200px;perspective-origin:50% 40%;}
+.solar-wrap{
+  position:absolute;top:55%;left:50%;
+  width:0;height:0;
+  pointer-events:none;z-index:0;
+  transform:translate(-50%,-50%) rotateX(68deg) rotateZ(-15deg);
+  transform-style:preserve-3d;
+}
+.sol-sun{position:absolute;border-radius:50%;top:55%;left:50%;transform:translate(-50%,-50%);z-index:1;pointer-events:none;}
+.sol-orbit{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.09);transform:translate(-50%,-50%);}
+.sol-belt{position:absolute;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px rgba(180,160,120,.1),0 0 0 5px rgba(180,160,120,.06),0 0 0 9px rgba(180,160,120,.03);}
+.sol-planet{position:absolute;border-radius:50%;transform:translate(-50%,-50%);}
+.saturn-ring{position:absolute;border-radius:50%;border:4px solid rgba(210,190,130,.4);transform:translate(-50%,-50%) rotateX(22deg);pointer-events:none;box-shadow:0 0 6px 1px rgba(210,190,130,.15);}
+@keyframes solGlow{0%,100%{opacity:.85}50%{opacity:1}}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--bg3);border:1px solid var(--border2);padding:6px 14px;border-radius:100px;font-size:13px;color:var(--white2);margin-bottom:32px;animation:fadeUp .7s .1s both;position:relative;z-index:1;}
+.hero-badge-dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+.hero h1{font-size:clamp(44px,7vw,88px);font-weight:800;line-height:1.0;letter-spacing:-2px;margin-bottom:24px;animation:fadeUp .7s .2s both;position:relative;z-index:1;}
+.hero-sub{font-size:clamp(15px,1.8vw,18px);color:var(--white2);line-height:1.65;max-width:540px;margin:0 auto 40px;animation:fadeUp .7s .3s both;position:relative;z-index:1;}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;animation:fadeUp .7s .4s both;position:relative;z-index:1;}
+.hero h1 span{color:var(--green);}
+.btn-primary{padding:12px 24px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:15px;font-weight:600;border:none;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px;}
+.btn-primary:hover{background:var(--green2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(181,242,61,.25);}
+.btn-secondary{padding:12px 24px;background:transparent;color:var(--white);border-radius:var(--r2);font-size:15px;font-weight:500;border:1px solid var(--border2);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px;}
+.btn-secondary:hover{border-color:var(--white3);background:var(--bg3);}
+/* corner face clusters */
+.corner-faces{position:absolute;display:flex;align-items:center;z-index:3;pointer-events:none;}
+.corner-faces.bl{bottom:36px;left:36px;}
+.corner-faces.tr{top:100px;right:36px;}
+.corner-faces .face{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.12);font-size:18px;display:flex;align-items:center;justify-content:center;margin-left:-10px;background:var(--bg3);box-shadow:0 4px 16px rgba(0,0,0,.4);transition:transform .2s;}
+.corner-faces .face:first-child{margin-left:0;}
+.corner-faces .face:hover{transform:translateY(-4px) scale(1.12);z-index:1;}
+.corner-faces-label{font-size:11px;color:var(--white3);margin-left:10px;white-space:nowrap;letter-spacing:.3px;}
+.hero-trust-text{font-size:13px;color:var(--white3);}
+.hero-trust-faces{display:flex;align-items:center;justify-content:center;gap:-4px;}
+.face{width:32px;height:32px;border-radius:50%;border:2px solid var(--bg);font-size:14px;display:flex;align-items:center;justify-content:center;margin-left:-8px;background:var(--bg3);}
+.face:first-child{margin-left:0;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── LOGO STRIP ── */
+.logo-strip{padding:24px 48px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;}
+.logo-track{display:flex;gap:0;animation:marquee 28s linear infinite;white-space:nowrap;}
+.logo-item{display:flex;align-items:center;gap:8px;padding:0 36px;font-size:13px;font-weight:600;color:var(--white3);letter-spacing:-.2px;white-space:nowrap;}
+.logo-item-dot{width:5px;height:5px;background:var(--border2);border-radius:50%;}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── SECTIONS ── */
+.section{padding:96px 48px;position:relative;}
+.section-label{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--green);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
+.section-label::before{content:'';width:16px;height:1px;background:var(--green);}
+.section-h2{font-size:clamp(32px,4vw,52px);font-weight:800;letter-spacing:-1.5px;line-height:1.08;margin-bottom:16px;}
+.section-h2 span{color:var(--green);}
+.section-desc{font-size:16px;color:var(--white2);line-height:1.65;max-width:520px;}
+.section-header{max-width:1200px;margin:0 auto 64px;}
+.container{max-width:1200px;margin:0 auto;}
+
+/* ── SERVICES ── */
+.services-bg{background:var(--bg);}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.svc-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:36px;position:relative;overflow:hidden;transition:border-color .3s;}
+.svc-card:hover{border-color:var(--border2);}
+.svc-card.wide{grid-column:span 2;}
+.svc-top{margin-bottom:24px;}
+.svc-tag{display:inline-block;padding:4px 10px;background:var(--green-dim);border:1px solid rgba(181,242,61,.2);border-radius:100px;font-size:11px;font-weight:600;color:var(--green);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
+.svc-title{font-size:24px;font-weight:700;letter-spacing:-.5px;margin-bottom:8px;}
+.svc-desc{font-size:14px;color:var(--white2);line-height:1.6;}
+.svc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
+.chip{padding:5px 12px;background:var(--bg3);border:1px solid var(--border);border-radius:100px;font-size:12px;color:var(--white2);}
+
+/* Animated widget inside service cards */
+.widget{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:16px;margin-top:20px;font-size:12px;}
+.widget-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
+.widget-title{font-size:11px;font-weight:600;color:var(--white2);letter-spacing:.5px;text-transform:uppercase;}
+.w-badge{padding:2px 8px;background:var(--green-dim);border:1px solid rgba(181,242,61,.2);border-radius:100px;font-size:10px;color:var(--green);font-weight:600;}
+.task-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:6px;margin-bottom:6px;transition:background .2s;}
+.task-item:hover{background:var(--bg4);}
+.task-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;}
+.task-dot.green{background:var(--green);}
+.task-dot.yellow{background:#f5c518;}
+.task-dot.red{background:#ff5555;}
+.task-dot.blue{background:#5599ff;}
+.task-name{font-size:12px;color:var(--white2);flex:1;}
+.task-time{font-size:11px;color:var(--white3);}
+.progress-bar{height:4px;background:var(--bg4);border-radius:2px;overflow:hidden;margin-top:4px;}
+.progress-fill{height:100%;background:var(--green);border-radius:2px;transition:width 1s ease;}
+/* Code widget */
+.code-block{background:#0d1117;border:1px solid var(--border);border-radius:var(--r2);padding:16px;font-family:'Geist Mono',monospace;font-size:11px;line-height:1.7;margin-top:20px;overflow:hidden;}
+.code-line{display:flex;gap:12px;}
+.ln{color:#444;user-select:none;min-width:20px;text-align:right;}
+.kw{color:#ff7b72;}
+.fn{color:#79c0ff;}
+.str{color:#a5d6ff;}
+.cm{color:#8b949e;}
+.var{color:#ffa657;}
+/* Chat widget */
+.chat-widget{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:16px;margin-top:20px;}
+.chat-msg{padding:10px 14px;border-radius:10px;font-size:12px;line-height:1.5;margin-bottom:8px;max-width:80%;}
+.chat-msg.ai{background:var(--bg4);color:var(--white2);}
+.chat-msg.user{background:var(--green-dim);border:1px solid rgba(181,242,61,.2);color:var(--white);margin-left:auto;}
+.chat-input{display:flex;align-items:center;gap:8px;background:var(--bg4);border:1px solid var(--border);border-radius:8px;padding:8px 12px;margin-top:12px;}
+.chat-input input{background:none;border:none;outline:none;font-size:12px;color:var(--white2);flex:1;font-family:'Geist',sans-serif;}
+.chat-send{width:24px;height:24px;background:var(--green);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#0c0c0c;cursor:pointer;flex-shrink:0;}
+/* Metric widget */
+.metric-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);}
+.metric-row:last-child{border-bottom:none;}
+.metric-label{font-size:12px;color:var(--white2);}
+.metric-val{font-size:13px;font-weight:700;color:var(--white);}
+.metric-badge{padding:2px 8px;border-radius:100px;font-size:10px;font-weight:600;}
+.metric-badge.up{background:rgba(181,242,61,.12);color:var(--green);}
+.metric-badge.neutral{background:rgba(255,255,255,.08);color:var(--white2);}
+
+/* ── STATS ── */
+.stats-section{background:var(--bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:72px 48px;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1200px;margin:0 auto;}
+.stat-item{
+  position:relative;overflow:hidden;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:40px 28px 32px;
+  text-align:center;
+  cursor:default;
+  transition:border-color .35s,transform .35s,box-shadow .35s;
+}
+.stat-item::before{
+  content:'';position:absolute;inset:0;border-radius:16px;
+  background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(181,242,61,.07),transparent 70%);
+  opacity:0;transition:opacity .35s;
+}
+.stat-item::after{
+  content:'';position:absolute;
+  top:-60%;left:-60%;width:220%;height:220%;
+  background:conic-gradient(from 0deg,transparent 60%,rgba(181,242,61,.12) 80%,transparent 100%);
+  animation:statSpin 6s linear infinite;
+  opacity:0;transition:opacity .35s;
+}
+.stat-item:hover{
+  border-color:rgba(181,242,61,.35);
+  transform:translateY(-6px);
+  box-shadow:0 20px 48px rgba(0,0,0,.35),0 0 0 1px rgba(181,242,61,.12);
+}
+.stat-item:hover::before{opacity:1;}
+.stat-item:hover::after{opacity:1;}
+@keyframes statSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+.stat-icon{
+  width:44px;height:44px;border-radius:12px;
+  background:var(--green-dim);border:1px solid rgba(181,242,61,.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;margin:0 auto 18px;
+  position:relative;z-index:1;
+  transition:transform .35s,box-shadow .35s;
+}
+.stat-item:hover .stat-icon{
+  transform:scale(1.12);
+  box-shadow:0 0 20px 4px rgba(181,242,61,.3);
+}
+.stat-num{
+  font-size:clamp(40px,4.5vw,58px);font-weight:800;
+  letter-spacing:-2px;color:var(--white);line-height:1;
+  position:relative;z-index:1;
+}
+.stat-num span{color:var(--green);}
+.stat-label{
+  font-size:13px;color:var(--white3);margin-top:8px;
+  letter-spacing:.3px;position:relative;z-index:1;
+}
+.stat-bar{
+  height:2px;border-radius:2px;
+  background:var(--border);
+  margin-top:20px;overflow:hidden;
+  position:relative;z-index:1;
+}
+.stat-bar-fill{
+  height:100%;border-radius:2px;
+  background:linear-gradient(90deg,var(--green),var(--green2));
+  width:0%;transition:width 1.4s cubic-bezier(.22,1,.36,1);
+  box-shadow:0 0 8px 2px rgba(181,242,61,.5);
+}
+
+/* ── PROCESS ── */
+.process-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:24px;position:relative;
+}
+/* connecting line between cards */
+.process-grid::before{
+  content:'';position:absolute;
+  top:52px;left:calc(12.5% + 20px);
+  right:calc(12.5% + 20px);
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(181,242,61,.3) 20%,rgba(181,242,61,.3) 80%,transparent);
+  z-index:0;
+}
+.process-step{
+  position:relative;z-index:1;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:32px 24px 28px;
+  text-align:center;
+  transition:border-color .4s,transform .4s,box-shadow .4s;
+  overflow:hidden;
+}
+.process-step::before{
+  content:'';position:absolute;inset:0;border-radius:16px;
+  background:radial-gradient(ellipse 100% 80% at 50% 0%,rgba(181,242,61,.06),transparent 65%);
+  opacity:0;transition:opacity .4s;
+}
+.process-step:hover{
+  border-color:rgba(181,242,61,.3);
+  transform:translateY(-8px);
+  box-shadow:0 24px 56px rgba(0,0,0,.4),0 0 0 1px rgba(181,242,61,.1);
+}
+.process-step:hover::before{opacity:1;}
+
+/* step number badge */
+.step-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:50%;
+  background:var(--green);color:#0c0c0c;
+  font-size:11px;font-weight:800;letter-spacing:.5px;
+  margin:0 auto 20px;
+  box-shadow:0 0 0 6px rgba(181,242,61,.12),0 0 0 12px rgba(181,242,61,.05);
+  transition:box-shadow .4s,transform .4s;
+  position:relative;z-index:1;
+}
+.process-step:hover .step-num{
+  box-shadow:0 0 0 8px rgba(181,242,61,.2),0 0 0 16px rgba(181,242,61,.08);
+  transform:scale(1.1);
+}
+/* pulse ring on hover */
+.step-num::after{
+  content:'';position:absolute;inset:-6px;border-radius:50%;
+  border:1px solid rgba(181,242,61,.4);
+  opacity:0;transform:scale(.8);
+  transition:opacity .4s,transform .4s;
+}
+.process-step:hover .step-num::after{opacity:1;transform:scale(1);}
+
+.step-icon{
+  font-size:32px;margin-bottom:16px;
+  display:block;
+  transition:transform .4s;
+  filter:drop-shadow(0 0 0px rgba(181,242,61,0));
+}
+.process-step:hover .step-icon{
+  transform:scale(1.18) translateY(-2px);
+  filter:drop-shadow(0 4px 12px rgba(181,242,61,.4));
+}
+.step-title{font-size:16px;font-weight:700;letter-spacing:-.3px;margin-bottom:10px;transition:color .3s;}
+.process-step:hover .step-title{color:var(--green);}
+.step-desc{font-size:13px;color:var(--white2);line-height:1.65;}
+
+/* staggered slide-up entrance */
+.process-step.rv{opacity:0;transform:translateY(32px);}
+.process-step.rv.in{opacity:1;transform:translateY(0);}
+.process-step:nth-child(1){transition-delay:.05s;}
+.process-step:nth-child(2){transition-delay:.15s;}
+.process-step:nth-child(3){transition-delay:.25s;}
+.process-step:nth-child(4){transition-delay:.35s;}
+
+/* ── CASE STUDIES ── */
+.cases-scroll{display:flex;gap:20px;overflow-x:auto;padding-bottom:16px;scrollbar-width:none;cursor:grab;}
+.cases-scroll::-webkit-scrollbar{display:none;}
+.cases-scroll:active{cursor:grabbing;}
+.case-card{flex-shrink:0;width:360px;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:32px;transition:border-color .3s;}
+.case-card:hover{border-color:var(--border2);}
+.case-quote{font-size:16px;font-weight:600;letter-spacing:-.3px;line-height:1.5;margin-bottom:24px;color:var(--white);}
+.case-impact{margin-bottom:24px;}
+.case-impact-label{font-size:11px;font-weight:600;color:var(--white3);letter-spacing:.5px;text-transform:uppercase;margin-bottom:12px;}
+.case-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.case-metric{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:10px 12px;}
+.case-metric-num{font-size:18px;font-weight:800;color:var(--green);letter-spacing:-.5px;}
+.case-metric-label{font-size:11px;color:var(--white3);margin-top:2px;}
+.case-client{display:flex;align-items:center;gap:10px;padding-top:16px;border-top:1px solid var(--border);}
+.case-avatar{width:36px;height:36px;border-radius:50%;background:var(--bg4);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--green);flex-shrink:0;}
+.case-client-name{font-size:13px;font-weight:600;color:var(--white);}
+.case-client-role{font-size:12px;color:var(--white3);}
+
+/* ── BENEFITS ── */
+.benefits-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.benefit{
+  position:relative;overflow:hidden;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:36px 28px 30px;
+  cursor:default;
+  transition:border-color .4s,box-shadow .4s,transform .4s;
+  transform-style:preserve-3d;
+}
+/* spotlight layer — follows mouse via JS */
+.benefit-spot{
+  position:absolute;inset:0;border-radius:18px;
+  background:radial-gradient(circle 180px at 50% 50%,rgba(181,242,61,.09),transparent 70%);
+  opacity:0;transition:opacity .3s;pointer-events:none;
+}
+.benefit:hover .benefit-spot{opacity:1;}
+.benefit:hover{
+  border-color:rgba(181,242,61,.28);
+  box-shadow:0 20px 52px rgba(0,0,0,.38),0 0 0 1px rgba(181,242,61,.08);
+}
+/* top accent line that slides in */
+.benefit::before{
+  content:'';position:absolute;top:0;left:50%;
+  width:0;height:2px;border-radius:0 0 2px 2px;
+  background:linear-gradient(90deg,transparent,var(--green),transparent);
+  transition:width .5s ease,left .5s ease;
+}
+.benefit:hover::before{width:60%;left:20%;}
+
+/* number watermark */
+.benefit-num{
+  position:absolute;top:16px;right:20px;
+  font-size:52px;font-weight:900;
+  color:rgba(181,242,61,.05);
+  line-height:1;letter-spacing:-2px;
+  pointer-events:none;
+  transition:color .4s;
+}
+.benefit:hover .benefit-num{color:rgba(181,242,61,.09);}
+
+.benefit-icon{
+  width:52px;height:52px;border-radius:14px;
+  background:var(--bg3);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;margin-bottom:20px;
+  transition:background .4s,border-color .4s,transform .4s,box-shadow .4s;
+  position:relative;z-index:1;
+}
+.benefit:hover .benefit-icon{
+  background:var(--green-dim);
+  border-color:rgba(181,242,61,.3);
+  transform:translateY(-3px) scale(1.08);
+  box-shadow:0 8px 24px rgba(181,242,61,.2);
+}
+.benefit-title{
+  font-size:16px;font-weight:700;letter-spacing:-.3px;
+  margin-bottom:10px;position:relative;z-index:1;
+  transition:color .3s;
+}
+.benefit:hover .benefit-title{color:var(--green);}
+.benefit-desc{
+  font-size:13px;color:var(--white2);line-height:1.68;
+  position:relative;z-index:1;
+}
+/* staggered entrance */
+.benefit{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease,border-color .4s,box-shadow .4s;}
+.benefit.in{opacity:1;transform:translateY(0);}
+.benefit:nth-child(1){transition-delay:.05s;}
+.benefit:nth-child(2){transition-delay:.13s;}
+.benefit:nth-child(3){transition-delay:.21s;}
+.benefit:nth-child(4){transition-delay:.29s;}
+.benefit:nth-child(5){transition-delay:.37s;}
+.benefit:nth-child(6){transition-delay:.45s;}
+
+/* ── PRICING ── */
+.pricing-toggle{display:inline-flex;background:var(--bg3);border:1px solid var(--border);border-radius:100px;padding:4px;gap:4px;margin-bottom:48px;}
+.ptoggle-btn{padding:8px 20px;border-radius:100px;font-size:14px;font-weight:500;cursor:pointer;border:none;background:transparent;color:var(--white2);transition:all .2s;}
+.ptoggle-btn.active{background:var(--white);color:#0c0c0c;font-weight:600;}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.price-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:32px;position:relative;transition:border-color .3s;}
+.price-card.popular{border-color:var(--green);background:var(--bg3);}
+.price-card:hover{border-color:var(--border2);}
+.price-card.popular:hover{border-color:var(--green2);}
+.popular-badge{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--green);color:#0c0c0c;font-size:11px;font-weight:700;padding:4px 14px;border-radius:0 0 var(--r2) var(--r2);letter-spacing:.5px;text-transform:uppercase;}
+.price-plan{font-size:13px;font-weight:600;color:var(--white2);letter-spacing:.5px;text-transform:uppercase;margin-bottom:12px;}
+.price-amount{font-size:42px;font-weight:800;letter-spacing:-1.5px;margin-bottom:6px;}
+.price-amount sub{font-size:16px;font-weight:500;color:var(--white2);letter-spacing:0;}
+.price-desc{font-size:13px;color:var(--white3);margin-bottom:28px;}
+.price-btn{width:100%;padding:11px;border-radius:var(--r2);font-size:14px;font-weight:600;cursor:pointer;border:1px solid var(--border);background:transparent;color:var(--white);transition:all .2s;margin-bottom:28px;}
+.price-btn:hover{background:var(--bg4);}
+.price-card.popular .price-btn{background:var(--green);color:#0c0c0c;border-color:transparent;}
+.price-card.popular .price-btn:hover{background:var(--green2);}
+.price-features{display:flex;flex-direction:column;gap:10px;}
+.price-feature{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--white2);}
+.price-feature::before{content:'✓';width:18px;height:18px;background:var(--green-dim);border:1px solid rgba(181,242,61,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--green);flex-shrink:0;line-height:18px;text-align:center;}
+
+/* ── TEAM CARDS ── */
+.team-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:28px;
+}
+.team-card{
+  position:relative;overflow:hidden;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:0;
+  opacity:0;transform:translateY(60px);
+}
+/* top gradient banner */
+.team-banner{
+  height:90px;position:relative;overflow:hidden;
+  border-radius:20px 20px 0 0;
+}
+.team-banner-bg{
+  position:absolute;inset:0;
+  background:linear-gradient(135deg,var(--bg3) 0%,rgba(181,242,61,.08) 100%);
+  transition:opacity .4s;
+}
+.team-card:hover .team-banner-bg{opacity:1.4;}
+/* animated shimmer on banner */
+.team-banner::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(105deg,transparent 40%,rgba(181,242,61,.12) 50%,transparent 60%);
+  transform:translateX(-100%);
+  transition:transform .7s ease;
+}
+.team-card:hover .team-banner::after{transform:translateX(100%);}
+
+.team-body{padding:0 28px 28px;}
+
+/* avatar — overlaps banner */
+.team-avatar{
+  width:72px;height:72px;border-radius:50%;
+  background:var(--bg3);
+  border:3px solid var(--bg2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;font-weight:800;color:var(--green);
+  margin-top:-36px;margin-bottom:14px;
+  position:relative;z-index:1;
+  box-shadow:0 0 0 1px var(--border),0 8px 24px rgba(0,0,0,.4);
+  transition:box-shadow .4s,transform .4s;
+}
+.team-card:hover .team-avatar{
+  box-shadow:0 0 0 2px rgba(181,242,61,.4),0 0 20px 4px rgba(181,242,61,.2),0 8px 24px rgba(0,0,0,.4);
+  transform:scale(1.06);
+}
+.team-name{font-size:18px;font-weight:700;letter-spacing:-.3px;margin-bottom:4px;transition:color .3s;}
+.team-card:hover .team-name{color:var(--green);}
+.team-role{
+  font-size:11px;font-weight:600;color:var(--green);
+  letter-spacing:.6px;text-transform:uppercase;
+  margin-bottom:14px;opacity:.8;
+}
+.team-bio{font-size:13px;color:var(--white2);line-height:1.68;margin-bottom:18px;}
+.team-chips{display:flex;flex-wrap:wrap;gap:6px;}
+.team-chip{
+  padding:4px 12px;
+  background:var(--bg3);border:1px solid var(--border);
+  border-radius:100px;font-size:11px;color:var(--white2);
+  transition:background .3s,border-color .3s,color .3s;
+}
+.team-card:hover .team-chip{
+  background:var(--green-dim);
+  border-color:rgba(181,242,61,.25);
+  color:var(--green);
+}
+/* bottom glow line */
+.team-card::after{
+  content:'';position:absolute;
+  bottom:0;left:50%;transform:translateX(-50%);
+  width:0;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,transparent,var(--green),transparent);
+  transition:width .5s ease;
+}
+.team-card:hover::after{width:70%;}
+
+/* ── TESTIMONIALS ── */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.testi-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:28px;transition:border-color .3s;}
+.testi-card:hover{border-color:var(--border2);}
+.testi-stars{display:flex;gap:3px;margin-bottom:16px;}
+.star{color:var(--green);font-size:13px;}
+.testi-quote{font-size:14px;color:var(--white2);line-height:1.65;margin-bottom:20px;}
+.testi-person{display:flex;align-items:center;gap:10px;}
+.testi-av{width:36px;height:36px;border-radius:50%;background:var(--bg3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--green);}
+.testi-name{font-size:13px;font-weight:600;color:var(--white);}
+.testi-role{font-size:12px;color:var(--white3);}
+
+/* ── FAQ ── */
+.faq-list{display:flex;flex-direction:column;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;max-width:760px;margin:0 auto;}
+.faq-item{background:var(--bg2);}
+.faq-q{width:100%;text-align:left;padding:22px 28px;font-size:15px;font-weight:600;color:var(--white);background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;transition:background .2s;letter-spacing:-.2px;}
+.faq-q:hover{background:var(--bg3);}
+.faq-icon{width:24px;height:24px;background:var(--bg4);border:1px solid var(--border2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--white2);flex-shrink:0;transition:all .3s;}
+.faq-item.open .faq-icon{background:var(--green-dim);border-color:rgba(181,242,61,.3);color:var(--green);}
+.faq-a{display:none;padding:0 28px 22px;font-size:14px;color:var(--white2);line-height:1.65;}
+.faq-item.open .faq-a{display:block;}
+
+/* ── CTA ── */
+.cta-section{padding:96px 48px;background:var(--bg2);border-top:1px solid var(--border);}
+.cta-box{max-width:760px;margin:0 auto;text-align:center;}
+.cta-h2{font-size:clamp(32px,4vw,52px);font-weight:800;letter-spacing:-1.5px;line-height:1.08;margin-bottom:20px;}
+.cta-desc{font-size:16px;color:var(--white2);line-height:1.65;margin-bottom:36px;}
+.cta-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;}
+
+/* ── CONTACT ── */
+.contact-section{background:var(--bg);}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start;}
+.contact-info{}
+.contact-item{display:flex;gap:14px;margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid var(--border);}
+.contact-item:last-child{border-bottom:none;}
+.ci-icon{width:38px;height:38px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;}
+.ci-label{font-size:11px;font-weight:600;color:var(--white3);letter-spacing:.5px;text-transform:uppercase;margin-bottom:3px;}
+.ci-val{font-size:14px;color:var(--white2);line-height:1.5;}
+.ci-val a{color:var(--green);}
+.contact-form{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:36px;}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
+.fg{display:flex;flex-direction:column;gap:6px;}
+.fg label{font-size:11px;font-weight:600;color:var(--white3);letter-spacing:.5px;text-transform:uppercase;}
+.fg input,.fg textarea,.fg select{background:var(--bg3);border:1px solid var(--border);color:var(--white);padding:11px 14px;border-radius:var(--r2);font-family:'Geist',sans-serif;font-size:14px;outline:none;transition:border-color .2s;resize:none;width:100%;}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--green);}
+.fg select option{background:var(--bg3);}
+.fg textarea{height:110px;}
+.form-submit{width:100%;padding:12px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:15px;font-weight:700;border:none;cursor:pointer;transition:all .2s;margin-top:4px;font-family:'Geist',sans-serif;}
+.form-submit:hover{background:var(--green2);}
+.form-ok{display:none;text-align:center;padding:12px;color:var(--green);font-size:13px;border:1px solid rgba(181,242,61,.2);border-radius:var(--r2);background:var(--green-dim);margin-top:10px;}
+
+/* ── FOOTER ── */
+footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px 32px;}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px;}
+.footer-brand-name{font-size:20px;font-weight:800;letter-spacing:-.5px;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.footer-brand-desc{font-size:13px;color:var(--white3);line-height:1.65;margin-bottom:20px;}
+.footer-newsletter{display:flex;gap:8px;}
+.footer-newsletter input{flex:1;padding:9px 14px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);font-size:13px;color:var(--white);outline:none;font-family:'Geist',sans-serif;}
+.footer-newsletter input:focus{border-color:var(--green);}
+.footer-newsletter button{padding:9px 16px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:13px;font-weight:600;border:none;cursor:pointer;white-space:nowrap;}
+.footer-col h4{font-size:12px;font-weight:700;color:var(--white);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-col ul li a{font-size:13px;color:var(--white3);transition:color .2s;}
+.footer-col ul li a:hover{color:var(--white);}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-top:1px solid var(--border);padding-top:24px;}
+.footer-copy{font-size:12px;color:var(--white3);}
+.footer-socials{display:flex;gap:8px;}
+.fsoc{width:32px;height:32px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--white3);transition:all .2s;text-decoration:none;}
+.fsoc:hover{border-color:var(--green);color:var(--green);}
+
+/* ── SCROLL TOP ── */
+.scr-top{position:fixed;bottom:28px;right:28px;width:40px;height:40px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);color:var(--white2);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;z-index:500;opacity:0;transform:translateY(10px);transition:all .3s;}
+.scr-top.show{opacity:1;transform:translateY(0);}
+.scr-top:hover{border-color:var(--green);color:var(--green);}
+
+/* ── FALLING STARS ── */
+.fstar-canvas{position:absolute;inset:0;pointer-events:none;z-index:2;}
+.fstar-glitter{position:absolute;border-radius:50%;pointer-events:none;z-index:3;animation:glitterFade .7s ease-out forwards;}
+@keyframes glitterFade{0%{opacity:1;transform:scale(1) translate(0,0)}100%{opacity:0;transform:scale(0) translate(var(--gx),var(--gy))}}
+
+/* ── REVEAL ── */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease;}
+.rv-l{opacity:0;transform:translateX(-24px);transition:opacity .6s ease,transform .6s ease;}
+.rv-r{opacity:0;transform:translateX(24px);transition:opacity .6s ease,transform .6s ease;}
+.rv.in,.rv-l.in,.rv-r.in{opacity:1;transform:none;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  .svc-grid{grid-template-columns:1fr;}.svc-card.wide{grid-column:span 1;}
+  .process-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-top{grid-template-columns:1fr 1fr;gap:32px;}
+}
+@media(max-width:900px){
+  .nav-links,.nav-btn{display:none;}
+  .hamburger{display:flex;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .stat-item{border-right:none;border-bottom:none;}
+  .benefits-grid{grid-template-columns:repeat(2,1fr);}
+  .team-grid{grid-template-columns:1fr;}
+  .pricing-grid{grid-template-columns:1fr;}
+  .testi-grid{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;gap:40px;}
+  .section{padding:72px 24px;}
+  .hero{padding:100px 24px 60px;}
+  .logo-strip{padding:20px 24px;}
+  .stats-section .section,.cta-section,.contact-section .section,footer{padding-left:24px;padding-right:24px;}
+}
+@media(max-width:600px){
+  .process-grid{grid-template-columns:1fr;}
+  .benefits-grid{grid-template-columns:1fr;}
+  .case-card{width:300px;}
+  .form-grid{grid-template-columns:1fr;}
+  .footer-top{grid-template-columns:1fr;}
+  .hero h1{letter-spacing:-1px;}
+  .nav{padding:16px 20px;}
+}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#process">Process</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#team">Team</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- NAVBAR -->
+<nav class="nav" id="navbar">
+  <a class="nav-logo" href="#home">
+    <div class="nav-logo-dot"></div>
+    SYJIVAN
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#portfolio">Work</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#contact" class="nav-btn">Get a Quote</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <canvas id="hero-stars"></canvas>
+  <div class="solar-wrap" id="solarWrap"></div>
+  <div class="sol-sun" id="solSun"></div>
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-badge"><div class="hero-badge-dot"></div> Est. 2026 · Coimbatore, India</div>
+  <h1>Redefining <span>Technology</span><br>for Generations.</h1>
+  <p class="hero-sub">We craft powerful digital solutions — from enterprise CRMs to AI-powered systems and stunning web apps — delivered on time, within budget, with 100% client satisfaction.</p>
+  <div class="hero-actions">
+    <a href="#contact" class="btn-primary">Get in touch →</a>
+    <a href="#services" class="btn-secondary">View services</a>
+  </div>
+  <div class="hero-trust">
+    <div class="hero-trust-faces">
+      <div class="face">😊</div><div class="face">👨‍💻</div><div class="face">👩‍💼</div><div class="face">🧑‍🚀</div><div class="face">👨‍🎨</div>
+    </div>
+    <span class="hero-trust-text">Over 50+ businesses trust us</span>
+  </div>
+  
+</section>z
+
+<!-- LOGO STRIP -->
+<div class="logo-strip">
+  <div class="logo-track">
+    <div class="logo-item"><div class="logo-item-dot"></div>JavaScript</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>React.js</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Python</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>PHP Laravel</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Artificial Intelligence</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>CRM Systems</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>UI/UX Design</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Video Editing</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Full Stack Dev</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Machine Learning</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Product Design</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>JavaScript</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>React.js</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Python</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>PHP Laravel</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Artificial Intelligence</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>CRM Systems</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>UI/UX Design</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Video Editing</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Full Stack Dev</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Machine Learning</div>
+    <div class="logo-item"><div class="logo-item-dot"></div>Product Design</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="section services-bg">
+  <div class="container">
+    <div class="section-header rv">
+      <div class="section-label">Our Services</div>
+      <h2 class="section-h2">IT Solutions That Take Your<br>Business to the <span>Next Level</span></h2>
+      <p class="section-desc">We design, develop, and implement technology solutions that help you work smarter, not harder.</p>
+    </div>
+    <div class="svc-grid">
+      <!-- Web Dev -->
+      <div class="svc-card rv">
+        <div class="svc-top">
+          <div class="svc-tag">Web Development</div>
+          <div class="svc-title">Build Scalable Web Applications</div>
+          <div class="svc-desc">Responsive websites and web apps built with modern frameworks — from startup landing pages to full enterprise portals.</div>
+        </div>
+        <div class="svc-chips">
+          <span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">JavaScript</span><span class="chip">Node.js</span>
+        </div>
+        <div class="widget">
+          <div class="widget-header"><span class="widget-title">Active Projects</span><span class="w-badge">Live</span></div>
+          <div class="task-item"><div class="task-dot green"></div><span class="task-name">Corporate Website</span><span class="task-time">On track</span></div>
+          <div class="task-item"><div class="task-dot blue"></div><span class="task-name">E-Commerce Portal</span><span class="task-time">In review</span></div>
+          <div class="task-item"><div class="task-dot yellow"></div><span class="task-name">Admin Dashboard</span><span class="task-time">70% done</span></div>
+          <div class="progress-bar" style="margin-top:8px"><div class="progress-fill" style="width:70%"></div></div>
+        </div>
+      </div>
+      <!-- Backend & AI -->
+      <div class="svc-card rv">
+        <div class="svc-top">
+          <div class="svc-tag">Backend & AI</div>
+          <div class="svc-title">Automate with Python, PHP & AI</div>
+          <div class="svc-desc">Robust APIs, intelligent automation, and AI-powered features that transform how your business operates.</div>
+        </div>
+        <div class="svc-chips">
+          <span class="chip">Python</span><span class="chip">PHP Laravel</span><span class="chip">AI/ML</span><span class="chip">REST API</span>
+        </div>
+        <div class="code-block">
+          <div class="code-line"><span class="ln">1</span><span class="kw">def</span> <span class="fn">ai_process</span>(data):</div>
+          <div class="code-line"><span class="ln">2</span><span class="var">&nbsp;&nbsp;result</span> = model.predict(data)</div>
+          <div class="code-line"><span class="ln">3</span><span class="kw">&nbsp;&nbsp;if</span> result[<span class="str">'confidence'</span>] &gt; <span class="var">0.95</span>:</div>
+          <div class="code-line"><span class="ln">4</span><span class="kw">&nbsp;&nbsp;&nbsp;&nbsp;return</span> automate(result)</div>
+          <div class="code-line"><span class="ln">5</span><span class="cm">&nbsp;&nbsp;# Automation triggered ✓</span></div>
+        </div>
+      </div>
+      <!-- CRM -->
+      <div class="svc-card rv">
+        <div class="svc-top">
+          <div class="svc-tag">CRM Systems</div>
+          <div class="svc-title">Custom CRM Built for Your Team</div>
+          <div class="svc-desc">Manage leads, clients, tasks and revenue in a single dashboard tailored exactly to your workflow.</div>
+        </div>
+        <div class="svc-chips">
+          <span class="chip">Custom CRM</span><span class="chip">Analytics</span><span class="chip">Dashboards</span>
+        </div>
+        <div class="widget">
+          <div class="widget-header"><span class="widget-title">Pipeline Overview</span><span class="w-badge">+12% ↑</span></div>
+          <div class="metric-row"><span class="metric-label">New Leads</span><span class="metric-val">34</span><span class="metric-badge up">+8%</span></div>
+          <div class="metric-row"><span class="metric-label">Deals Closed</span><span class="metric-val">12</span><span class="metric-badge up">+15%</span></div>
+          <div class="metric-row"><span class="metric-label">Follow-ups</span><span class="metric-val">8</span><span class="metric-badge neutral">Due today</span></div>
+        </div>
+      </div>
+      <!-- UI/UX + Video -->
+      <div class="svc-card rv">
+        <div class="svc-top">
+          <div class="svc-tag">Design & Media</div>
+          <div class="svc-title">UI/UX Design & Video Production</div>
+          <div class="svc-desc">Beautiful interfaces designed in Photoshop & Figma, paired with professional video editing for your brand campaigns.</div>
+        </div>
+        <div class="svc-chips">
+          <span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">Premiere Pro</span><span class="chip">Motion</span>
+        </div>
+        <div class="chat-widget">
+          <div class="chat-msg ai">Here's your brand kit — logo, colors, and typefaces ready.</div>
+          <div class="chat-msg user">Looks great! Can you also cut the promo video?</div>
+          <div class="chat-msg ai">On it — will have a draft ready by EOD ✓</div>
+          <div class="chat-input"><input type="text" placeholder="Ask anything about your design..."><div class="chat-send">↑</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-section" id="about">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item rv">
+        <div class="stat-icon">🚀</div>
+        <div class="stat-num" data-count="26" data-suffix="+">0</div>
+        <div class="stat-label">Projects Completed</div>
+        <div class="stat-bar"><div class="stat-bar-fill" data-width="86"></div></div>
+      </div>
+      <div class="stat-item rv">
+        <div class="stat-icon">🤝</div>
+        <div class="stat-num" data-count="11" data-suffix="+">0</div>
+        <div class="stat-label">Successful Clients</div>
+        <div class="stat-bar"><div class="stat-bar-fill" data-width="72"></div></div>
+      </div>
+      <div class="stat-item rv">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-num" data-count="100" data-suffix="%">0</div>
+        <div class="stat-label">Client Satisfaction</div>
+        <div class="stat-bar"><div class="stat-bar-fill" data-width="100"></div></div>
+      </div>
+      <div class="stat-item rv">
+        <div class="stat-icon">⚡</div>
+        <div class="stat-num" data-count="6" data-suffix="+">0</div>
+        <div class="stat-label">Core Services</div>
+        <div class="stat-bar"><div class="stat-bar-fill" data-width="60"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<section id="process" class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-header rv">
+      <div class="section-label">Our Process</div>
+      <h2 class="section-h2">Our Simple, Smart &<br><span>Scalable Process</span></h2>
+      <p class="section-desc">A clear four-step process that takes your idea from brief to live product with zero guesswork.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-step rv">
+        <div class="step-num">01</div>
+        <span class="step-icon">🔍</span>
+        <div class="step-title">Discovery & Analysis</div>
+        <div class="step-desc">We assess your goals, map out requirements, and propose the best tech stack and timeline for your project.</div>
+      </div>
+      <div class="process-step rv">
+        <div class="step-num">02</div>
+        <span class="step-icon">🎨</span>
+        <div class="step-title">Design & Architecture</div>
+        <div class="step-desc">Our designers and architects build wireframes, UI mockups, and a full technical blueprint before a single line of code is written.</div>
+      </div>
+      <div class="process-step rv">
+        <div class="step-num">03</div>
+        <span class="step-icon">⚙️</span>
+        <div class="step-title">Development & QA</div>
+        <div class="step-desc">Agile development in focused sprints with continuous testing and client feedback — no surprises at launch.</div>
+      </div>
+      <div class="process-step rv">
+        <div class="step-num">04</div>
+        <span class="step-icon">🚀</span>
+        <div class="step-title">Launch & Support</div>
+        <div class="step-desc">We deploy, monitor, and provide ongoing support to ensure your product runs perfectly and scales as you grow.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="portfolio" class="section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-header rv">
+      <div class="section-label">Case Studies</div>
+      <h2 class="section-h2">See How Our Solutions<br><span>Transform Businesses</span></h2>
+      <p class="section-desc">Real projects, real results — delivered on time and within budget.</p>
+    </div>
+  </div>
+  <div class="cases-scroll rv" id="casesScroll" style="padding:0 48px;">
+    <div class="case-card">
+      <div class="case-quote">"Custom CRM reduced manual work by 60% and doubled our team's output in 3 months."</div>
+      <div class="case-impact">
+        <div class="case-impact-label">Impact</div>
+        <div class="case-metrics">
+          <div class="case-metric"><div class="case-metric-num">60%</div><div class="case-metric-label">Less Manual Work</div></div>
+          <div class="case-metric"><div class="case-metric-num">2x</div><div class="case-metric-label">Team Output</div></div>
+          <div class="case-metric"><div class="case-metric-num">40+</div><div class="case-metric-label">Hours Saved/Month</div></div>
+          <div class="case-metric"><div class="case-metric-num">100%</div><div class="case-metric-label">On-Time Delivery</div></div>
+        </div>
+      </div>
+      <div class="case-client"><div class="case-avatar">SK</div><div><div class="case-client-name">SalesKonnect Pvt Ltd</div><div class="case-client-role">CRM System · Coimbatore</div></div></div>
+    </div>
+    <div class="case-card">
+      <div class="case-quote">"AI chatbot integration cut support tickets by 70% and improved response times dramatically."</div>
+      <div class="case-impact">
+        <div class="case-impact-label">Impact</div>
+        <div class="case-metrics">
+          <div class="case-metric"><div class="case-metric-num">70%</div><div class="case-metric-label">Fewer Tickets</div></div>
+          <div class="case-metric"><div class="case-metric-num">3x</div><div class="case-metric-label">Faster Response</div></div>
+          <div class="case-metric"><div class="case-metric-num">95%</div><div class="case-metric-label">Satisfaction Rate</div></div>
+          <div class="case-metric"><div class="case-metric-num">24/7</div><div class="case-metric-label">Availability</div></div>
+        </div>
+      </div>
+      <div class="case-client"><div class="case-avatar">TX</div><div><div class="case-client-name">TechXcel Solutions</div><div class="case-client-role">AI Integration · Chennai</div></div></div>
+    </div>
+    <div class="case-card">
+      <div class="case-quote">"Full website redesign increased conversions by 45% and reduced bounce rate significantly."</div>
+      <div class="case-impact">
+        <div class="case-impact-label">Impact</div>
+        <div class="case-metrics">
+          <div class="case-metric"><div class="case-metric-num">45%</div><div class="case-metric-label">More Conversions</div></div>
+          <div class="case-metric"><div class="case-metric-num">30%</div><div class="case-metric-label">Less Bounce</div></div>
+          <div class="case-metric"><div class="case-metric-num">2x</div><div class="case-metric-label">Page Speed</div></div>
+          <div class="case-metric"><div class="case-metric-num">5★</div><div class="case-metric-label">Client Rating</div></div>
+        </div>
+      </div>
+      <div class="case-client"><div class="case-avatar">NV</div><div><div class="case-client-name">NovaBrands Agency</div><div class="case-client-role">Web Redesign · Bangalore</div></div></div>
+    </div>
+    <div class="case-card">
+      <div class="case-quote">"E-commerce platform launch generated ₹12L in revenue in the very first month of going live."</div>
+      <div class="case-impact">
+        <div class="case-impact-label">Impact</div>
+        <div class="case-metrics">
+          <div class="case-metric"><div class="case-metric-num">₹12L</div><div class="case-metric-label">Month 1 Revenue</div></div>
+          <div class="case-metric"><div class="case-metric-num">500+</div><div class="case-metric-label">Orders Processed</div></div>
+          <div class="case-metric"><div class="case-metric-num">99.9%</div><div class="case-metric-label">Uptime</div></div>
+          <div class="case-metric"><div class="case-metric-num">0</div><div class="case-metric-label">Critical Bugs</div></div>
+        </div>
+      </div>
+      <div class="case-client"><div class="case-avatar">CM</div><div><div class="case-client-name">CraftMela Store</div><div class="case-client-role">E-Commerce · Coimbatore</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-header rv">
+      <div class="section-label">Benefits</div>
+      <h2 class="section-h2">Why Working With SYJIVAN<br>Gives You an <span>Edge</span></h2>
+      <p class="section-desc">Every project we take on is built to deliver measurable business impact — not just code.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit rv">
+        <div class="benefit-spot"></div>
+        <div class="benefit-num">01</div>
+        <div class="benefit-icon">⚡</div>
+        <div class="benefit-title">On-Time Delivery</div>
+        <div class="benefit-desc">We treat your deadline as sacred. Agile sprints and clear milestones ensure your project ships on schedule — every time.</div>
+      </div>
+      <div class="benefit rv">
+        <div class="benefit-spot"></div>
+        <div class="benefit-num">02</div>
+        <div class="benefit-icon">💰</div>
+        <div class="benefit-title">Budget-Friendly</div>
+        <div class="benefit-desc">Enterprise-grade quality at startup-friendly prices. Premium technology should be accessible to businesses of all sizes.</div>
+      </div>
+      <div class="benefit rv">
+        <div class="benefit-spot"></div>
+        <div class="benefit-num">03</div>
+        <div class="benefit-icon">🏆</div>
+        <div class="benefit-title">100% Satisfaction</div>
+        <div class="benefit-desc">We don't close a project until you love it. 100+ clients and a 100% satisfaction rate is our proudest achievement.</div>
+      </div>
+      <div class="benefit rv">
+        <div class="benefit-spot"></div>
+        <div class="benefit-num">04</div>
+        <div class="benefit-icon">🔧</div>
+        <div class="benefit-title">Full-Stack Coverage</div>
+        <div class="benefit-desc">From frontend pixel-perfection to backend architecture and AI — one team handles your entire product end-to-end.</div>
+      </div>
+      <div class="benefit rv">
+        <div class="benefit-spot"></div>
+        <div class="benefit-num">05</div>
+        <div class="benefit-icon">📈</div>
+        <div class="benefit-title">Scalable Solutions</div>
+        <div class="benefit-desc">We build with growth in mind. Your product will handle 10x traffic tomorrow without needing a rewrite.</div>
+      </div>
+      <div class="benefit rv">
+        <div class="benefit-spot"></div>
+        <div class="benefit-num">06</div>
+        <div class="benefit-icon">🤝</div>
+        <div class="benefit-title">Dedicated Support</div>
+        <div class="benefit-desc">Transparent communication, post-launch support, and a team that treats your project like their own business.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-header rv">
+      <div class="section-label">Our Team</div>
+      <h2 class="section-h2">Meet the <span>Minds</span><br>Behind SYJIVAN</h2>
+      <p class="section-desc">A passionate team of developers, designers, and strategists united by one goal — delivering exceptional work.</p>
+    </div>
+    <div class="team-grid" id="teamGrid">
+
+      <div class="team-card">
+        <div class="team-banner"><div class="team-banner-bg"></div></div>
+        <div class="team-body">
+          <div class="team-avatar">AJ</div>
+          <div class="team-name">Abisake J</div>
+          <div class="team-role">Co-Founder & Managing Director</div>
+          <div class="team-bio">Visionary leader steering SYJIVAN's strategy and client relationships. Ensures every project aligns with your business goals and is delivered with excellence.</div>
+          <div class="team-chips">
+            <span class="team-chip">Leadership</span>
+            <span class="team-chip">Strategy</span>
+            <span class="team-chip">Business Dev</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-banner"><div class="team-banner-bg"></div></div>
+        <div class="team-body">
+          <div class="team-avatar">AJ</div>
+          <div class="team-name">Abishek J</div>
+          <div class="team-role">Full Stack Developer & Project Manager</div>
+          <div class="team-bio">The technical backbone of SYJIVAN. Architects full-stack solutions in React, Python, and Laravel while managing project delivery and client communication.</div>
+          <div class="team-chips">
+            <span class="team-chip">React</span>
+            <span class="team-chip">Python</span>
+            <span class="team-chip">Laravel</span>
+            <span class="team-chip">PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-banner"><div class="team-banner-bg"></div></div>
+        <div class="team-body">
+          <div class="team-avatar">YI</div>
+          <div class="team-name">Yaswanth IJ</div>
+          <div class="team-role">Support Team Lead</div>
+          <div class="team-bio">The glue between clients and the team. Champions seamless communication, leads post-launch support, and ensures every client feels heard and valued.</div>
+          <div class="team-chips">
+            <span class="team-chip">Client Relations</span>
+            <span class="team-chip">Support</span>
+            <span class="team-chip">Operations</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-header rv">
+      <div class="section-label">Testimonials</div>
+      <h2 class="section-h2">Why Clients Love<br><span>Working With Us</span></h2>
+    </div>
+    <div class="testi-grid rv">
+      <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"SYJIVAN built our CRM in under 6 weeks. It completely transformed how our sales team operates — we wonder how we managed without it."</div><div class="testi-person"><div class="testi-av">RK</div><div><div class="testi-name">Ramesh Kumar</div><div class="testi-role">CEO, SalesKonnect Pvt Ltd</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"The AI chatbot they built for us handles 70% of customer queries automatically. Best ROI we've seen on a tech investment in years."</div><div class="testi-person"><div class="testi-av">PM</div><div><div class="testi-name">Priya Menon</div><div class="testi-role">Operations Head, TechXcel</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"Professional, budget-friendly, and on-time. SYJIVAN delivered a website that exceeded our expectations — our leads doubled in 2 months."</div><div class="testi-person"><div class="testi-av">AV</div><div><div class="testi-name">Arjun Venkat</div><div class="testi-role">Founder, NovaBrands</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-header rv" style="text-align:center;max-width:600px;margin:0 auto 48px;">
+      <div class="section-label" style="justify-content:center;">FAQs</div>
+      <h2 class="section-h2">We've Got the Answers<br><span>You're Looking For</span></h2>
+    </div>
+    <div class="faq-list rv">
+      <div class="faq-item open">
+        <button class="faq-q" onclick="toggleFaq(this)">What technologies does SYJIVAN work with?<span class="faq-icon">−</span></button>
+        <div class="faq-a">We specialize in React.js, JavaScript, Python, PHP Laravel, AI/ML, MySQL, Figma, Photoshop, and Premiere Pro. Our full-stack capability means we handle everything from the pixel to the database.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How long does a typical project take?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Timelines vary by scope. A simple company website takes 2–4 weeks. A full CRM or AI integration typically takes 6–12 weeks. We provide a clear timeline upfront and stick to it.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Are your solutions budget-friendly for startups?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Absolutely. We believe quality technology should be accessible. We work with startups and SMEs across all budget ranges and will propose a solution that delivers maximum value within your budget.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you provide post-launch support?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Yes. Every project includes a support period after launch. We offer ongoing maintenance packages for long-term clients to ensure your product stays updated and bug-free.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Can I see examples of your previous work?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Definitely. Scroll up to our Case Studies section for project highlights. You can also reach out directly at syjivanofficial@gmail.com and we'll share a tailored portfolio relevant to your industry.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="cta-box rv">
+    <h2 class="cta-h2">Let Us Build Your<br><span style="color:var(--green)">Next Big Thing</span></h2>
+    <p class="cta-desc">From idea to launch — we handle it all. Get in touch today and let's build something your clients will love.</p>
+    <div class="cta-actions">
+      <a href="#contact" class="btn-primary">Book a free call →</a>
+      <a href="mailto:syjivanofficial@gmail.com" class="btn-secondary">syjivanofficial@gmail.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-header rv">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-h2">Let's Start Your<br><span>Project Today</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="rv-l">
+        <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">Office</div><div class="ci-val">32F/1, 4th Street, AMS Garden,<br>Nehru Nagar, Press Colony (PO),<br>Coimbatore – 641019</div></div></div>
+        <div class="contact-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-val"><a href="tel:+919894198661">+91 98941 98661</a><br><a href="tel:+919952229843">+91 99522 29843</a></div></div></div>
+        <div class="contact-item"><div class="ci-icon">✉️</div><div><div class="ci-label">Email</div><div class="ci-val"><a href="mailto:syjivanofficial@gmail.com">syjivanofficial@gmail.com</a></div></div></div>
+        <div class="contact-item"><div class="ci-icon">🕐</div><div><div class="ci-label">Hours</div><div class="ci-val">Monday – Saturday<br>9:00 AM – 7:00 PM IST</div></div></div>
+      </div>
+      <div class="rv-r">
+        <div class="contact-form">
+          <div class="form-grid">
+            <div class="fg"><label>Full Name</label><input type="text" id="fn" placeholder="Your name"></div>
+            <div class="fg"><label>Email</label><input type="email" id="fe" placeholder="your@email.com"></div>
+            <div class="fg"><label>Phone</label><input type="tel" id="fp" placeholder="+91 XXXXX XXXXX"></div>
+            <div class="fg"><label>Service</label><select id="fs"><option value="">Select service</option><option>Web Development</option><option>AI Solutions</option><option>CRM System</option><option>UI/UX Design</option><option>Video Editing</option><option>Other</option></select></div>
+          </div>
+          <div class="fg" style="margin-bottom:14px;"><label>Project Details</label><textarea id="fm" placeholder="Tell us about your project, timeline, and budget..."></textarea></div>
+          <button class="form-submit" id="formBtn">Send Message →</button>
+          <div class="form-ok" id="formOk">✅ Thank you! We'll get back to you within 24 hours.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name"><div class="nav-logo-dot"></div>SYJIVAN</div>
+      <p class="footer-brand-desc">Redefining Technology for Generations. We build the digital products that power your business growth.</p>
+      <div class="footer-newsletter">
+        <input type="email" placeholder="Join our newsletter">
+        <button>Subscribe</button>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><ul><li><a href="#services">Web Development</a></li><li><a href="#services">AI Solutions</a></li><li><a href="#services">CRM Systems</a></li><li><a href="#services">UI/UX Design</a></li><li><a href="#services">Video Editing</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#process">Our Process</a></li><li><a href="#portfolio">Case Studies</a></li><li><a href="#team">Our Team</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:syjivanofficial@gmail.com">Email Us</a></li><li><a href="tel:+919894198661">+91 98941 98661</a></li><li><a href="tel:+919952229843">+91 99522 29843</a></li><li><a href="#contact">Get a Quote</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 SYJIVAN. All rights reserved. | Coimbatore, India</span>
+    <div class="footer-socials">
+      <a class="fsoc" href="mailto:syjivanofficial@gmail.com" title="Email">✉</a>
+      <a class="fsoc" href="tel:+919894198661" title="Call">📞</a>
+      <a class="fsoc" href="#" title="LinkedIn">in</a>
+      <a class="fsoc" href="#" title="Twitter">𝕏</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scr-top" id="scrTop">↑</button>
+
+<script>
+(function(){
+
+/* HERO STARS */
+(function(){
+  var c=document.getElementById('hero-stars');
+  if(!c)return;
+  var ctx=c.getContext('2d');
+  var stars=[];
+  var mouse={x:-9999,y:-9999};
+  var REPEL=90, REPEL_FORCE=2.8, RETURN=0.04, DAMP=0.88;
+
+  c.style.pointerEvents='auto';
+  c.addEventListener('mousemove',function(e){
+    var r=c.getBoundingClientRect();
+    mouse.x=e.clientX-r.left;
+    mouse.y=e.clientY-r.top;
+  });
+  c.addEventListener('mouseleave',function(){mouse.x=-9999;mouse.y=-9999;});
+
+  function rand(a,b){return a+Math.random()*(b-a);}
+  function resize(){c.width=c.offsetWidth;c.height=c.offsetHeight;init();}
+  function init(){
+    stars=[];
+    var n=Math.floor((c.width*c.height)/600);
+    for(var i=0;i<n;i++){
+      var ox=rand(0,c.width), oy=rand(0,c.height);
+      stars.push({
+        ox:ox,oy:oy,x:ox,y:oy,
+        vx:rand(-.15,.15),vy:rand(-.1,.1),
+        dvx:0,dvy:0,
+        r:rand(.2,2.4),
+        o:rand(.2,1),
+        tw:rand(.8,2.5),tp:rand(0,Math.PI*2)
+      });
+    }
+  }
+  var t=0;
+  function draw(){
+    ctx.clearRect(0,0,c.width,c.height);
+    t+=.016;
+    stars.forEach(function(s){
+      /* base drift */
+      s.ox+=s.vx; s.oy+=s.vy;
+      if(s.ox<0)s.ox=c.width; if(s.ox>c.width)s.ox=0;
+      if(s.oy<0)s.oy=c.height; if(s.oy>c.height)s.oy=0;
+
+      /* cursor repel — fish scatter */
+      var dx=s.x-mouse.x, dy=s.y-mouse.y;
+      var dist=Math.sqrt(dx*dx+dy*dy);
+      if(dist<REPEL&&dist>0){
+        var force=(REPEL-dist)/REPEL*REPEL_FORCE;
+        s.dvx+=dx/dist*force;
+        s.dvy+=dy/dist*force;
+      }
+      /* spring back to orbit position */
+      s.dvx+=(s.ox-s.x)*RETURN;
+      s.dvy+=(s.oy-s.y)*RETURN;
+      s.dvx*=DAMP; s.dvy*=DAMP;
+      s.x+=s.dvx; s.y+=s.dvy;
+
+      var twinkle=s.o*(0.45+0.55*Math.sin(t*s.tw+s.tp));
+      ctx.beginPath();
+      ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+      ctx.fillStyle='rgba(255,255,255,'+twinkle+')';
+      ctx.fill();
+    });
+    requestAnimationFrame(draw);
+  }
+  window.addEventListener('resize',resize);
+  resize(); draw();
+})();
+
+/* SOLAR SYSTEM */
+(function(){
+  var wrap=document.getElementById('solarWrap');
+  if(!wrap)return;
+
+  /* Sun */
+  var sun=document.getElementById('solSun');
+  sun.style.cssText=[
+    'width:52px','height:52px',
+    'background:radial-gradient(circle at 34% 32%,#fff9d0 0%,#ffe566 25%,#ffaa00 55%,#e05000 85%,#a03000 100%)',
+    'box-shadow:0 0 32px 12px rgba(255,210,50,.8),0 0 80px 32px rgba(255,140,0,.4),0 0 160px 70px rgba(255,80,0,.15)',
+    'filter:blur(0.3px)'
+  ].join(';');
+
+  /* planets: r=orbit radius, sz=diameter px, col=radial gradient stops, glow rgb, period secs, a0=start angle */
+  var data=[
+    /* Mercury */ {r:72,  sz:5,  g:'160,100,80',  col:'#b87040,#8a4020',        period:4,   a0:0.5},
+    /* Venus   */ {r:105, sz:9,  g:'230,200,120', col:'#e8c870,#c8a040',        period:7,   a0:2.0},
+    /* Earth   */ {r:142, sz:10, g:'60,120,220',  col:'#3a7fd5,#1a5090,#2d9e4f',period:11,  a0:1.2},
+    /* Mars    */ {r:182, sz:7,  g:'200,80,50',   col:'#c85030,#8a2010',        period:18,  a0:3.8},
+    /* Jupiter */ {r:260, sz:28, g:'200,160,110', col:'#c8a060,#a07840,#d4b080',period:55,  a0:0.9},
+    /* Saturn  */ {r:330, sz:22, g:'210,190,130', col:'#d4c080,#b09850',        period:90,  a0:2.5, ring:true},
+    /* Uranus  */ {r:390, sz:16, g:'100,210,230', col:'#64d2e6,#3ab0c8',        period:140, a0:4.1},
+    /* Neptune */ {r:440, sz:15, g:'50,80,220',   col:'#3250dc,#1a30a0',        period:200, a0:1.7},
+  ];
+
+  /* orbit rings */
+  data.forEach(function(p){
+    var o=document.createElement('div');
+    o.className='sol-orbit';
+    o.style.width=o.style.height=(p.r*2)+'px';
+    wrap.appendChild(o);
+  });
+
+  /* asteroid belt between Mars & Jupiter */
+  var belt=document.createElement('div');
+  belt.className='sol-belt';
+  var beltR=220;
+  belt.style.width=belt.style.height=(beltR*2)+'px';
+  wrap.appendChild(belt);
+
+  /* planets */
+  var items=[];
+  data.forEach(function(p){
+    var d=document.createElement('div');
+    d.className='sol-planet';
+    var stops=p.col.split(',');
+    var bg= stops.length===3
+      ? 'radial-gradient(circle at 33% 30%,rgba(255,255,255,.5),'+stops[0]+' 30%,'+stops[1]+' 65%,'+stops[2]+' 100%)'
+      : 'radial-gradient(circle at 33% 30%,rgba(255,255,255,.5),'+stops[0]+' 35%,'+stops[1]+' 100%)';
+    d.style.cssText=[
+      'width:'+p.sz+'px','height:'+p.sz+'px',
+      'background:'+bg,
+      'box-shadow:0 0 '+Math.round(p.sz*.9)+'px '+Math.round(p.sz*.35)+'px rgba('+p.g+',.7),0 0 '+Math.round(p.sz*2)+'px '+Math.round(p.sz*.8)+'px rgba('+p.g+',.2)',
+      'filter:blur(0.6px)',
+      'position:absolute','pointer-events:none','z-index:3'
+    ].join(';');
+    wrap.appendChild(d);
+
+    /* Saturn ring */
+    var ringEl=null;
+    if(p.ring){
+      ringEl=document.createElement('div');
+      ringEl.className='saturn-ring';
+      var rw=p.sz*2.6, rh=p.sz*.7;
+      ringEl.style.cssText='width:'+rw+'px;height:'+rh+'px;position:absolute;pointer-events:none;z-index:2;';
+      wrap.appendChild(ringEl);
+    }
+
+    items.push({
+      el:d, ring:ringEl,
+      r:p.r, sz:p.sz,
+      angle:p.a0,
+      speed:(Math.PI*2)/p.period/60
+    });
+  });
+
+  function tick(){
+    items.forEach(function(it){
+      it.angle+=it.speed;
+      var x=it.r*Math.cos(it.angle);
+      var y=it.r*Math.sin(it.angle);
+      it.el.style.left=x+'px';
+      it.el.style.top=y+'px';
+      if(it.ring){
+        it.ring.style.left=x+'px';
+        it.ring.style.top=y+'px';
+      }
+    });
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+
+/* SMOOTH SCROLL */
+function goTo(id){
+  var el=document.querySelector(id);if(!el)return;
+  var nh=document.getElementById('navbar').offsetHeight+8;
+  window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-nh,behavior:'smooth'});
+}
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var h=this.getAttribute('href');
+    if(!h||h==='#')return;
+    e.preventDefault();closeMob();goTo(h);
+  });
+});
+
+/* NAVBAR */
+var nb=document.getElementById('navbar');
+var nls=document.querySelectorAll('.nav-links a');
+var secs=document.querySelectorAll('section[id], div[id]');
+function syncNav(){
+  nb.classList.toggle('scrolled',window.pageYOffset>60);
+  document.getElementById('scrTop').classList.toggle('show',window.pageYOffset>400);
+  var cur='';
+  secs.forEach(function(s){if(window.pageYOffset>=s.offsetTop-nb.offsetHeight-24)cur=s.id;});
+  nls.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur);});
+}
+window.addEventListener('scroll',syncNav,{passive:true});
+syncNav();
+
+/* MOBILE MENU */
+var hbg=document.getElementById('hamburger');
+var mob=document.getElementById('mobMenu');
+function openMob(){mob.classList.add('open');hbg.classList.add('open');document.body.style.overflow='hidden';requestAnimationFrame(function(){mob.classList.add('visible');});}
+function closeMob(){mob.classList.remove('visible');hbg.classList.remove('open');document.body.style.overflow='';setTimeout(function(){mob.classList.remove('open');},320);}
+hbg.addEventListener('click',function(){mob.classList.contains('open')?closeMob():openMob();});
+document.getElementById('mobClose').addEventListener('click',closeMob);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMob();});
+
+/* SCROLL TOP */
+document.getElementById('scrTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+/* REVEAL */
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){
+    e.target.classList.add('in');
+    /* animate stat bar fills */
+    e.target.querySelectorAll('.stat-bar-fill').forEach(function(bar){
+      setTimeout(function(){bar.style.width=(bar.getAttribute('data-width')||'0')+'%';},300);
+    });
+    obs.unobserve(e.target);
+  }
+});},{threshold:.1});
+document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(function(el){obs.observe(el);});
+
+/* STAGGER */
+document.querySelectorAll('.svc-grid .svc-card,.testi-grid .testi-card,.benefits-grid .benefit,.process-grid .process-step').forEach(function(el,i){el.style.transitionDelay=(i*0.08)+'s';});
+
+/* TEAM CARDS — GSAP */
+if(typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined'){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.utils.toArray('#teamGrid .team-card').forEach(function(card,i){
+    gsap.to(card,{
+      opacity:1,y:0,
+      duration:0.8,
+      ease:'power3.out',
+      delay:i*0.15,
+      scrollTrigger:{
+        trigger:card,
+        start:'top 88%',
+        toggleActions:'play none none none'
+      }
+    });
+    /* 3D tilt on mousemove */
+    card.addEventListener('mousemove',function(e){
+      var r=card.getBoundingClientRect();
+      var cx=r.left+r.width/2, cy=r.top+r.height/2;
+      var dx=(e.clientX-cx)/(r.width/2);
+      var dy=(e.clientY-cy)/(r.height/2);
+      gsap.to(card,{rotateY:dx*8,rotateX:-dy*6,transformPerspective:800,ease:'power1.out',duration:0.3});
+    });
+    card.addEventListener('mouseleave',function(){
+      gsap.to(card,{rotateY:0,rotateX:0,ease:'elastic.out(1,0.5)',duration:0.8});
+    });
+  });
+}
+
+/* BENEFIT SPOTLIGHT */
+document.querySelectorAll('.benefit').forEach(function(card){
+  card.addEventListener('mousemove',function(e){
+    var r=card.getBoundingClientRect();
+    var x=e.clientX-r.left, y=e.clientY-r.top;
+    var spot=card.querySelector('.benefit-spot');
+    if(spot) spot.style.background='radial-gradient(circle 200px at '+x+'px '+y+'px,rgba(181,242,61,.11),transparent 70%)';
+  });
+  card.addEventListener('mouseleave',function(){
+    var spot=card.querySelector('.benefit-spot');
+    if(spot) spot.style.background='';
+  });
+});
+
+/* COUNTERS */
+function animCount(el){
+  var tgt=parseInt(el.getAttribute('data-count')),suf=el.getAttribute('data-suffix')||'',st=null;
+  (function run(ts){if(!st)st=ts;var p=Math.min((ts-st)/1500,1),e=1-Math.pow(1-p,3);el.textContent=Math.floor(e*tgt)+suf;if(p<1)requestAnimationFrame(run);})(performance.now());
+}
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){animCount(e.target);co.unobserve(e.target);}});},{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(function(el){co.observe(el);});
+
+/* PROGRESS BARS */
+setTimeout(function(){
+  document.querySelectorAll('.progress-fill').forEach(function(b){
+    var w=b.style.width;b.style.width='0';
+    setTimeout(function(){b.style.width=w;},300);
+  });
+},1000);
+
+/* DRAG SCROLL for case studies */
+var cs=document.getElementById('casesScroll');
+if(cs){
+  var isDown=false,startX,scrollL;
+  cs.addEventListener('mousedown',function(e){isDown=true;cs.classList.add('active');startX=e.pageX-cs.offsetLeft;scrollL=cs.scrollLeft;});
+  cs.addEventListener('mouseleave',function(){isDown=false;});
+  cs.addEventListener('mouseup',function(){isDown=false;});
+  cs.addEventListener('mousemove',function(e){if(!isDown)return;e.preventDefault();var x=e.pageX-cs.offsetLeft;cs.scrollLeft=scrollL-(x-startX)*1.5;});
+}
+
+/* FAQ */
+window.toggleFaq=function(btn){
+  var item=btn.parentElement;
+  var isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');i.querySelector('.faq-icon').textContent='+';});
+  if(!isOpen){item.classList.add('open');btn.querySelector('.faq-icon').textContent='−';}
+};
+
+/* CONTACT FORM */
+document.getElementById('formBtn').addEventListener('click',function(){
+  var n=document.getElementById('fn').value.trim();
+  var em=document.getElementById('fe').value.trim();
+  var msg=document.getElementById('fm').value.trim();
+  if(!n||!em||!msg){alert('Please fill in Name, Email, and Project Details.');return;}
+  var btn=this;btn.textContent='Sending...';btn.disabled=true;
+  setTimeout(function(){
+    btn.textContent='Send Message →';btn.disabled=false;
+    var ok=document.getElementById('formOk');ok.style.display='block';
+    ['fn','fe','fp','fs','fm'].forEach(function(id){document.getElementById(id).value='';});
+    setTimeout(function(){ok.style.display='none';},5000);
+  },1400);
+});
+
+/* PRICING TOGGLE */
+document.querySelectorAll('.ptoggle-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.ptoggle-btn').forEach(function(b){b.classList.remove('active');});
+    this.classList.add('active');
+  });
+});
+
+})();
+
+/* ── FALLING STARS ── */
+(function(){
+  /* canvas — appended inside hero section only */
+  var hero=document.getElementById('home');
+  if(!hero)return;
+  var cv=document.createElement('canvas');
+  cv.className='fstar-canvas';
+  hero.appendChild(cv);
+  var ctx=cv.getContext('2d');
+  var W,H;
+  function resize(){
+    var r=hero.getBoundingClientRect();
+    W=cv.width=hero.offsetWidth;
+    H=cv.height=hero.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize',resize);
+
+  var mouse={x:W/2,y:H/2};
+  document.addEventListener('mousemove',function(e){
+    var r=hero.getBoundingClientRect();
+    mouse.x=e.clientX-r.left;
+    mouse.y=e.clientY-r.top;
+  });
+
+  var glColors=['#fff9a0','#ffe566','#ffffff','#b5f23d','#64c8ff','#ffb347','#ff9de2'];
+
+  function spawnGlitter(x,y){
+    for(var i=0;i<3;i++){
+      var g=document.createElement('div');
+      g.className='fstar-glitter';
+      var sz=Math.random()*3+1.5;
+      var a=Math.random()*Math.PI*2, d=Math.random()*24+6;
+      g.style.cssText=[
+        'width:'+sz+'px','height:'+sz+'px',
+        'left:'+x+'px','top:'+y+'px',
+        'position:absolute',
+        'background:#fff',
+        'box-shadow:0 0 '+(sz*3)+'px '+(sz*1.5)+'px rgba(255,240,80,1),0 0 '+(sz*6)+'px '+(sz*3)+'px rgba(255,200,50,.6)',
+        '--gx:'+(Math.cos(a)*d)+'px','--gy:'+(Math.sin(a)*d)+'px',
+        'animation-delay:'+(Math.random()*0.12)+'s'
+      ].join(';');
+      hero.appendChild(g);
+      setTimeout(function(el){el.remove();},750,g);
+    }
+  }
+
+  /* trail: array of {x,y} history points */
+  var TRAIL=40; /* number of trail segments */
+
+  function Star(){
+    this.trail=[];
+    this.active=false;
+    this.following=false;
+  }
+
+  Star.prototype.launch=function(){
+    this.x=Math.random()*W*0.55+W*0.05;
+    this.y=-20;
+    this.vx=1.2+Math.random()*0.8;
+    this.vy=1.8+Math.random()*1.0;
+    this.sz=2.5+Math.random()*1.5;
+    this.following=false;
+    this.trail=[];
+    for(var i=0;i<TRAIL;i++) this.trail.push({x:this.x,y:this.y});
+    var hue=Math.random()<0.5?52:195;
+    this.col='hsl('+hue+',100%,94%)';
+    this.glowCol='hsl('+hue+',100%,70%)';
+    this.active=true;
+    this.glitterT=0;
+  };
+
+  Star.prototype.update=function(){
+    if(!this.active)return;
+    var dx=mouse.x-this.x, dy=mouse.y-this.y;
+    var dist=Math.sqrt(dx*dx+dy*dy);
+
+    if(dist<110) this.following=true;
+
+    if(this.following){
+      /* very slow, dreamy follow */
+      this.vx+=(mouse.x-this.x)*0.003;
+      this.vy+=(mouse.y-this.y)*0.003;
+      /* soft damping so it glides, not snaps */
+      this.vx*=0.92;
+      this.vy*=0.92;
+    }
+    /* always cap speed so it never feels jerky */
+    var spd=Math.sqrt(this.vx*this.vx+this.vy*this.vy);
+    var maxSpd=this.following?3.5:2.8;
+    if(spd>maxSpd){this.vx=this.vx/spd*maxSpd;this.vy=this.vy/spd*maxSpd;}
+
+    this.x+=this.vx;
+    this.y+=this.vy;
+
+    /* push to trail */
+    this.trail.push({x:this.x,y:this.y});
+    if(this.trail.length>TRAIL) this.trail.shift();
+
+    /* glitter */
+    this.glitterT++;
+    if(this.glitterT%5===0) spawnGlitter(this.x,this.y);
+
+    if(this.x>W+150||this.y>H+150||this.x<-150){
+      this.active=false;
+    }
+  };
+
+  Star.prototype.draw=function(){
+    if(!this.active||this.trail.length<2)return;
+    var t=this.trail;
+    var len=t.length;
+
+    /* soft tapered tail */
+    for(var i=1;i<len;i++){
+      var prog=i/len;
+      ctx.beginPath();
+      ctx.moveTo(t[i-1].x,t[i-1].y);
+      ctx.lineTo(t[i].x,t[i].y);
+      ctx.strokeStyle='rgba(255,248,200,'+(prog*0.8)+')';
+      ctx.lineWidth=prog*this.sz*1.3;
+      ctx.lineCap='round';
+      ctx.stroke();
+    }
+
+    var hx=this.x, hy=this.y, r=this.sz;
+    this.sparkRot=(this.sparkRot||0)+0.04;
+
+    /* outer soft halo */
+    var halo=ctx.createRadialGradient(hx,hy,0,hx,hy,r*9);
+    halo.addColorStop(0,'rgba(255,255,200,0.22)');
+    halo.addColorStop(0.4,'rgba(255,220,80,0.10)');
+    halo.addColorStop(1,'rgba(255,180,50,0)');
+    ctx.beginPath();
+    ctx.arc(hx,hy,r*9,0,Math.PI*2);
+    ctx.fillStyle=halo;
+    ctx.fill();
+
+    /* 4-point star spike function */
+    function drawSpike(cx,cy,r1,r2,pts,rot,col,alpha){
+      ctx.save();
+      ctx.translate(cx,cy);
+      ctx.rotate(rot);
+      ctx.beginPath();
+      for(var p=0;p<pts*2;p++){
+        var a=(Math.PI/pts)*p;
+        var rad=p%2===0?r1:r2;
+        p===0?ctx.moveTo(Math.cos(a)*rad,Math.sin(a)*rad)
+             :ctx.lineTo(Math.cos(a)*rad,Math.sin(a)*rad);
+      }
+      ctx.closePath();
+      ctx.fillStyle=col.replace(')',','+alpha+')').replace('rgb','rgba');
+      ctx.shadowColor='rgba(255,240,120,0.9)';
+      ctx.shadowBlur=r1*3;
+      ctx.fill();
+      ctx.restore();
+    }
+
+    /* big 4-point star — main sparkle */
+    drawSpike(hx,hy, r*5, r*1.2, 4, this.sparkRot,     'rgb(255,255,220)', 0.95);
+    /* rotated 45° second star — cross sparkle */
+    drawSpike(hx,hy, r*3.5, r*0.8, 4, this.sparkRot+Math.PI/4, 'rgb(255,240,160)', 0.7);
+    /* tiny 6-point inner star */
+    drawSpike(hx,hy, r*1.8, r*0.6, 6, -this.sparkRot*0.7, 'rgb(255,255,255)', 0.9);
+
+    /* bright white core */
+    var core=ctx.createRadialGradient(hx,hy,0,hx,hy,r*1.4);
+    core.addColorStop(0,'rgba(255,255,255,1)');
+    core.addColorStop(0.5,'rgba(255,250,200,0.9)');
+    core.addColorStop(1,'rgba(255,220,100,0)');
+    ctx.beginPath();
+    ctx.arc(hx,hy,r*1.4,0,Math.PI*2);
+    ctx.fillStyle=core;
+    ctx.shadowColor='rgba(255,240,100,1)';
+    ctx.shadowBlur=r*6;
+    ctx.fill();
+    ctx.shadowBlur=0;
+  };
+
+  var stars=[new Star(),new Star(),new Star()];
+
+  stars.forEach(function(s,i){
+    setTimeout(function(){
+      s.launch();
+      setInterval(function(){s.launch();},15000);
+    },i*5000);
+  });
+
+  (function loop(){
+    ctx.clearRect(0,0,W,H);
+    stars.forEach(function(s){s.update();s.draw();});
+    requestAnimationFrame(loop);
+  })();
+})();
+
+</script>
+</body>
+</html>
