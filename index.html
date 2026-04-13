@@ -651,6 +651,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
 
@@ -1181,7 +1182,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
       <a class="fsoc" href="mailto:syjivanofficial@gmail.com" title="Email">✉</a>
       <a class="fsoc" href="tel:+919894198661" title="Call">📞</a>
       <a class="fsoc" href="#" title="LinkedIn">in</a>
-      <a class="fsoc" href="#" title="Twitter">𝕏</a>
     </div>
   </div>
 </footer>
@@ -1489,18 +1489,32 @@ window.toggleFaq=function(btn){
 };
 
 /* CONTACT FORM */
+emailjs.init('WfWfwhETKcxpFpsZN');
 document.getElementById('formBtn').addEventListener('click',function(){
   var n=document.getElementById('fn').value.trim();
   var em=document.getElementById('fe').value.trim();
+  var ph=document.getElementById('fp').value.trim();
+  var sv=document.getElementById('fs').value.trim();
   var msg=document.getElementById('fm').value.trim();
   if(!n||!em||!msg){alert('Please fill in Name, Email, and Project Details.');return;}
-  var btn=this;btn.textContent='Sending...';btn.disabled=true;
-  setTimeout(function(){
+  var btn=this;
+  btn.textContent='Sending...';btn.disabled=true;
+
+  emailjs.send('service_pjxsy9i','template_1kwhifr',{
+    name:n, email:em, phone:ph, service:sv, details:msg
+  })
+  .then(function(){
     btn.textContent='Send Message →';btn.disabled=false;
-    var ok=document.getElementById('formOk');ok.style.display='block';
+    var ok=document.getElementById('formOk');
+    ok.style.display='block';
     ['fn','fe','fp','fs','fm'].forEach(function(id){document.getElementById(id).value='';});
     setTimeout(function(){ok.style.display='none';},5000);
-  },1400);
+  })
+  .catch(function(err){
+    btn.textContent='Send Message →';btn.disabled=false;
+    alert('Failed to send. Please try again.');
+    console.error('EmailJS error:',err);
+  });
 });
 
 /* PRICING TOGGLE */
@@ -1707,7 +1721,6 @@ document.querySelectorAll('.ptoggle-btn').forEach(function(btn){
     requestAnimationFrame(loop);
   })();
 })();
-
 </script>
 </body>
 </html>
