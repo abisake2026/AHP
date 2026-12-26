@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title">
+  <title id="title">Digital marketing analytics illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#191919"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ff003c" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff003c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" rx="18" fill="url(#bg)"/>
+  <circle cx="520" cy="36" r="145" fill="#ff003c" opacity=".08"/>
+  <rect x="70" y="37" width="500" height="226" rx="12" fill="#0b0b0b" stroke="#414141"/>
+  <rect x="91" y="56" width="122" height="11" rx="5.5" fill="#dedede"/>
+  <rect x="91" y="76" width="78" height="6" rx="3" fill="#686868"/>
+  <rect x="472" y="54" width="75" height="24" rx="12" fill="#241016" stroke="#5b1727"/>
+  <circle cx="488" cy="66" r="4" fill="#ff003c"/>
+  <rect x="499" y="63" width="34" height="6" rx="3" fill="#ddd"/>
+  <rect x="91" y="100" width="135" height="54" rx="8" fill="#151515" stroke="#303030"/>
+  <rect x="244" y="100" width="135" height="54" rx="8" fill="#151515" stroke="#303030"/>
+  <rect x="397" y="100" width="150" height="54" rx="8" fill="#151515" stroke="#303030"/>
+  <rect x="105" y="113" width="52" height="6" rx="3" fill="#777"/>
+  <rect x="105" y="129" width="78" height="13" rx="6.5" fill="#e7e7e7"/>
+  <rect x="258" y="113" width="60" height="6" rx="3" fill="#777"/>
+  <rect x="258" y="129" width="82" height="13" rx="6.5" fill="#e7e7e7"/>
+  <rect x="411" y="113" width="59" height="6" rx="3" fill="#777"/>
+  <rect x="411" y="129" width="72" height="13" rx="6.5" fill="#ff003c"/>
+  <path d="M92 229V181h455" fill="none" stroke="#303030"/>
+  <path d="M110 222l63-24 55 11 62-44 57 16 67-56 59 12 58-38v130H110Z" fill="url(#area)"/>
+  <path d="m110 222 63-24 55 11 62-44 57 16 67-56 59 12 58-38" fill="none" stroke="#ff003c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="414" cy="125" r="5" fill="#ff003c" stroke="#0b0b0b" stroke-width="2"/>
+  <circle cx="531" cy="99" r="5" fill="#ff003c" stroke="#0b0b0b" stroke-width="2"/>
+</svg>

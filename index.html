@@ -3,24 +3,81 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SYJIVAN – Redefining Technology for Generations</title>
+<title>AHP TECHNOLOGIES | Web Development, AI & Digital Solutions</title>
+
+<meta name="description" content="AHP TECHNOLOGIES provides web development, mobile apps, AI solutions, CRM systems and digital product design for businesses in India.">
+
+<meta name="author" content="AHP TECHNOLOGIES">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://syjivantech.in/">
+<link rel="alternate" hreflang="en-IN" href="https://syjivantech.in/">
+
+<meta name="theme-color" content="#000000">
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="AHP TECHNOLOGIES">
+<meta property="og:title" content="AHP TECHNOLOGIES | Web Development, AI & Digital Solutions">
+<meta property="og:description" content="Web development, mobile apps, AI solutions, CRM systems and digital product design for businesses in India.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://syjivantech.in/">
+<meta property="og:image" content="https://syjivantech.in/ahp-logo.png">
+<meta property="og:image:alt" content="AHP TECHNOLOGIES — Web, AI & Digital Solutions">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@syjivantech">
+<meta name="twitter:title" content="AHP TECHNOLOGIES | Web Development, AI & Digital Solutions">
+<meta name="twitter:description" content="Web development, mobile apps, AI solutions, CRM systems and digital product design for businesses in India.">
+<meta name="twitter:image" content="https://syjivantech.in/og-image.png">
+
+
+<!-- Organization -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AHP TECHNOLOGIES",
+  "url": "https://syjivantech.in/",
+  "logo": "https://syjivantech.in/ahp-logo.png",
+  "sameAs": [
+    "https://www.instagram.com/syjivanofficial/",
+    "https://x.com/syjivantech/"
+  ]
+}
+</script>
+
+<!-- Website -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "AHP TECHNOLOGIES",
+  "url": "https://syjivantech.in/"
+}
+</script>
+
+<!-- Performance: preconnect to Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="ahp-logo.png">
 <style>
 :root{
-  --bg:#0c0c0c;
-  --bg2:#141414;
-  --bg3:#1a1a1a;
-  --bg4:#222;
+  --bg:#000000;
+  --bg2:#0d0d0d;
+  --bg3:#151515;
+  --bg4:#202020;
   --border:#2a2a2a;
-  --border2:#333;
-  --green:#b5f23d;
-  --green2:#c9ff5a;
-  --green-dim:rgba(181,242,61,0.12);
-  --green-dim2:rgba(181,242,61,0.06);
-  --white:#f5f5f5;
+  --border2:#3a3a3a;
+  --accent:#ff003c;
+  --accent-hover:#ff335f;
+  --accent-dim:rgba(255,0,60,0.12);
+  --accent-dim2:rgba(255,0,60,0.06);
+  --white:#d6d6d6;
   --white2:#a0a0a0;
   --white3:#666;
-  --text:#e8e8e8;
+  --text:#c7c7c7;
   --r:12px;
   --r2:8px;
 }
@@ -37,15 +94,16 @@ img{max-width:100%;}
 
 /* ── NAVBAR ── */
 .nav{position:fixed;top:0;left:0;right:0;z-index:9000;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid transparent;transition:all .3s;}
-.nav.scrolled{background:rgba(12,12,12,.92);backdrop-filter:blur(20px);border-bottom-color:var(--border);}
+.nav.scrolled{background:rgba(0,0,0,.92);backdrop-filter:blur(20px);border-bottom-color:var(--border);}
 .nav-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.4px;}
-.nav-logo-dot{width:8px;height:8px;background:var(--green);border-radius:50%;}
+.brand-logo{width:88px;height:30px;object-fit:contain;flex-shrink:0;}
+.nav-logo-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;}
 .nav-links{display:flex;align-items:center;gap:6px;list-style:none;}
 .nav-links a{padding:7px 14px;font-size:14px;color:var(--white2);border-radius:var(--r2);transition:all .2s;}
 .nav-links a:hover,.nav-links a.active{color:var(--white);background:var(--bg3);}
 .nav-right{display:flex;align-items:center;gap:10px;}
-.nav-btn{padding:9px 20px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:14px;font-weight:600;transition:all .2s;border:none;cursor:pointer;}
-.nav-btn:hover{background:var(--green2);transform:translateY(-1px);}
+.nav-btn{padding:9px 20px;background:var(--accent);color:#000000;border-radius:var(--r2);font-size:14px;font-weight:600;transition:all .2s;border:none;cursor:pointer;}
+.nav-btn:hover{background:var(--accent-hover);transform:translateY(-1px);}
 .hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
 .hamburger span{width:22px;height:1.5px;background:var(--white2);border-radius:2px;transition:all .3s;}
 .hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
@@ -53,16 +111,16 @@ img{max-width:100%;}
 .hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
 
 /* MOBILE MENU */
-.mob-menu{position:fixed;inset:0;z-index:8999;background:rgba(12,12,12,.98);backdrop-filter:blur(20px);display:none;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;transition:opacity .3s;}
+.mob-menu{position:fixed;inset:0;z-index:8999;background:rgba(0,0,0,.98);backdrop-filter:blur(20px);display:none;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;transition:opacity .3s;}
 .mob-menu.open{display:flex;}
 .mob-menu.visible{opacity:1;}
 .mob-menu a{font-size:28px;font-weight:600;color:var(--white2);transition:color .2s;}
-.mob-menu a:hover{color:var(--green);}
+.mob-menu a:hover{color:var(--accent);}
 .mob-close{position:absolute;top:20px;right:24px;background:var(--bg3);border:1px solid var(--border);color:var(--white2);width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
 
 /* ── HERO ── */
 .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 48px 80px;position:relative;overflow:hidden;}
-.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(181,242,61,.07) 0%,transparent 60%);pointer-events:none;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,0,60,.07) 0%,transparent 60%);pointer-events:none;}
 .hero-grid{display:none;}
 
 /* Stars canvas */
@@ -84,14 +142,14 @@ img{max-width:100%;}
 .saturn-ring{position:absolute;border-radius:50%;border:4px solid rgba(210,190,130,.4);transform:translate(-50%,-50%) rotateX(22deg);pointer-events:none;box-shadow:0 0 6px 1px rgba(210,190,130,.15);}
 @keyframes solGlow{0%,100%{opacity:.85}50%{opacity:1}}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--bg3);border:1px solid var(--border2);padding:6px 14px;border-radius:100px;font-size:13px;color:var(--white2);margin-bottom:32px;animation:fadeUp .7s .1s both;position:relative;z-index:1;}
-.hero-badge-dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:pulse 2s ease-in-out infinite;}
+.hero-badge-dot{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulse 2s ease-in-out infinite;}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
 .hero h1{font-size:clamp(44px,7vw,88px);font-weight:800;line-height:1.0;letter-spacing:-2px;margin-bottom:24px;animation:fadeUp .7s .2s both;position:relative;z-index:1;}
 .hero-sub{font-size:clamp(15px,1.8vw,18px);color:var(--white2);line-height:1.65;max-width:540px;margin:0 auto 40px;animation:fadeUp .7s .3s both;position:relative;z-index:1;}
 .hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;animation:fadeUp .7s .4s both;position:relative;z-index:1;}
-.hero h1 span{color:var(--green);}
-.btn-primary{padding:12px 24px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:15px;font-weight:600;border:none;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px;}
-.btn-primary:hover{background:var(--green2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(181,242,61,.25);}
+.hero h1 span{color:var(--accent);}
+.btn-primary{padding:12px 24px;background:var(--accent);color:#000000;border-radius:var(--r2);font-size:15px;font-weight:600;border:none;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px;}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,0,60,.25);}
 .btn-secondary{padding:12px 24px;background:transparent;color:var(--white);border-radius:var(--r2);font-size:15px;font-weight:500;border:1px solid var(--border2);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px;}
 .btn-secondary:hover{border-color:var(--white3);background:var(--bg3);}
 /* corner face clusters */
@@ -117,43 +175,116 @@ img{max-width:100%;}
 
 /* ── SECTIONS ── */
 .section{padding:96px 48px;position:relative;}
-.section-label{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--green);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
-.section-label::before{content:'';width:16px;height:1px;background:var(--green);}
+.section-label{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--accent);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
+.section-label::before{content:'';width:16px;height:1px;background:var(--accent);}
 .section-h2{font-size:clamp(32px,4vw,52px);font-weight:800;letter-spacing:-1.5px;line-height:1.08;margin-bottom:16px;}
-.section-h2 span{color:var(--green);}
+.section-h2 span{color:var(--accent);}
 .section-desc{font-size:16px;color:var(--white2);line-height:1.65;max-width:520px;}
 .section-header{max-width:1200px;margin:0 auto 64px;}
 .container{max-width:1200px;margin:0 auto;}
 
 /* ── SERVICES ── */
 .services-bg{background:var(--bg);}
+.services-hero{max-width:850px;margin:0 auto 104px;text-align:center;}
+.services-hero .section-label{justify-content:center;}
+.services-hero .section-h2{font-size:clamp(42px,7vw,80px);letter-spacing:-.04em;line-height:1.02;}
+.services-hero .section-desc{max-width:740px;margin:0 auto 14px;font-size:17px;}
+.services-hero-note{max-width:680px;margin:0 auto;color:var(--white2);font-size:15px;line-height:1.7;}
+.services-actions{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px;}
+.services-content-heading{margin-bottom:38px;}
 .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
-.svc-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:36px;position:relative;overflow:hidden;transition:border-color .3s;}
-.svc-card:hover{border-color:var(--border2);}
+.svc-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:36px;position:relative;overflow:hidden;transition:border-color .4s,transform .4s,box-shadow .4s;}
+.svc-grid .svc-card{display:flex;flex-direction:column;padding:24px;}
+.svc-card .svc-art{display:block;width:100%;height:auto;aspect-ratio:640/300;object-fit:cover;border:1px solid var(--border);border-radius:var(--r2);margin-bottom:24px;background:var(--bg3);}
+.svc-card::before{content:'';position:absolute;inset:0;border-radius:var(--r);background:radial-gradient(circle 280px at var(--mx,50%) var(--my,50%),rgba(255,0,60,.07),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none;z-index:0;}
+.svc-card::after{content:'';position:absolute;inset:-1px;border-radius:var(--r);background:conic-gradient(from var(--ga,0deg),transparent 60%,rgba(255,0,60,.35) 75%,transparent 85%);opacity:0;transition:opacity .4s;pointer-events:none;z-index:0;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:1px;}
+.svc-card:hover{border-color:rgba(255,0,60,.3);transform:translateY(-5px);box-shadow:0 20px 50px rgba(0,0,0,.35),0 0 0 1px rgba(255,0,60,.1);}
+.svc-card:hover::before{opacity:1;}
+.svc-card:hover::after{opacity:1;}
+.svc-card>*{position:relative;z-index:1;}
+@keyframes svcCardIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes shimmerBorder{from{--ga:0deg}to{--ga:360deg}}
+@property --ga{syntax:'<angle>';initial-value:0deg;inherits:false;}
+.svc-card{animation:svcCardIn .6s ease both;}
+.svc-grid .svc-card:nth-child(1){animation-delay:.05s;}
+.svc-grid .svc-card:nth-child(2){animation-delay:.15s;}
+.svc-grid .svc-card:nth-child(3){animation-delay:.25s;}
+.svc-grid .svc-card:nth-child(4){animation-delay:.35s;}
+.svc-card:hover::after{animation:shimmerBorder 2.5s linear infinite;}
 .svc-card.wide{grid-column:span 2;}
 .svc-top{margin-bottom:24px;}
-.svc-tag{display:inline-block;padding:4px 10px;background:var(--green-dim);border:1px solid rgba(181,242,61,.2);border-radius:100px;font-size:11px;font-weight:600;color:var(--green);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
+.svc-tag{display:inline-block;padding:4px 10px;background:var(--accent-dim);border:1px solid rgba(255,0,60,.2);border-radius:100px;font-size:11px;font-weight:600;color:var(--accent);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
 .svc-title{font-size:24px;font-weight:700;letter-spacing:-.5px;margin-bottom:8px;}
 .svc-desc{font-size:14px;color:var(--white2);line-height:1.6;}
+.svc-offer-heading{margin:2px 0 12px;color:var(--white3);font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;}
+.svc-offerings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;list-style:none;padding:0;}
+.svc-offerings li{display:flex;align-items:flex-start;gap:8px;color:var(--white2);font-size:12px;line-height:1.5;}
+.svc-offerings li::before{content:'+';color:var(--accent);font-size:15px;font-weight:700;line-height:1;}
+.svc-link{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:22px;color:var(--accent);font-size:13px;font-weight:700;text-decoration:none;}
+.svc-link span{font-size:18px;transition:transform .2s;}
+.svc-link:hover span{transform:translateX(4px);}
 .svc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
-.chip{padding:5px 12px;background:var(--bg3);border:1px solid var(--border);border-radius:100px;font-size:12px;color:var(--white2);}
+.chip{padding:5px 12px;background:var(--bg3);border:1px solid var(--border);border-radius:100px;font-size:12px;color:var(--white2);transition:border-color .25s,color .25s,transform .25s,box-shadow .25s;cursor:default;}
+.chip:hover{border-color:rgba(255,0,60,.45);color:var(--accent);transform:translateY(-2px) scale(1.06);box-shadow:0 4px 14px rgba(255,0,60,.15);}
+.why-block{margin-top:112px;padding-top:80px;border-top:1px solid var(--border);}
+.why-block .section-header{max-width:760px;margin:0 auto 36px;text-align:center;}
+.why-block .section-label{justify-content:center;}
+.why-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;}
+.why-card{padding:22px 18px;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);}
+.why-index{margin-bottom:24px;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1px;}
+.why-title{margin-bottom:8px;font-size:15px;font-weight:700;}
+.why-desc{color:var(--white2);font-size:12px;line-height:1.6;}
 
-/* Animated widget inside service cards */
+/* ── SVC TAG animate ── */
+.svc-tag{display:inline-block;padding:4px 10px;background:var(--accent-dim);border:1px solid rgba(255,0,60,.2);border-radius:100px;font-size:11px;font-weight:600;color:var(--accent);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;transition:box-shadow .3s,transform .3s;}
+.svc-card:hover .svc-tag{box-shadow:0 0 14px rgba(255,0,60,.25);transform:scale(1.04);}
+
+/* ── Widget row hover ── */
+.task-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:6px;margin-bottom:6px;transition:background .2s,transform .2s;}
+.task-item:hover{background:var(--bg4);transform:translateX(4px);}
+
+/* ── Progress bar animate ── */
+@keyframes progressPulse{0%,100%{box-shadow:0 0 6px rgba(255,0,60,.4)}50%{box-shadow:0 0 14px rgba(255,0,60,.7)}}
+.progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width 1.2s cubic-bezier(.4,0,.2,1);animation:progressPulse 2s ease-in-out infinite;}
+
+/* ── Code block line highlight ── */
+@keyframes codeLine{0%{background:transparent}50%{background:rgba(255,0,60,.06)}100%{background:transparent}}
+.code-block:hover .code-line{animation:codeLine 1.8s ease infinite;}
+.code-block:hover .code-line:nth-child(1){animation-delay:0s;}
+.code-block:hover .code-line:nth-child(2){animation-delay:.18s;}
+.code-block:hover .code-line:nth-child(3){animation-delay:.36s;}
+.code-block:hover .code-line:nth-child(4){animation-delay:.54s;}
+.code-block:hover .code-line:nth-child(5){animation-delay:.72s;}
+
+/* ── Chat widget message pop ── */
+@keyframes msgPop{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+.chat-msg{padding:10px 14px;border-radius:10px;font-size:12px;line-height:1.5;margin-bottom:8px;max-width:80%;animation:msgPop .45s ease both;}
+.chat-msg:nth-child(1){animation-delay:.1s;}
+.chat-msg:nth-child(2){animation-delay:.3s;}
+.chat-msg:nth-child(3){animation-delay:.5s;}
+
+/* ── Metric row slide ── */
+@keyframes metricIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
+.metric-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);animation:metricIn .5s ease both;}
+.metric-row:nth-child(2){animation-delay:.1s;}
+.metric-row:nth-child(3){animation-delay:.2s;}
+.metric-row:nth-child(4){animation-delay:.3s;}
+.metric-row:last-child{border-bottom:none;}
 .widget{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:16px;margin-top:20px;font-size:12px;}
 .widget-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
 .widget-title{font-size:11px;font-weight:600;color:var(--white2);letter-spacing:.5px;text-transform:uppercase;}
-.w-badge{padding:2px 8px;background:var(--green-dim);border:1px solid rgba(181,242,61,.2);border-radius:100px;font-size:10px;color:var(--green);font-weight:600;}
+.w-badge{padding:2px 8px;background:var(--accent-dim);border:1px solid rgba(255,0,60,.2);border-radius:100px;font-size:10px;color:var(--accent);font-weight:600;}
 .task-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:6px;margin-bottom:6px;transition:background .2s;}
 .task-item:hover{background:var(--bg4);}
 .task-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;}
-.task-dot.green{background:var(--green);}
+.task-dot.green{background:var(--accent);}
 .task-dot.yellow{background:#f5c518;}
-.task-dot.red{background:#ff5555;}
+.task-dot.red{background:#ff003c;}
 .task-dot.blue{background:#5599ff;}
 .task-name{font-size:12px;color:var(--white2);flex:1;}
 .task-time{font-size:11px;color:var(--white3);}
 .progress-bar{height:4px;background:var(--bg4);border-radius:2px;overflow:hidden;margin-top:4px;}
-.progress-fill{height:100%;background:var(--green);border-radius:2px;transition:width 1s ease;}
+.progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width 1s ease;}
 /* Code widget */
 .code-block{background:#0d1117;border:1px solid var(--border);border-radius:var(--r2);padding:16px;font-family:'Geist Mono',monospace;font-size:11px;line-height:1.7;margin-top:20px;overflow:hidden;}
 .code-line{display:flex;gap:12px;}
@@ -167,17 +298,17 @@ img{max-width:100%;}
 .chat-widget{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:16px;margin-top:20px;}
 .chat-msg{padding:10px 14px;border-radius:10px;font-size:12px;line-height:1.5;margin-bottom:8px;max-width:80%;}
 .chat-msg.ai{background:var(--bg4);color:var(--white2);}
-.chat-msg.user{background:var(--green-dim);border:1px solid rgba(181,242,61,.2);color:var(--white);margin-left:auto;}
+.chat-msg.user{background:var(--accent-dim);border:1px solid rgba(255,0,60,.2);color:var(--white);margin-left:auto;}
 .chat-input{display:flex;align-items:center;gap:8px;background:var(--bg4);border:1px solid var(--border);border-radius:8px;padding:8px 12px;margin-top:12px;}
 .chat-input input{background:none;border:none;outline:none;font-size:12px;color:var(--white2);flex:1;font-family:'Geist',sans-serif;}
-.chat-send{width:24px;height:24px;background:var(--green);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#0c0c0c;cursor:pointer;flex-shrink:0;}
+.chat-send{width:24px;height:24px;background:var(--accent);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#000000;cursor:pointer;flex-shrink:0;}
 /* Metric widget */
 .metric-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);}
 .metric-row:last-child{border-bottom:none;}
 .metric-label{font-size:12px;color:var(--white2);}
 .metric-val{font-size:13px;font-weight:700;color:var(--white);}
 .metric-badge{padding:2px 8px;border-radius:100px;font-size:10px;font-weight:600;}
-.metric-badge.up{background:rgba(181,242,61,.12);color:var(--green);}
+.metric-badge.up{background:rgba(255,0,60,.12);color:var(--accent);}
 .metric-badge.neutral{background:rgba(255,255,255,.08);color:var(--white2);}
 
 /* ── STATS ── */
@@ -195,20 +326,20 @@ img{max-width:100%;}
 }
 .stat-item::before{
   content:'';position:absolute;inset:0;border-radius:16px;
-  background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(181,242,61,.07),transparent 70%);
+  background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,0,60,.07),transparent 70%);
   opacity:0;transition:opacity .35s;
 }
 .stat-item::after{
   content:'';position:absolute;
   top:-60%;left:-60%;width:220%;height:220%;
-  background:conic-gradient(from 0deg,transparent 60%,rgba(181,242,61,.12) 80%,transparent 100%);
+  background:conic-gradient(from 0deg,transparent 60%,rgba(255,0,60,.12) 80%,transparent 100%);
   animation:statSpin 6s linear infinite;
   opacity:0;transition:opacity .35s;
 }
 .stat-item:hover{
-  border-color:rgba(181,242,61,.35);
+  border-color:rgba(255,0,60,.35);
   transform:translateY(-6px);
-  box-shadow:0 20px 48px rgba(0,0,0,.35),0 0 0 1px rgba(181,242,61,.12);
+  box-shadow:0 20px 48px rgba(0,0,0,.35),0 0 0 1px rgba(255,0,60,.12);
 }
 .stat-item:hover::before{opacity:1;}
 .stat-item:hover::after{opacity:1;}
@@ -216,7 +347,7 @@ img{max-width:100%;}
 
 .stat-icon{
   width:44px;height:44px;border-radius:12px;
-  background:var(--green-dim);border:1px solid rgba(181,242,61,.2);
+  background:var(--accent-dim);border:1px solid rgba(255,0,60,.2);
   display:flex;align-items:center;justify-content:center;
   font-size:20px;margin:0 auto 18px;
   position:relative;z-index:1;
@@ -224,14 +355,14 @@ img{max-width:100%;}
 }
 .stat-item:hover .stat-icon{
   transform:scale(1.12);
-  box-shadow:0 0 20px 4px rgba(181,242,61,.3);
+  box-shadow:0 0 20px 4px rgba(255,0,60,.3);
 }
 .stat-num{
   font-size:clamp(40px,4.5vw,58px);font-weight:800;
   letter-spacing:-2px;color:var(--white);line-height:1;
   position:relative;z-index:1;
 }
-.stat-num span{color:var(--green);}
+.stat-num span{color:var(--accent);}
 .stat-label{
   font-size:13px;color:var(--white3);margin-top:8px;
   letter-spacing:.3px;position:relative;z-index:1;
@@ -244,9 +375,9 @@ img{max-width:100%;}
 }
 .stat-bar-fill{
   height:100%;border-radius:2px;
-  background:linear-gradient(90deg,var(--green),var(--green2));
+  background:linear-gradient(90deg,var(--accent),var(--accent-hover));
   width:0%;transition:width 1.4s cubic-bezier(.22,1,.36,1);
-  box-shadow:0 0 8px 2px rgba(181,242,61,.5);
+  box-shadow:0 0 8px 2px rgba(255,0,60,.5);
 }
 
 /* ── PROCESS ── */
@@ -260,7 +391,7 @@ img{max-width:100%;}
   top:52px;left:calc(12.5% + 20px);
   right:calc(12.5% + 20px);
   height:1px;
-  background:linear-gradient(90deg,transparent,rgba(181,242,61,.3) 20%,rgba(181,242,61,.3) 80%,transparent);
+  background:linear-gradient(90deg,transparent,rgba(255,0,60,.3) 20%,rgba(255,0,60,.3) 80%,transparent);
   z-index:0;
 }
 .process-step{
@@ -275,13 +406,13 @@ img{max-width:100%;}
 }
 .process-step::before{
   content:'';position:absolute;inset:0;border-radius:16px;
-  background:radial-gradient(ellipse 100% 80% at 50% 0%,rgba(181,242,61,.06),transparent 65%);
+  background:radial-gradient(ellipse 100% 80% at 50% 0%,rgba(255,0,60,.06),transparent 65%);
   opacity:0;transition:opacity .4s;
 }
 .process-step:hover{
-  border-color:rgba(181,242,61,.3);
+  border-color:rgba(255,0,60,.3);
   transform:translateY(-8px);
-  box-shadow:0 24px 56px rgba(0,0,0,.4),0 0 0 1px rgba(181,242,61,.1);
+  box-shadow:0 24px 56px rgba(0,0,0,.4),0 0 0 1px rgba(255,0,60,.1);
 }
 .process-step:hover::before{opacity:1;}
 
@@ -289,21 +420,21 @@ img{max-width:100%;}
 .step-num{
   display:inline-flex;align-items:center;justify-content:center;
   width:36px;height:36px;border-radius:50%;
-  background:var(--green);color:#0c0c0c;
+  background:var(--accent);color:#000000;
   font-size:11px;font-weight:800;letter-spacing:.5px;
   margin:0 auto 20px;
-  box-shadow:0 0 0 6px rgba(181,242,61,.12),0 0 0 12px rgba(181,242,61,.05);
+  box-shadow:0 0 0 6px rgba(255,0,60,.12),0 0 0 12px rgba(255,0,60,.05);
   transition:box-shadow .4s,transform .4s;
   position:relative;z-index:1;
 }
 .process-step:hover .step-num{
-  box-shadow:0 0 0 8px rgba(181,242,61,.2),0 0 0 16px rgba(181,242,61,.08);
+  box-shadow:0 0 0 8px rgba(255,0,60,.2),0 0 0 16px rgba(255,0,60,.08);
   transform:scale(1.1);
 }
 /* pulse ring on hover */
 .step-num::after{
   content:'';position:absolute;inset:-6px;border-radius:50%;
-  border:1px solid rgba(181,242,61,.4);
+  border:1px solid rgba(255,0,60,.4);
   opacity:0;transform:scale(.8);
   transition:opacity .4s,transform .4s;
 }
@@ -313,14 +444,14 @@ img{max-width:100%;}
   font-size:32px;margin-bottom:16px;
   display:block;
   transition:transform .4s;
-  filter:drop-shadow(0 0 0px rgba(181,242,61,0));
+  filter:drop-shadow(0 0 0px rgba(255,0,60,0));
 }
 .process-step:hover .step-icon{
   transform:scale(1.18) translateY(-2px);
-  filter:drop-shadow(0 4px 12px rgba(181,242,61,.4));
+  filter:drop-shadow(0 4px 12px rgba(255,0,60,.4));
 }
 .step-title{font-size:16px;font-weight:700;letter-spacing:-.3px;margin-bottom:10px;transition:color .3s;}
-.process-step:hover .step-title{color:var(--green);}
+.process-step:hover .step-title{color:var(--accent);}
 .step-desc{font-size:13px;color:var(--white2);line-height:1.65;}
 
 /* staggered slide-up entrance */
@@ -335,17 +466,89 @@ img{max-width:100%;}
 .cases-scroll{display:flex;gap:20px;overflow-x:auto;padding-bottom:16px;scrollbar-width:none;cursor:grab;}
 .cases-scroll::-webkit-scrollbar{display:none;}
 .cases-scroll:active{cursor:grabbing;}
-.case-card{flex-shrink:0;width:360px;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:32px;transition:border-color .3s;}
-.case-card:hover{border-color:var(--border2);}
-.case-quote{font-size:16px;font-weight:600;letter-spacing:-.3px;line-height:1.5;margin-bottom:24px;color:var(--white);}
+
+/* Card base + entrance */
+@keyframes caseCardIn{from{opacity:0;transform:translateY(32px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.case-card{
+  flex-shrink:0;width:360px;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:var(--r);
+  padding:32px;
+  position:relative;overflow:hidden;
+  opacity:0;
+  transition:border-color .4s,transform .4s,box-shadow .4s;
+}
+.case-card.case-visible{animation:caseCardIn .6s cubic-bezier(.22,1,.36,1) both;}
+.case-card:nth-child(1).case-visible{animation-delay:.05s;}
+.case-card:nth-child(2).case-visible{animation-delay:.15s;}
+.case-card:nth-child(3).case-visible{animation-delay:.25s;}
+.case-card:nth-child(4).case-visible{animation-delay:.35s;}
+
+/* Shimmer border sweep on hover */
+@property --cga{syntax:'<angle>';initial-value:0deg;inherits:false;}
+@keyframes caseShimmer{from{--cga:0deg}to{--cga:360deg}}
+.case-card::after{
+  content:'';position:absolute;inset:-1px;border-radius:var(--r);
+  background:conic-gradient(from var(--cga,0deg),transparent 55%,rgba(255,0,60,.4) 70%,transparent 82%);
+  opacity:0;transition:opacity .35s;pointer-events:none;
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;padding:1px;
+}
+.case-card:hover::after{opacity:1;animation:caseShimmer 2.8s linear infinite;}
+
+/* Spotlight glow follows mouse */
+.case-card::before{
+  content:'';position:absolute;inset:0;border-radius:var(--r);
+  background:radial-gradient(circle 220px at var(--cx,50%) var(--cy,50%),rgba(255,0,60,.07),transparent 70%);
+  opacity:0;transition:opacity .35s;pointer-events:none;z-index:0;
+}
+.case-card:hover::before{opacity:1;}
+.case-card>*{position:relative;z-index:1;}
+
+.case-card:hover{
+  border-color:rgba(255,0,60,.3);
+  transform:translateY(-5px);
+  box-shadow:0 22px 52px rgba(0,0,0,.35),0 0 0 1px rgba(255,0,60,.1);
+}
+
+/* Quote highlight on hover */
+.case-quote{font-size:16px;font-weight:600;letter-spacing:-.3px;line-height:1.5;margin-bottom:24px;color:var(--white);transition:color .3s;}
+.case-card:hover .case-quote{color:#fff;}
+
 .case-impact{margin-bottom:24px;}
 .case-impact-label{font-size:11px;font-weight:600;color:var(--white3);letter-spacing:.5px;text-transform:uppercase;margin-bottom:12px;}
 .case-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
-.case-metric{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:10px 12px;}
-.case-metric-num{font-size:18px;font-weight:800;color:var(--green);letter-spacing:-.5px;}
+
+/* Metric tile animate */
+@keyframes metricTileIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+.case-metric{
+  background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:10px 12px;
+  transition:border-color .3s,box-shadow .3s,transform .3s;
+}
+.case-card:hover .case-metric{animation:metricTileIn .4s ease both;}
+.case-card:hover .case-metric:nth-child(1){animation-delay:.0s;}
+.case-card:hover .case-metric:nth-child(2){animation-delay:.07s;}
+.case-card:hover .case-metric:nth-child(3){animation-delay:.14s;}
+.case-card:hover .case-metric:nth-child(4){animation-delay:.21s;}
+.case-metric:hover{border-color:rgba(255,0,60,.35);box-shadow:0 4px 16px rgba(255,0,60,.12);transform:scale(1.04);}
+.case-metric-num{font-size:18px;font-weight:800;color:var(--accent);letter-spacing:-.5px;}
 .case-metric-label{font-size:11px;color:var(--white3);margin-top:2px;}
+
+/* Client row */
 .case-client{display:flex;align-items:center;gap:10px;padding-top:16px;border-top:1px solid var(--border);}
-.case-avatar{width:36px;height:36px;border-radius:50%;background:var(--bg4);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--green);flex-shrink:0;}
+
+/* Avatar pulse */
+@keyframes avatarPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,0,60,.4)}60%{box-shadow:0 0 0 7px rgba(255,0,60,0)}}
+.case-avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--bg4);
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;color:var(--accent);flex-shrink:0;
+  transition:transform .3s;
+}
+.case-card:hover .case-avatar{animation:avatarPulse 1.4s ease-in-out infinite;transform:scale(1.1);}
+
 .case-client-name{font-size:13px;font-weight:600;color:var(--white);}
 .case-client-role{font-size:12px;color:var(--white3);}
 
@@ -367,19 +570,19 @@ img{max-width:100%;}
 /* spotlight layer — follows mouse via JS */
 .benefit-spot{
   position:absolute;inset:0;border-radius:18px;
-  background:radial-gradient(circle 180px at 50% 50%,rgba(181,242,61,.09),transparent 70%);
+  background:radial-gradient(circle 180px at 50% 50%,rgba(255,0,60,.09),transparent 70%);
   opacity:0;transition:opacity .3s;pointer-events:none;
 }
 .benefit:hover .benefit-spot{opacity:1;}
 .benefit:hover{
-  border-color:rgba(181,242,61,.28);
-  box-shadow:0 20px 52px rgba(0,0,0,.38),0 0 0 1px rgba(181,242,61,.08);
+  border-color:rgba(255,0,60,.28);
+  box-shadow:0 20px 52px rgba(0,0,0,.38),0 0 0 1px rgba(255,0,60,.08);
 }
 /* top accent line that slides in */
 .benefit::before{
   content:'';position:absolute;top:0;left:50%;
   width:0;height:2px;border-radius:0 0 2px 2px;
-  background:linear-gradient(90deg,transparent,var(--green),transparent);
+  background:linear-gradient(90deg,transparent,var(--accent),transparent);
   transition:width .5s ease,left .5s ease;
 }
 .benefit:hover::before{width:60%;left:20%;}
@@ -388,12 +591,12 @@ img{max-width:100%;}
 .benefit-num{
   position:absolute;top:16px;right:20px;
   font-size:52px;font-weight:900;
-  color:rgba(181,242,61,.05);
+  color:rgba(255,0,60,.05);
   line-height:1;letter-spacing:-2px;
   pointer-events:none;
   transition:color .4s;
 }
-.benefit:hover .benefit-num{color:rgba(181,242,61,.09);}
+.benefit:hover .benefit-num{color:rgba(255,0,60,.09);}
 
 .benefit-icon{
   width:52px;height:52px;border-radius:14px;
@@ -404,17 +607,17 @@ img{max-width:100%;}
   position:relative;z-index:1;
 }
 .benefit:hover .benefit-icon{
-  background:var(--green-dim);
-  border-color:rgba(181,242,61,.3);
+  background:var(--accent-dim);
+  border-color:rgba(255,0,60,.3);
   transform:translateY(-3px) scale(1.08);
-  box-shadow:0 8px 24px rgba(181,242,61,.2);
+  box-shadow:0 8px 24px rgba(255,0,60,.2);
 }
 .benefit-title{
   font-size:16px;font-weight:700;letter-spacing:-.3px;
   margin-bottom:10px;position:relative;z-index:1;
   transition:color .3s;
 }
-.benefit:hover .benefit-title{color:var(--green);}
+.benefit:hover .benefit-title{color:var(--accent);}
 .benefit-desc{
   font-size:13px;color:var(--white2);line-height:1.68;
   position:relative;z-index:1;
@@ -432,24 +635,24 @@ img{max-width:100%;}
 /* ── PRICING ── */
 .pricing-toggle{display:inline-flex;background:var(--bg3);border:1px solid var(--border);border-radius:100px;padding:4px;gap:4px;margin-bottom:48px;}
 .ptoggle-btn{padding:8px 20px;border-radius:100px;font-size:14px;font-weight:500;cursor:pointer;border:none;background:transparent;color:var(--white2);transition:all .2s;}
-.ptoggle-btn.active{background:var(--white);color:#0c0c0c;font-weight:600;}
+.ptoggle-btn.active{background:var(--white);color:#000000;font-weight:600;}
 .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
 .price-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:32px;position:relative;transition:border-color .3s;}
-.price-card.popular{border-color:var(--green);background:var(--bg3);}
+.price-card.popular{border-color:var(--accent);background:var(--bg3);}
 .price-card:hover{border-color:var(--border2);}
-.price-card.popular:hover{border-color:var(--green2);}
-.popular-badge{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--green);color:#0c0c0c;font-size:11px;font-weight:700;padding:4px 14px;border-radius:0 0 var(--r2) var(--r2);letter-spacing:.5px;text-transform:uppercase;}
+.price-card.popular:hover{border-color:var(--accent-hover);}
+.popular-badge{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--accent);color:#000000;font-size:11px;font-weight:700;padding:4px 14px;border-radius:0 0 var(--r2) var(--r2);letter-spacing:.5px;text-transform:uppercase;}
 .price-plan{font-size:13px;font-weight:600;color:var(--white2);letter-spacing:.5px;text-transform:uppercase;margin-bottom:12px;}
 .price-amount{font-size:42px;font-weight:800;letter-spacing:-1.5px;margin-bottom:6px;}
 .price-amount sub{font-size:16px;font-weight:500;color:var(--white2);letter-spacing:0;}
 .price-desc{font-size:13px;color:var(--white3);margin-bottom:28px;}
 .price-btn{width:100%;padding:11px;border-radius:var(--r2);font-size:14px;font-weight:600;cursor:pointer;border:1px solid var(--border);background:transparent;color:var(--white);transition:all .2s;margin-bottom:28px;}
 .price-btn:hover{background:var(--bg4);}
-.price-card.popular .price-btn{background:var(--green);color:#0c0c0c;border-color:transparent;}
-.price-card.popular .price-btn:hover{background:var(--green2);}
+.price-card.popular .price-btn{background:var(--accent);color:#000000;border-color:transparent;}
+.price-card.popular .price-btn:hover{background:var(--accent-hover);}
 .price-features{display:flex;flex-direction:column;gap:10px;}
 .price-feature{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--white2);}
-.price-feature::before{content:'✓';width:18px;height:18px;background:var(--green-dim);border:1px solid rgba(181,242,61,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--green);flex-shrink:0;line-height:18px;text-align:center;}
+.price-feature::before{content:'✓';width:18px;height:18px;background:var(--accent-dim);border:1px solid rgba(255,0,60,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--accent);flex-shrink:0;line-height:18px;text-align:center;}
 
 /* ── TEAM CARDS ── */
 .team-grid{
@@ -471,14 +674,14 @@ img{max-width:100%;}
 }
 .team-banner-bg{
   position:absolute;inset:0;
-  background:linear-gradient(135deg,var(--bg3) 0%,rgba(181,242,61,.08) 100%);
+  background:linear-gradient(135deg,var(--bg3) 0%,rgba(255,0,60,.08) 100%);
   transition:opacity .4s;
 }
 .team-card:hover .team-banner-bg{opacity:1.4;}
 /* animated shimmer on banner */
 .team-banner::after{
   content:'';position:absolute;inset:0;
-  background:linear-gradient(105deg,transparent 40%,rgba(181,242,61,.12) 50%,transparent 60%);
+  background:linear-gradient(105deg,transparent 40%,rgba(255,0,60,.12) 50%,transparent 60%);
   transform:translateX(-100%);
   transition:transform .7s ease;
 }
@@ -492,20 +695,158 @@ img{max-width:100%;}
   background:var(--bg3);
   border:3px solid var(--bg2);
   display:flex;align-items:center;justify-content:center;
-  font-size:22px;font-weight:800;color:var(--green);
+  font-size:22px;font-weight:800;color:var(--accent);
   margin-top:-36px;margin-bottom:14px;
   position:relative;z-index:1;
   box-shadow:0 0 0 1px var(--border),0 8px 24px rgba(0,0,0,.4);
   transition:box-shadow .4s,transform .4s;
 }
 .team-card:hover .team-avatar{
-  box-shadow:0 0 0 2px rgba(181,242,61,.4),0 0 20px 4px rgba(181,242,61,.2),0 8px 24px rgba(0,0,0,.4);
+  box-shadow:0 0 0 2px rgba(255,0,60,.4),0 0 20px 4px rgba(255,0,60,.2),0 8px 24px rgba(0,0,0,.4);
   transform:scale(1.06);
 }
+.team-avatar-img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;}
+
+/* ══════════════════════════════════
+   PROFILE-STYLE TEAM CARD (Abisake)
+══════════════════════════════════ */
+@keyframes profileCardIn{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes waveShift{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes ringPop{0%,100%{box-shadow:0 0 0 0 rgba(255,0,60,.5)}60%{box-shadow:0 0 0 10px rgba(255,0,60,0)}}
+@keyframes profileChipIn{from{opacity:0;transform:scale(.7) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes profileGlow{0%,100%{opacity:.15}50%{opacity:.32}}
+
+/* card shell */
+.team-card-profile{
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:0;
+  overflow:hidden;
+  text-align:center;
+  animation:profileCardIn .7s .05s cubic-bezier(.22,1,.36,1) both;
+  transition:transform .4s,box-shadow .4s,border-color .4s;
+  position:relative;
+}
+.team-card-profile:hover{
+  transform:translateY(-7px);
+  border-color:rgba(255,0,60,.35);
+  box-shadow:0 28px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,0,60,.12);
+}
+
+/* spinning conic border on hover */
+@property --prba{syntax:'<angle>';initial-value:0deg;inherits:false;}
+@keyframes profileBorderSpin{from{--prba:0deg}to{--prba:360deg}}
+.team-card-profile::before{
+  content:'';position:absolute;inset:-1px;border-radius:24px;
+  background:conic-gradient(from var(--prba,0deg),transparent 55%,rgba(255,0,60,.5) 68%,transparent 80%);
+  opacity:0;transition:opacity .4s;pointer-events:none;z-index:0;
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;padding:1px;
+}
+.team-card-profile:hover::before{opacity:1;animation:profileBorderSpin 3s linear infinite;}
+.team-card-profile::after{display:none;}
+
+/* banner */
+.team-banner-profile{
+  height:130px;
+  position:relative;overflow:hidden;
+  border-radius:24px 24px 0 0;
+  background:linear-gradient(135deg,#33000c 0%,#520013 40%,rgba(255,0,60,.18) 100%);
+}
+/* animated wavy shimmer line at bottom of banner */
+.team-banner-wave{
+  position:absolute;bottom:-2px;left:0;
+  width:200%;height:40px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40'%3E%3Cpath d='M0,20 C200,40 400,0 600,20 C800,40 1000,0 1200,20 L1200,40 L0,40 Z' fill='%23141414'/%3E%3C/svg%3E") repeat-x bottom;
+  background-size:600px 40px;
+  animation:waveShift 4s linear infinite;
+}
+/* radial glow on banner */
+.team-banner-profile::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 80% 100% at 50% 60%,rgba(255,0,60,.18) 0%,transparent 70%);
+  animation:profileGlow 3s ease-in-out infinite;
+  pointer-events:none;
+}
+/* shimmer sweep on hover */
+.team-banner-profile::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(105deg,transparent 35%,rgba(255,0,60,.18) 50%,transparent 65%);
+  transform:translateX(-120%);transition:none;
+}
+.team-card-profile:hover .team-banner-profile::after{
+  transition:transform .7s ease;
+  transform:translateX(120%);
+}
+
+/* centered avatar — overlaps banner */
+.team-avatar-profile{
+  width:90px;height:90px;
+  border-radius:50%;
+  border:4px solid var(--bg2);
+  margin:-45px auto 16px;
+  position:relative;z-index:2;
+  box-shadow:0 0 0 2px rgba(255,0,60,.3),0 10px 28px rgba(0,0,0,.5);
+  transition:transform .4s,box-shadow .4s;
+  background:var(--bg3);
+}
+.team-card-profile:hover .team-avatar-profile{
+  transform:scale(1.08) translateY(-3px);
+  box-shadow:0 0 0 3px rgba(255,0,60,.55),0 0 24px 6px rgba(255,0,60,.18),0 12px 32px rgba(0,0,0,.5);
+  animation:ringPop 1.4s ease-in-out infinite;
+}
+.team-avatar-ring{
+  position:absolute;inset:-6px;border-radius:50%;
+  border:2px solid rgba(255,0,60,.0);
+  transition:border-color .4s;
+}
+.team-card-profile:hover .team-avatar-ring{border-color:rgba(255,0,60,.3);}
+
+/* body */
+.team-body-profile{
+  padding:0 28px 28px;
+  position:relative;z-index:1;
+}
+.team-card-profile .team-name{
+  font-size:20px;font-weight:800;letter-spacing:-.4px;
+  margin-bottom:6px;
+  transition:color .3s,text-shadow .3s;
+}
+.team-card-profile:hover .team-name{
+  color:var(--accent);
+  text-shadow:0 0 20px rgba(255,0,60,.3);
+}
+.team-card-profile .team-role{
+  font-size:11px;font-weight:700;color:var(--accent);
+  letter-spacing:.8px;text-transform:uppercase;
+  margin-bottom:16px;opacity:.85;
+}
+.team-card-profile .team-bio{
+  font-size:13px;color:var(--white2);line-height:1.7;
+  margin-bottom:20px;
+}
+.team-card-profile .team-chips{
+  display:flex;flex-wrap:wrap;gap:6px;justify-content:center;
+}
+.team-card-profile .team-chip{
+  padding:5px 14px;
+  background:var(--bg3);border:1px solid var(--border);
+  border-radius:100px;font-size:11px;color:var(--white2);
+  transition:background .3s,border-color .3s,color .3s,transform .25s;
+}
+.team-card-profile:hover .team-chip:nth-child(1){animation:profileChipIn .35s .05s ease both;}
+.team-card-profile:hover .team-chip:nth-child(2){animation:profileChipIn .35s .13s ease both;}
+.team-card-profile:hover .team-chip:nth-child(3){animation:profileChipIn .35s .21s ease both;}
+.team-card-profile:hover .team-chip{
+  background:var(--accent-dim);
+  border-color:rgba(255,0,60,.3);
+  color:var(--accent);
+}
 .team-name{font-size:18px;font-weight:700;letter-spacing:-.3px;margin-bottom:4px;transition:color .3s;}
-.team-card:hover .team-name{color:var(--green);}
+.team-card:hover .team-name{color:var(--accent);}
 .team-role{
-  font-size:11px;font-weight:600;color:var(--green);
+  font-size:11px;font-weight:600;color:var(--accent);
   letter-spacing:.6px;text-transform:uppercase;
   margin-bottom:14px;opacity:.8;
 }
@@ -518,16 +859,16 @@ img{max-width:100%;}
   transition:background .3s,border-color .3s,color .3s;
 }
 .team-card:hover .team-chip{
-  background:var(--green-dim);
-  border-color:rgba(181,242,61,.25);
-  color:var(--green);
+  background:var(--accent-dim);
+  border-color:rgba(255,0,60,.25);
+  color:var(--accent);
 }
 /* bottom glow line */
 .team-card::after{
   content:'';position:absolute;
   bottom:0;left:50%;transform:translateX(-50%);
   width:0;height:2px;border-radius:2px;
-  background:linear-gradient(90deg,transparent,var(--green),transparent);
+  background:linear-gradient(90deg,transparent,var(--accent),transparent);
   transition:width .5s ease;
 }
 .team-card:hover::after{width:70%;}
@@ -537,10 +878,10 @@ img{max-width:100%;}
 .testi-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:28px;transition:border-color .3s;}
 .testi-card:hover{border-color:var(--border2);}
 .testi-stars{display:flex;gap:3px;margin-bottom:16px;}
-.star{color:var(--green);font-size:13px;}
+.star{color:var(--accent);font-size:13px;}
 .testi-quote{font-size:14px;color:var(--white2);line-height:1.65;margin-bottom:20px;}
 .testi-person{display:flex;align-items:center;gap:10px;}
-.testi-av{width:36px;height:36px;border-radius:50%;background:var(--bg3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--green);}
+.testi-av{width:36px;height:36px;border-radius:50%;background:var(--bg3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--accent);}
 .testi-name{font-size:13px;font-weight:600;color:var(--white);}
 .testi-role{font-size:12px;color:var(--white3);}
 
@@ -550,7 +891,7 @@ img{max-width:100%;}
 .faq-q{width:100%;text-align:left;padding:22px 28px;font-size:15px;font-weight:600;color:var(--white);background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;transition:background .2s;letter-spacing:-.2px;}
 .faq-q:hover{background:var(--bg3);}
 .faq-icon{width:24px;height:24px;background:var(--bg4);border:1px solid var(--border2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--white2);flex-shrink:0;transition:all .3s;}
-.faq-item.open .faq-icon{background:var(--green-dim);border-color:rgba(181,242,61,.3);color:var(--green);}
+.faq-item.open .faq-icon{background:var(--accent-dim);border-color:rgba(255,0,60,.3);color:var(--accent);}
 .faq-a{display:none;padding:0 28px 22px;font-size:14px;color:var(--white2);line-height:1.65;}
 .faq-item.open .faq-a{display:block;}
 
@@ -570,18 +911,34 @@ img{max-width:100%;}
 .ci-icon{width:38px;height:38px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;}
 .ci-label{font-size:11px;font-weight:600;color:var(--white3);letter-spacing:.5px;text-transform:uppercase;margin-bottom:3px;}
 .ci-val{font-size:14px;color:var(--white2);line-height:1.5;}
-.ci-val a{color:var(--green);}
+.ci-val a{color:var(--accent);}
 .contact-form{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:36px;}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
 .fg{display:flex;flex-direction:column;gap:6px;}
 .fg label{font-size:11px;font-weight:600;color:var(--white3);letter-spacing:.5px;text-transform:uppercase;}
 .fg input,.fg textarea,.fg select{background:var(--bg3);border:1px solid var(--border);color:var(--white);padding:11px 14px;border-radius:var(--r2);font-family:'Geist',sans-serif;font-size:14px;outline:none;transition:border-color .2s;resize:none;width:100%;}
-.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--green);}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--accent);}
 .fg select option{background:var(--bg3);}
 .fg textarea{height:110px;}
-.form-submit{width:100%;padding:12px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:15px;font-weight:700;border:none;cursor:pointer;transition:all .2s;margin-top:4px;font-family:'Geist',sans-serif;}
-.form-submit:hover{background:var(--green2);}
-.form-ok{display:none;text-align:center;padding:12px;color:var(--green);font-size:13px;border:1px solid rgba(181,242,61,.2);border-radius:var(--r2);background:var(--green-dim);margin-top:10px;}
+.form-submit{width:100%;padding:12px;background:var(--accent);color:#000000;border-radius:var(--r2);font-size:15px;font-weight:700;border:none;cursor:pointer;transition:all .2s;margin-top:4px;font-family:'Geist',sans-serif;}
+.form-submit:hover{background:var(--accent-hover);}
+.form-ok{display:none;text-align:center;padding:12px;color:var(--accent);font-size:13px;border:1px solid rgba(255,0,60,.2);border-radius:var(--r2);background:var(--accent-dim);margin-top:10px;}
+
+/* ── MAP CARD ── */
+@keyframes mapFadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pinPulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.25);opacity:.4}}
+@keyframes ringExpand{0%{transform:scale(0.4);opacity:.8}100%{transform:scale(2.4);opacity:0}}
+@keyframes glowPulse{0%,100%{opacity:.18}50%{opacity:.38}}
+.map-card{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--border);margin-bottom:24px;background:var(--bg2);animation:mapFadeIn .7s ease both;transition:border-color .3s,transform .3s,box-shadow .3s;}
+.map-card:hover{border-color:rgba(255,0,60,.35);transform:translateY(-3px);box-shadow:0 12px 40px rgba(255,0,60,.1);}
+.map-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,rgba(255,0,60,.12) 0%,transparent 70%);animation:glowPulse 3s ease-in-out infinite;z-index:1;}
+.map-frame-wrap{position:relative;width:100%;}
+.map-iframe{display:block;width:100%;height:190px;border:0;filter:invert(1) hue-rotate(180deg) brightness(0.82) contrast(1.05);border-radius:var(--r) var(--r) 0 0;}
+.map-overlay-pin{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:3;}
+.pin-dot{display:block;width:12px;height:12px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 3px rgba(255,0,60,.3);animation:pinPulse 2s ease-in-out infinite;}
+.pin-ring{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(0.4);display:block;width:36px;height:36px;border:2px solid var(--accent);border-radius:50%;opacity:0;animation:ringExpand 2s ease-out infinite;}
+.map-open-link{display:flex;align-items:center;gap:7px;padding:11px 16px;font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.4px;text-transform:uppercase;background:var(--bg3);border-top:1px solid var(--border);text-decoration:none;transition:background .2s,color .2s;}
+.map-open-link:hover{background:rgba(255,0,60,.08);color:#fff;}
 
 /* ── FOOTER ── */
 footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px 32px;}
@@ -590,8 +947,8 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 .footer-brand-desc{font-size:13px;color:var(--white3);line-height:1.65;margin-bottom:20px;}
 .footer-newsletter{display:flex;gap:8px;}
 .footer-newsletter input{flex:1;padding:9px 14px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);font-size:13px;color:var(--white);outline:none;font-family:'Geist',sans-serif;}
-.footer-newsletter input:focus{border-color:var(--green);}
-.footer-newsletter button{padding:9px 16px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:13px;font-weight:600;border:none;cursor:pointer;white-space:nowrap;}
+.footer-newsletter input:focus{border-color:var(--accent);}
+.footer-newsletter button{padding:9px 16px;background:var(--accent);color:#000000;border-radius:var(--r2);font-size:13px;font-weight:600;border:none;cursor:pointer;white-space:nowrap;}
 .footer-col h4{font-size:12px;font-weight:700;color:var(--white);letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;}
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
 .footer-col ul li a{font-size:13px;color:var(--white3);transition:color .2s;}
@@ -600,12 +957,264 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 .footer-copy{font-size:12px;color:var(--white3);}
 .footer-socials{display:flex;gap:8px;}
 .fsoc{width:32px;height:32px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--white3);transition:all .2s;text-decoration:none;}
-.fsoc:hover{border-color:var(--green);color:var(--green);}
+.fsoc:hover{border-color:var(--accent);color:var(--accent);}
+
+/* ── WHATSAPP FLOAT ── */
+@keyframes waRingPulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.65);opacity:0}100%{transform:scale(1.65);opacity:0}}
+@keyframes waIn{from{opacity:0;transform:translateY(20px) scale(.8)}to{opacity:1;transform:translateY(0) scale(1)}}
+.wa-float{
+  position:fixed;bottom:28px;right:28px;z-index:9999;
+  display:flex;align-items:center;justify-content:center;
+  width:56px;height:56px;border-radius:50%;
+  text-decoration:none;
+  animation:waIn .5s .8s cubic-bezier(.22,1,.36,1) both;
+  transition:transform .3s,box-shadow .3s;
+  box-shadow:0 6px 24px rgba(37,211,102,.35);
+}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 10px 32px rgba(37,211,102,.5);}
+.wa-ring{
+  position:absolute;inset:0;border-radius:50%;
+  border:2px solid rgba(37,211,102,.6);
+  animation:waRingPulse 2s ease-out infinite;
+}
+.wa-icon{width:56px;height:56px;border-radius:50%;flex-shrink:0;}
+.wa-tooltip{
+  position:absolute;right:68px;
+  background:#1a1a1a;color:#fff;
+  font-size:12px;font-weight:600;
+  padding:6px 12px;border-radius:8px;
+  white-space:nowrap;pointer-events:none;
+  border:1px solid rgba(255,255,255,.1);
+  opacity:0;transform:translateX(8px);
+  transition:opacity .25s,transform .25s;
+  font-family:'Geist',sans-serif;
+}
+.wa-tooltip::after{
+  content:'';position:absolute;left:100%;top:50%;
+  transform:translateY(-50%);
+  border:5px solid transparent;
+  border-left-color:#1a1a1a;
+}
+.wa-float:hover .wa-tooltip{opacity:1;transform:translateX(0);}
+.fsoc-wa:hover{border-color:#25D366 !important;color:#25D366 !important;}
+
+/* ══════════════════════════════════════
+   CHATBOT
+══════════════════════════════════════ */
+.cb-wrap{position:fixed;bottom:100px;right:28px;z-index:9998;display:flex;flex-direction:column;align-items:flex-end;}
+
+/* Toggle button */
+@keyframes cbBtnIn{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:scale(1)}}
+@keyframes cbRingPulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.65);opacity:0}100%{opacity:0}}
+@keyframes cbDotBounce{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-5px)}}
+@keyframes cbBtnGlow{0%,100%{box-shadow:0 6px 22px rgba(255,0,60,.45),0 0 0 0 rgba(255,0,60,.0)}50%{box-shadow:0 6px 32px rgba(255,0,60,.65),0 0 40px 6px rgba(255,0,60,.18)}}
+
+.cb-btn{
+  width:60px;height:60px;border-radius:50%;
+  background:var(--accent);border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  position:relative;flex-shrink:0;
+  animation:cbBtnIn .5s 1.2s cubic-bezier(.22,1,.36,1) both, cbBtnGlow 3s 1.7s ease-in-out infinite;
+  transition:transform .3s;
+}
+.cb-btn:hover{transform:scale(1.12);}
+.cb-btn-ring{
+  position:absolute;inset:0;border-radius:50%;
+  border:2.5px solid rgba(255,0,60,.6);
+  animation:cbRingPulse 2.2s ease-out infinite;
+}
+/* second ring — offset timing */
+.cb-btn::before{
+  content:'';position:absolute;inset:0;border-radius:50%;
+  border:2px solid rgba(255,0,60,.3);
+  animation:cbRingPulse 2.2s 1.1s ease-out infinite;
+}
+.cb-icon{width:28px;height:28px;transition:opacity .25s,transform .25s;position:absolute;}
+.cb-icon-open{opacity:1;transform:scale(1);}
+.cb-icon-close{opacity:0;transform:scale(.5) rotate(-45deg);}
+.cb-btn.cb-active .cb-icon-open{opacity:0;transform:scale(.5) rotate(45deg);}
+.cb-btn.cb-active .cb-icon-close{opacity:1;transform:scale(1) rotate(0deg);}
+
+/* animated dots inside bubble */
+.cb-dot1,.cb-dot2,.cb-dot3{animation:cbDotBounce 1.4s ease-in-out infinite;}
+.cb-dot2{animation-delay:.18s;}
+.cb-dot3{animation-delay:.36s;}
+.cb-btn.cb-active .cb-dot1,
+.cb-btn.cb-active .cb-dot2,
+.cb-btn.cb-active .cb-dot3{animation:none;}
+
+.cb-notif{
+  position:absolute;top:-5px;right:-5px;
+  width:20px;height:20px;border-radius:50%;
+  background:#ff003c;color:#fff;
+  font-size:11px;font-weight:800;
+  display:none;align-items:center;justify-content:center;
+  border:2.5px solid #000000;
+  font-family:'Geist',sans-serif;
+  box-shadow:0 2px 8px rgba(255,59,59,.5);
+  animation:cbBtnIn .3s ease both;
+}
+
+/* Responsive sizes for WhatsApp and Chatbot icons */
+@media (min-width: 1200px) {
+  /* Laptop / large screens */
+  .wa-float{width:48px;height:48px;bottom:28px;right:28px}
+  .wa-icon{width:40px;height:40px}
+  .wa-ring{border-width:2px}
+  .cb-wrap{bottom:80px;right:28px}
+  .cb-btn{width:52px;height:52px}
+  .cb-icon{width:28px;height:28px}
+}
+@media (max-width: 1199px) and (min-width: 601px) {
+  /* Tablet */
+  .wa-float{width:44px;height:44px;bottom:22px;right:22px}
+  .wa-icon{width:36px;height:36px}
+  .wa-ring{border-width:1.8px}
+  .cb-wrap{bottom:70px;right:20px}
+  .cb-btn{width:48px;height:48px}
+  .cb-icon{width:26px;height:26px}
+}
+@media (max-width: 600px) {
+  /* Mobile */
+  .wa-float{width:40px;height:40px;bottom:16px;right:16px}
+  .wa-icon{width:32px;height:32px}
+  .wa-ring{display:none}
+  .wa-tooltip{display:none}
+  .cb-wrap{bottom:80px;right:16px}
+  .cb-btn{width:44px;height:44px}
+  .cb-icon{width:22px;height:22px}
+  .cb-btn-ring{display:none}
+}
+
+/* Chat window */
+@keyframes cbWindowIn{from{opacity:0;transform:translateY(16px) scale(.95)}to{opacity:1;transform:translateY(0) scale(1)}}
+.cb-window{
+  width:340px;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,0,60,.08);
+  margin-bottom:12px;
+  display:none;
+  flex-direction:column;
+}
+.cb-window.cb-open{display:flex;animation:cbWindowIn .35s cubic-bezier(.22,1,.36,1) both;}
+
+/* Header */
+.cb-head{
+  display:flex;align-items:center;gap:12px;
+  padding:14px 16px;
+  background:var(--bg3);
+  border-bottom:1px solid var(--border);
+}
+.cb-head-avatar{flex-shrink:0;border-radius:50%;overflow:visible;}
+
+/* ── Bot icon ── */
+@keyframes botRingPulse{0%{transform:scale(1);opacity:.6}70%{transform:scale(1.55);opacity:0}100%{opacity:0}}
+@keyframes eyeBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(0.1)}}
+@keyframes antennaBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.cb-bot-icon{position:relative;width:44px;height:44px;flex-shrink:0;}
+.cb-bot-ring{
+  position:absolute;inset:-3px;border-radius:50%;
+  border:1.5px solid rgba(255,0,60,.5);
+  animation:botRingPulse 2.5s ease-out infinite;
+  pointer-events:none;
+}
+.cb-eye-l,.cb-eye-r{transform-origin:center;animation:eyeBlink 4s ease-in-out infinite;}
+.cb-eye-r{animation-delay:.08s;}
+.cb-antenna-dot{transform-origin:center bottom;animation:antennaBounce 2s ease-in-out infinite;}
+.cb-head-name{font-size:13px;font-weight:700;color:var(--white);font-family:'Geist',sans-serif;}
+.cb-head-status{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--white3);margin-top:2px;}
+@keyframes statusBlink{0%,100%{opacity:1}50%{opacity:.3}}
+.cb-status-dot{width:7px;height:7px;border-radius:50%;background:#25D366;flex-shrink:0;animation:statusBlink 2s ease-in-out infinite;}
+.cb-close-btn{margin-left:auto;background:none;border:none;cursor:pointer;color:var(--white3);padding:4px;border-radius:6px;display:flex;transition:color .2s,background .2s;}
+.cb-close-btn:hover{color:var(--white);background:var(--bg4);}
+
+/* Messages area */
+.cb-messages{
+  flex:1;overflow-y:auto;
+  padding:16px;
+  display:flex;flex-direction:column;gap:10px;
+  max-height:320px;
+  scrollbar-width:thin;scrollbar-color:var(--border) transparent;
+}
+.cb-messages::-webkit-scrollbar{width:4px;}
+.cb-messages::-webkit-scrollbar-track{background:transparent;}
+.cb-messages::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px;}
+
+/* Message bubbles */
+@keyframes cbMsgIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.cb-msg{display:flex;opacity:0;}
+.cb-msg.cb-msg-in{animation:cbMsgIn .3s ease both;}
+.cb-msg-bot{justify-content:flex-start;}
+.cb-msg-user{justify-content:flex-end;}
+.cb-bubble{
+  max-width:82%;padding:10px 14px;
+  border-radius:14px;font-size:13px;line-height:1.55;
+  font-family:'Geist',sans-serif;
+}
+.cb-msg-bot .cb-bubble{
+  background:var(--bg3);color:var(--white2);
+  border-radius:4px 14px 14px 14px;
+  border:1px solid var(--border);
+}
+.cb-msg-user .cb-bubble{
+  background:var(--accent);color:#000000;font-weight:500;
+  border-radius:14px 14px 4px 14px;
+}
+
+/* Typing indicator */
+@keyframes typingDot{0%,80%,100%{transform:scale(.7);opacity:.4}40%{transform:scale(1);opacity:1}}
+.cb-typing{display:flex;align-items:center;gap:5px;padding:12px 16px;}
+.cb-typing span{width:7px;height:7px;background:var(--accent);border-radius:50%;animation:typingDot 1.2s ease-in-out infinite;}
+.cb-typing span:nth-child(2){animation-delay:.2s;}
+.cb-typing span:nth-child(3){animation-delay:.4s;}
+
+/* Quick reply chips */
+.cb-quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+.cb-qbtn{
+  padding:6px 12px;background:var(--bg4);
+  border:1px solid var(--border);border-radius:100px;
+  font-size:11px;color:var(--accent);cursor:pointer;
+  transition:background .2s,border-color .2s,transform .2s;
+  font-family:'Geist',sans-serif;font-weight:600;
+}
+.cb-qbtn:hover{background:var(--accent-dim);border-color:rgba(255,0,60,.4);transform:translateY(-1px);}
+
+/* Footer / input */
+.cb-footer{
+  display:flex;align-items:center;gap:8px;
+  padding:12px 14px;
+  border-top:1px solid var(--border);
+  background:var(--bg3);
+}
+.cb-input{
+  flex:1;background:var(--bg4);border:1px solid var(--border);
+  color:var(--white);padding:9px 13px;border-radius:10px;
+  font-size:13px;outline:none;font-family:'Geist',sans-serif;
+  transition:border-color .2s;
+}
+.cb-input:focus{border-color:rgba(255,0,60,.4);}
+.cb-input::placeholder{color:var(--white3);}
+.cb-send{
+  width:36px;height:36px;border-radius:10px;
+  background:var(--accent);border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  color:#000000;flex-shrink:0;
+  transition:background .2s,transform .2s;
+}
+.cb-send:hover{background:var(--accent-hover);transform:scale(1.08);}
+
+@media(max-width:500px){
+  .cb-window{width:calc(100vw - 32px);}
+  .cb-wrap{right:16px;bottom:84px;}
+}
 
 /* ── SCROLL TOP ── */
 .scr-top{position:fixed;bottom:28px;right:28px;width:40px;height:40px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);color:var(--white2);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;z-index:500;opacity:0;transform:translateY(10px);transition:all .3s;}
 .scr-top.show{opacity:1;transform:translateY(0);}
-.scr-top:hover{border-color:var(--green);color:var(--green);}
+.scr-top:hover{border-color:var(--accent);color:var(--accent);}
 
 /* ── FALLING STARS ── */
 .fstar-canvas{position:absolute;inset:0;pointer-events:none;z-index:2;}
@@ -621,6 +1230,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 /* ── RESPONSIVE ── */
 @media(max-width:1100px){
   .svc-grid{grid-template-columns:1fr;}.svc-card.wide{grid-column:span 1;}
+  .why-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
   .process-grid{grid-template-columns:repeat(2,1fr);}
   .footer-top{grid-template-columns:1fr 1fr;gap:32px;}
 }
@@ -642,11 +1252,338 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 @media(max-width:600px){
   .process-grid{grid-template-columns:1fr;}
   .benefits-grid{grid-template-columns:1fr;}
+  .services-hero{margin-bottom:72px;}
+  .services-hero .section-h2{font-size:clamp(38px,12vw,56px);}
+  .services-hero .section-desc{font-size:15px;}
+  .svc-grid .svc-card{padding:18px;}
+  .svc-offerings{grid-template-columns:1fr;}
+  .why-block{margin-top:76px;padding-top:60px;}
+  .why-grid{grid-template-columns:1fr;}
   .case-card{width:300px;}
   .form-grid{grid-template-columns:1fr;}
   .footer-top{grid-template-columns:1fr;}
   .hero h1{letter-spacing:-1px;}
   .nav{padding:16px 20px;}
+  .nav-logo{font-size:15px;gap:6px;}
+  .brand-logo{width:72px;height:24px;}
+}
+
+/* ── ABOUT SECTION ── */
+@keyframes accentPulse{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 24px rgba(255,0,60,.35)}}
+@keyframes dotPop{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes timelineIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:translateX(0)}}
+@keyframes stkFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;padding:72px 0 48px;}
+.about-h2{font-size:clamp(28px,3.2vw,42px);font-weight:800;letter-spacing:-1px;line-height:1.12;margin-bottom:20px;}
+.about-accent{color:var(--accent);animation:accentPulse 3s ease-in-out infinite;}
+.about-lead{font-size:16px;color:var(--white);line-height:1.7;margin-bottom:14px;font-weight:500;}
+.about-body{font-size:14px;color:var(--white2);line-height:1.75;margin-bottom:28px;}
+.about-pills{display:flex;flex-direction:column;gap:10px;}
+.about-pill{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;font-size:13px;color:var(--white2);transition:border-color .3s,transform .3s,color .3s;}
+.about-pill:hover{border-color:rgba(255,0,60,.35);color:var(--white);transform:translateX(5px);}
+.ap-icon{font-size:16px;flex-shrink:0;}
+.about-timeline{display:flex;flex-direction:column;gap:0;position:relative;}
+.about-timeline::before{content:'';position:absolute;left:10px;top:10px;bottom:10px;width:2px;background:linear-gradient(to bottom,var(--accent),rgba(255,0,60,.1));border-radius:2px;}
+.atl-item{display:flex;gap:20px;padding-bottom:28px;animation:timelineIn .5s ease both;}
+.atl-item:nth-child(1){animation-delay:.05s;}.atl-item:nth-child(2){animation-delay:.15s;}.atl-item:nth-child(3){animation-delay:.25s;}.atl-item:nth-child(4){animation-delay:.35s;}
+.atl-dot{width:22px;height:22px;border-radius:50%;flex-shrink:0;background:var(--bg3);border:2px solid var(--border);margin-top:3px;z-index:1;transition:border-color .3s,background .3s,box-shadow .3s;}
+.atl-item:hover .atl-dot{border-color:var(--accent);box-shadow:0 0 12px rgba(255,0,60,.35);}
+.atl-dot-active{background:var(--accent)!important;border-color:var(--accent)!important;box-shadow:0 0 14px rgba(255,0,60,.45)!important;}
+.atl-year{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.8px;text-transform:uppercase;margin-bottom:4px;}
+.atl-title{font-size:15px;font-weight:700;color:var(--white);margin-bottom:6px;}
+.atl-desc{font-size:13px;color:var(--white2);line-height:1.65;}
+.about-stack{text-align:center;padding:28px 0 40px;}
+.about-stack-label{font-size:11px;font-weight:700;color:var(--white3);letter-spacing:.8px;text-transform:uppercase;margin-bottom:16px;}
+.about-stack-list{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
+.stk{padding:6px 16px;background:var(--bg2);border:1px solid var(--border);border-radius:100px;font-size:12px;color:var(--white2);transition:border-color .25s,color .25s,transform .25s,box-shadow .25s;cursor:default;}
+.stk:hover{border-color:rgba(255,0,60,.4);color:var(--accent);transform:translateY(-3px);box-shadow:0 6px 18px rgba(255,0,60,.12);}
+.about-divider{height:1px;background:linear-gradient(90deg,transparent,var(--border),rgba(255,0,60,.2),var(--border),transparent);margin-bottom:48px;}
+@media(max-width:900px){.about-wrap{grid-template-columns:1fr;gap:40px;padding:48px 0 32px;}}
+
+/* ══════════════════════════════════
+   TC2 — PROFILE CARD (Mizko style)
+══════════════════════════════════ */
+@keyframes tc2In{from{opacity:0;transform:translateY(28px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes tc2StarSpin{0%,100%{transform:rotate(0deg) scale(1)}50%{transform:rotate(20deg) scale(1.2)}}
+@keyframes tc2RingPop{0%,100%{box-shadow:0 0 0 0 rgba(255,0,60,.5)}60%{box-shadow:0 0 0 10px rgba(255,0,60,0)}}
+@keyframes tc2CirclePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+
+/* override team-grid columns for tc2 cards */
+#teamGrid{grid-template-columns:repeat(3,1fr);gap:24px;}
+@media(max-width:1024px){#teamGrid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){#teamGrid{grid-template-columns:1fr;}}
+
+.tc2{
+  position:relative;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:32px 24px 24px;
+  text-align:center;
+  display:flex;flex-direction:column;align-items:center;gap:0;
+  opacity:0;
+  animation:tc2In .6s cubic-bezier(.22,1,.36,1) both;
+  transition:border-color .4s,transform .4s,box-shadow .4s;
+  overflow:hidden;
+}
+.tc2:nth-child(1){animation-delay:.05s;}
+.tc2:nth-child(2){animation-delay:.13s;}
+.tc2:nth-child(3){animation-delay:.21s;}
+.tc2:nth-child(4){animation-delay:.29s;}
+.tc2:nth-child(5){animation-delay:.37s;}
+.tc2:nth-child(6){animation-delay:.45s;}
+.tc2:nth-child(7){animation-delay:.53s;}
+
+/* subtle top glow */
+.tc2::before{content:'';position:absolute;inset:0;border-radius:24px;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(255,0,60,.07),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none;}
+.tc2:hover::before{opacity:1;}
+
+/* spinning border on hover */
+@property --tc2a{syntax:'<angle>';initial-value:0deg;inherits:false;}
+@keyframes tc2BorderSpin{from{--tc2a:0deg}to{--tc2a:360deg}}
+.tc2::after{content:'';position:absolute;inset:-1px;border-radius:24px;background:conic-gradient(from var(--tc2a,0deg),transparent 55%,rgba(255,0,60,.45) 68%,transparent 80%);opacity:0;transition:opacity .4s;pointer-events:none;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:1px;}
+.tc2:hover::after{opacity:1;animation:tc2BorderSpin 3s linear infinite;}
+.tc2:hover{border-color:rgba(255,0,60,.28);transform:translateY(-6px);box-shadow:0 24px 56px rgba(0,0,0,.4),0 0 0 1px rgba(255,0,60,.1);}
+
+/* star badge */
+.tc2-star{
+  position:absolute;top:16px;right:16px;
+  font-size:18px;color:#f5c518;
+  animation:tc2StarSpin 3s ease-in-out infinite;
+  line-height:1;
+  filter:drop-shadow(0 0 6px rgba(245,197,24,.5));
+}
+
+/* avatar */
+.tc2-avatar-wrap{position:relative;width:110px;height:110px;margin:0 auto 20px;}
+.tc2-avatar-circle{
+  position:absolute;inset:0;border-radius:50%;
+  background:rgba(255,0,60,.12);
+  border:2px solid rgba(255,0,60,.2);
+  animation:tc2CirclePulse 3s ease-in-out infinite;
+  transition:background .4s,border-color .4s;
+}
+.tc2:hover .tc2-avatar-circle{background:rgba(255,0,60,.18);border-color:rgba(255,0,60,.45);}
+.tc2-avatar-img{
+  position:absolute;inset:8px;
+  width:calc(100% - 16px);height:calc(100% - 16px);
+  border-radius:50%;object-fit:cover;
+  border:2px solid var(--bg2);
+  transition:transform .4s;
+  background:var(--bg3);
+}
+.tc2:hover .tc2-avatar-img{transform:scale(1.06);animation:tc2RingPop 1.5s ease-in-out infinite;}
+
+/* name & role */
+.tc2-name{font-size:18px;font-weight:800;color:var(--white);letter-spacing:-.3px;margin-bottom:4px;transition:color .3s;}
+.tc2:hover .tc2-name{color:var(--accent);}
+.tc2-role{font-size:11px;font-weight:600;color:var(--accent);letter-spacing:.6px;text-transform:uppercase;opacity:.85;margin-bottom:16px;}
+
+/* skill chips */
+.tc2-chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-bottom:18px;}
+.tc2-chip{padding:4px 11px;background:var(--bg3);border:1px solid var(--border);border-radius:100px;font-size:11px;color:var(--white2);transition:border-color .25s,color .25s,transform .2s;}
+.tc2:hover .tc2-chip{border-color:rgba(255,0,60,.3);color:var(--accent);}
+.tc2-chip:hover{transform:translateY(-2px);}
+
+/* social icons */
+.tc2-socials{display:flex;gap:10px;justify-content:center;margin-top:auto;padding-top:4px;}
+.tc2-soc{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--bg3);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--white3);text-decoration:none;
+  transition:background .25s,border-color .25s,color .25s,transform .25s;
+}
+.tc2-soc:hover{background:var(--accent-dim);border-color:rgba(255,0,60,.4);color:var(--accent);transform:translateY(-3px) scale(1.1);}
+
+/* ══════════════════════════════════
+   TPC — FULL BLEED PHOTO CARD
+══════════════════════════════════ */
+@keyframes tpcIn{from{opacity:0;transform:translateY(32px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes tpcShimmer{0%{transform:translateX(-100%) skewX(-15deg)}100%{transform:translateX(220%) skewX(-15deg)}}
+
+#teamGrid{grid-template-columns:repeat(4,1fr);gap:20px;}
+@media(max-width:1200px){#teamGrid{grid-template-columns:repeat(3,1fr);}}
+@media(max-width:900px){#teamGrid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:500px){#teamGrid{grid-template-columns:1fr;}}
+
+.tpc{
+  position:relative;
+  border-radius:22px;
+  overflow:hidden;
+  aspect-ratio:3/4;
+  min-height:340px;
+  background:var(--bg3);
+  opacity:0;
+  animation:tpcIn .65s cubic-bezier(.22,1,.36,1) both;
+  transition:transform .4s,box-shadow .4s;
+  cursor:default;
+}
+.tpc:nth-child(1){animation-delay:.04s;}
+.tpc:nth-child(2){animation-delay:.12s;}
+.tpc:nth-child(3){animation-delay:.20s;}
+.tpc:nth-child(4){animation-delay:.28s;}
+.tpc:nth-child(5){animation-delay:.36s;}
+.tpc:nth-child(6){animation-delay:.44s;}
+.tpc:nth-child(7){animation-delay:.52s;}
+.tpc:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 28px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,0,60,.15);}
+
+/* full bleed photo */
+.tpc-bg{
+  position:absolute;inset:0;
+  width:100%;height:100%;
+  object-fit:cover;object-position:top center;
+  display:block;
+  transition:transform .6s ease,filter .6s ease;
+  filter:brightness(.75) saturate(1.1);
+}
+.tpc:hover .tpc-bg{transform:scale(1.07);filter:brightness(.85) saturate(1.2);}
+
+/* gradient overlay — dark at top & bottom, clear in middle */
+.tpc-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(
+    to bottom,
+    rgba(0,0,0,.65) 0%,
+    rgba(0,0,0,.0) 40%,
+    rgba(0,0,0,.0) 55%,
+    rgba(0,0,0,.82) 100%
+  );
+  z-index:1;
+}
+
+/* shimmer on hover */
+.tpc::before{
+  content:'';position:absolute;inset:0;z-index:2;
+  background:linear-gradient(105deg,transparent 30%,rgba(255,0,60,.1) 50%,transparent 70%);
+  transform:translateX(-100%) skewX(-15deg);
+  pointer-events:none;
+}
+.tpc:hover::before{animation:tpcShimmer .7s ease forwards;}
+
+/* name + role — top */
+.tpc-top{
+  position:absolute;top:0;left:0;right:0;
+  padding:20px 18px 0;
+  z-index:3;
+}
+.tpc-name{
+  font-size:18px;font-weight:800;color:#fff;
+  letter-spacing:-.3px;line-height:1.2;
+  margin-bottom:4px;
+  text-shadow:0 2px 8px rgba(0,0,0,.5);
+  transition:color .3s;
+}
+.tpc:hover .tpc-name{color:var(--accent);}
+.tpc-role{
+  font-size:11px;font-weight:600;
+  color:rgba(255,255,255,.75);
+  letter-spacing:.5px;text-transform:uppercase;
+  text-shadow:0 1px 6px rgba(0,0,0,.5);
+}
+
+/* bottom bar — thumb + handle + connect */
+.tpc-bottom{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:14px 14px 16px;
+  z-index:3;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  background:rgba(0,0,0,.18);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  border-top:1px solid rgba(255,255,255,.08);
+  transition:background .3s;
+}
+.tpc:hover .tpc-bottom{background:rgba(0,0,0,.35);}
+.tpc-left{display:flex;align-items:center;gap:9px;min-width:0;}
+.tpc-thumb{
+  width:32px;height:32px;border-radius:50%;
+  object-fit:cover;object-position:top;
+  border:2px solid rgba(255,0,60,.5);
+  flex-shrink:0;background:var(--bg3);
+}
+.tpc-handle{font-size:12px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tpc-time{font-size:10px;color:rgba(255,255,255,.55);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tpc-connect{
+  flex-shrink:0;
+  padding:7px 14px;
+  background:rgba(255,0,60,.15);
+  border:1px solid rgba(255,0,60,.35);
+  border-radius:100px;
+  font-size:12px;font-weight:700;
+  color:var(--accent);
+  text-decoration:none;
+  white-space:nowrap;
+  transition:background .25s,border-color .25s,transform .25s;
+}
+.tpc-connect:hover{background:var(--accent);color:#000000;border-color:var(--accent);transform:scale(1.06);}
+
+/* ══════════════════════════════════
+   TEAM SLIDER
+══════════════════════════════════ */
+.tsl-wrap{
+  position:relative;
+  display:flex;align-items:center;
+  gap:12px;
+}
+/* Track — horizontal scroll snap */
+.tsl-track{
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  scroll-behavior:smooth;
+  padding:8px 4px 16px;
+  flex:1;
+  cursor:grab;
+}
+.tsl-track:active{cursor:grabbing;}
+.tsl-track::-webkit-scrollbar{display:none;}
+
+/* Each card inside slider */
+.tsl-card{
+  flex-shrink:0;
+  width:clamp(240px, 28vw, 300px);
+  scroll-snap-align:start;
+  animation:none !important; /* override old tpcIn, handled by intersection */
+  opacity:1 !important;
+}
+
+/* Arrow buttons */
+.tsl-arrow{
+  flex-shrink:0;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--bg2);border:1px solid var(--border);
+  color:var(--white2);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .2s,border-color .2s,color .2s,transform .2s;
+  z-index:2;
+}
+.tsl-arrow:hover{background:var(--accent);border-color:var(--accent);color:#000000;transform:scale(1.08);}
+.tsl-arrow:disabled{opacity:.3;cursor:default;pointer-events:none;}
+
+/* Dot indicators */
+.tsl-dots{
+  display:flex;justify-content:center;gap:8px;
+  margin-top:20px;
+}
+.tsl-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--border);border:none;cursor:pointer;
+  padding:0;transition:background .3s,transform .3s,width .3s;
+}
+.tsl-dot.active{
+  background:var(--accent);
+  width:24px;border-radius:4px;
+  transform:scale(1);
+}
+
+/* Responsive — hide arrows on small screens (swipe instead) */
+@media(max-width:640px){
+  .tsl-arrow{display:none;}
+  .tsl-card{width:clamp(220px,80vw,280px);}
 }
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -663,15 +1600,14 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
   <a href="#services">Services</a>
   <a href="#process">Process</a>
   <a href="#portfolio">Portfolio</a>
-  <a href="#team">Team</a>
   <a href="#contact">Contact</a>
 </div>
 
 <!-- NAVBAR -->
 <nav class="nav" id="navbar">
-  <a class="nav-logo" href="#home">
-    <div class="nav-logo-dot"></div>
-    SYJIVAN
+  <a class="nav-logo" href="https://syjivantech.in/">
+    <img class="brand-logo" src="ahp-logo.png" alt="AHP TECHNOLOGIES logo">
+    <span style="font-weight:700;">AHP TECHNOLOGIES</span>
   </a>
   <ul class="nav-links">
     <li><a href="#home">Home</a></li>
@@ -679,7 +1615,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
     <li><a href="#services">Services</a></li>
     <li><a href="#process">Process</a></li>
     <li><a href="#portfolio">Work</a></li>
-    <li><a href="#team">Team</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <div class="nav-right">
@@ -696,7 +1631,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="hero-badge"><div class="hero-badge-dot"></div> Est. 2026 · Coimbatore, India</div>
-  <h1>Redefining <span>Technology</span><br>for Generations.</h1>
+  <h1>Redefining <span>Technology</span><br>for Generations</h1>
   <p class="hero-sub">We craft powerful digital solutions — from enterprise CRMs to AI-powered systems and stunning web apps — delivered on time, within budget, with 100% client satisfaction.</p>
   <div class="hero-actions">
     <a href="#contact" class="btn-primary">Get in touch →</a>
@@ -742,81 +1677,133 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 <!-- SERVICES -->
 <section id="services" class="section services-bg">
   <div class="container">
-    <div class="section-header rv">
-      <div class="section-label">Our Services</div>
-      <h2 class="section-h2">IT Solutions That Take Your<br>Business to the <span>Next Level</span></h2>
-      <p class="section-desc">We design, develop, and implement technology solutions that help you work smarter, not harder.</p>
+    <div class="services-hero rv">
+      <div class="section-label">WHAT WE DO</div>
+      <h2 class="section-h2">Transforming Ideas Into<br><span>Digital Excellence.</span></h2>
+      <p class="section-desc">We deliver innovative technology and creative digital solutions that help businesses grow, connect, and succeed in the digital world.</p>
+      <p class="services-hero-note">From custom software development to impactful digital marketing, we turn your vision into powerful digital experiences.</p>
+      <div class="services-actions">
+        <a href="#service-offerings" class="btn-primary">Explore Our Services <span aria-hidden="true">↓</span></a>
+        <a href="#contact" class="btn-secondary">Let's Talk <span aria-hidden="true">→</span></a>
+      </div>
     </div>
+
+    <div class="section-header services-content-heading rv" id="service-offerings">
+      <div class="section-label">OUR SERVICES</div>
+      <h2 class="section-h2">Solutions Designed to Move<br>Your Business <span>Forward.</span></h2>
+      <p class="section-desc">We combine technology, creativity, and strategy to build solutions that make businesses smarter, stronger, and more successful.</p>
+    </div>
+
     <div class="svc-grid">
-      <!-- Web Dev -->
-      <div class="svc-card rv">
+      <article class="svc-card rv">
+        <img class="svc-art" src="web-development.svg" alt="Illustration of a responsive website interface" loading="lazy" decoding="async">
         <div class="svc-top">
-          <div class="svc-tag">Web Development</div>
-          <div class="svc-title">Build Scalable Web Applications</div>
-          <div class="svc-desc">Responsive websites and web apps built with modern frameworks — from startup landing pages to full enterprise portals.</div>
+          <div class="svc-tag">01 / Web Development</div>
+          <div class="svc-title">Build Your Digital Presence.</div>
+          <div class="svc-desc">We create modern, responsive, and high-performance websites that represent your brand and deliver exceptional user experiences.</div>
         </div>
-        <div class="svc-chips">
-          <span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">JavaScript</span><span class="chip">Node.js</span>
+        <div class="svc-offer-heading">What We Offer</div>
+        <ul class="svc-offerings">
+          <li>Business Website Development</li>
+          <li>E-commerce Website Development</li>
+          <li>Custom Web Applications</li>
+          <li>Responsive Website Design</li>
+          <li>Website Maintenance &amp; Support</li>
+          <li>SEO-Friendly Websites</li>
+        </ul>
+        <a href="#contact" class="svc-link">Build Your Website <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="svc-card rv">
+        <img class="svc-art" src="software-development.svg" alt="Illustration of custom business software and analytics" loading="lazy" decoding="async">
+        <div class="svc-top">
+          <div class="svc-tag">02 / Software Development</div>
+          <div class="svc-title">Technology That Works for You.</div>
+          <div class="svc-desc">We develop customized software solutions designed to simplify business operations, improve productivity, and solve real-world challenges.</div>
         </div>
-        <div class="widget">
-          <div class="widget-header"><span class="widget-title">Active Projects</span><span class="w-badge">Live</span></div>
-          <div class="task-item"><div class="task-dot green"></div><span class="task-name">Corporate Website</span><span class="task-time">On track</span></div>
-          <div class="task-item"><div class="task-dot blue"></div><span class="task-name">E-Commerce Portal</span><span class="task-time">In review</span></div>
-          <div class="task-item"><div class="task-dot yellow"></div><span class="task-name">Admin Dashboard</span><span class="task-time">70% done</span></div>
-          <div class="progress-bar" style="margin-top:8px"><div class="progress-fill" style="width:70%"></div></div>
+        <div class="svc-offer-heading">What We Offer</div>
+        <ul class="svc-offerings">
+          <li>Custom Software Development</li>
+          <li>Business Management Systems</li>
+          <li>CRM Development</li>
+          <li>ERP Solutions</li>
+          <li>Database Management</li>
+          <li>API Development &amp; Integration</li>
+        </ul>
+        <a href="#contact" class="svc-link">Develop Your Solution <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="svc-card rv">
+        <img class="svc-art" src="digital-marketing.svg" alt="Illustration of a digital marketing analytics dashboard" loading="lazy" decoding="async">
+        <div class="svc-top">
+          <div class="svc-tag">03 / Digital Marketing</div>
+          <div class="svc-title">Grow Your Brand. Reach More People.</div>
+          <div class="svc-desc">We help businesses build a strong online presence through strategic digital marketing solutions that increase visibility, attract customers, and drive growth.</div>
         </div>
+        <div class="svc-offer-heading">What We Offer</div>
+        <ul class="svc-offerings">
+          <li>Social Media Marketing</li>
+          <li>Search Engine Optimization (SEO)</li>
+          <li>Google Ads &amp; Paid Campaigns</li>
+          <li>Content Marketing</li>
+          <li>Brand Promotion</li>
+          <li>Digital Advertising</li>
+        </ul>
+        <a href="#contact" class="svc-link">Grow Your Business <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="svc-card rv">
+        <img class="svc-art" src="ui-ux-design.svg" alt="Illustration of a UI and UX design workspace" loading="lazy" decoding="async">
+        <div class="svc-top">
+          <div class="svc-tag">04 / UI/UX Designing</div>
+          <div class="svc-title">Design That Creates Experiences.</div>
+          <div class="svc-desc">We design beautiful, user-friendly, and intuitive digital interfaces that combine creativity with functionality to deliver meaningful user experiences.</div>
+        </div>
+        <div class="svc-offer-heading">What We Offer</div>
+        <ul class="svc-offerings">
+          <li>Website UI/UX Design</li>
+          <li>Mobile App UI/UX Design</li>
+          <li>Dashboard Design</li>
+          <li>Wireframing &amp; Prototyping</li>
+          <li>User Experience Research</li>
+          <li>Creative Graphic Design</li>
+        </ul>
+        <a href="#contact" class="svc-link">Design Your Experience <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+
+    <div class="why-block">
+      <div class="section-header rv">
+        <div class="section-label">WHY CHOOSE AHP?</div>
+        <h2 class="section-h2">Why Businesses <span>Choose AHP.</span></h2>
+        <p class="section-desc">Great technology starts with understanding your vision. Our approach combines innovation, quality, and commitment to deliver solutions that make a difference.</p>
       </div>
-      <!-- Backend & AI -->
-      <div class="svc-card rv">
-        <div class="svc-top">
-          <div class="svc-tag">Backend & AI</div>
-          <div class="svc-title">Automate with Python, PHP & AI</div>
-          <div class="svc-desc">Robust APIs, intelligent automation, and AI-powered features that transform how your business operates.</div>
-        </div>
-        <div class="svc-chips">
-          <span class="chip">Python</span><span class="chip">PHP Laravel</span><span class="chip">AI/ML</span><span class="chip">REST API</span>
-        </div>
-        <div class="code-block">
-          <div class="code-line"><span class="ln">1</span><span class="kw">def</span> <span class="fn">ai_process</span>(data):</div>
-          <div class="code-line"><span class="ln">2</span><span class="var">&nbsp;&nbsp;result</span> = model.predict(data)</div>
-          <div class="code-line"><span class="ln">3</span><span class="kw">&nbsp;&nbsp;if</span> result[<span class="str">'confidence'</span>] &gt; <span class="var">0.95</span>:</div>
-          <div class="code-line"><span class="ln">4</span><span class="kw">&nbsp;&nbsp;&nbsp;&nbsp;return</span> automate(result)</div>
-          <div class="code-line"><span class="ln">5</span><span class="cm">&nbsp;&nbsp;# Automation triggered ✓</span></div>
-        </div>
-      </div>
-      <!-- CRM -->
-      <div class="svc-card rv">
-        <div class="svc-top">
-          <div class="svc-tag">CRM Systems</div>
-          <div class="svc-title">Custom CRM Built for Your Team</div>
-          <div class="svc-desc">Manage leads, clients, tasks and revenue in a single dashboard tailored exactly to your workflow.</div>
-        </div>
-        <div class="svc-chips">
-          <span class="chip">Custom CRM</span><span class="chip">Analytics</span><span class="chip">Dashboards</span>
-        </div>
-        <div class="widget">
-          <div class="widget-header"><span class="widget-title">Pipeline Overview</span><span class="w-badge">+12% ↑</span></div>
-          <div class="metric-row"><span class="metric-label">New Leads</span><span class="metric-val">34</span><span class="metric-badge up">+8%</span></div>
-          <div class="metric-row"><span class="metric-label">Deals Closed</span><span class="metric-val">12</span><span class="metric-badge up">+15%</span></div>
-          <div class="metric-row"><span class="metric-label">Follow-ups</span><span class="metric-val">8</span><span class="metric-badge neutral">Due today</span></div>
-        </div>
-      </div>
-      <!-- UI/UX + Video -->
-      <div class="svc-card rv">
-        <div class="svc-top">
-          <div class="svc-tag">Design & Media</div>
-          <div class="svc-title">UI/UX Design & Video Production</div>
-          <div class="svc-desc">Beautiful interfaces designed in Photoshop & Figma, paired with professional video editing for your brand campaigns.</div>
-        </div>
-        <div class="svc-chips">
-          <span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">Premiere Pro</span><span class="chip">Motion</span>
-        </div>
-        <div class="chat-widget">
-          <div class="chat-msg ai">Here's your brand kit — logo, colors, and typefaces ready.</div>
-          <div class="chat-msg user">Looks great! Can you also cut the promo video?</div>
-          <div class="chat-msg ai">On it — will have a draft ready by EOD ✓</div>
-          <div class="chat-input"><input type="text" placeholder="Ask anything about your design..."><div class="chat-send">↑</div></div>
-        </div>
+      <div class="why-grid">
+        <article class="why-card rv">
+          <div class="why-index">01</div>
+          <h3 class="why-title">Creative Innovation</h3>
+          <p class="why-desc">Fresh ideas and modern technology.</p>
+        </article>
+        <article class="why-card rv">
+          <div class="why-index">02</div>
+          <h3 class="why-title">Customized Solutions</h3>
+          <p class="why-desc">Every solution is designed around your business needs.</p>
+        </article>
+        <article class="why-card rv">
+          <div class="why-index">03</div>
+          <h3 class="why-title">Quality Driven</h3>
+          <p class="why-desc">Focused on performance, reliability, and excellence.</p>
+        </article>
+        <article class="why-card rv">
+          <div class="why-index">04</div>
+          <h3 class="why-title">Client First</h3>
+          <p class="why-desc">Your goals are our priority.</p>
+        </article>
+        <article class="why-card rv">
+          <div class="why-index">05</div>
+          <h3 class="why-title">Future Ready</h3>
+          <p class="why-desc">Scalable solutions built for tomorrow.</p>
+        </article>
       </div>
     </div>
   </div>
@@ -825,6 +1812,81 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 <!-- STATS -->
 <div class="stats-section" id="about">
   <div class="container">
+
+    <!-- ── ABOUT CONTENT ── -->
+    <div class="about-wrap rv">
+
+      <!-- Left — Story -->
+      <div class="about-left">
+        <div class="section-label" style="margin-bottom:14px;">About AHP TECHNOLOGIES</div>
+        <h2 class="about-h2">We Build Technology<br>That <span class="about-accent">Actually Works</span></h2>
+        <p class="about-lead">AHP TECHNOLOGIES is a Coimbatore-based IT solutions company founded by a team of passionate developers, designers, and strategists who believe great technology should be accessible to every business — not just the big ones.</p>
+        <p class="about-body">From startups launching their first product to enterprises modernising legacy systems, we deliver end-to-end digital solutions — custom-built, always on time, and crafted with precision.</p>
+
+        <!-- Mission pills -->
+        <div class="about-pills">
+          <div class="about-pill"><span class="ap-icon">🎯</span><span>Mission-driven delivery</span></div>
+          <div class="about-pill"><span class="ap-icon">🔒</span><span>Transparent communication</span></div>
+          <div class="about-pill"><span class="ap-icon">⚡</span><span>Rapid turnaround</span></div>
+          <div class="about-pill"><span class="ap-icon">🌍</span><span>Global-ready solutions</span></div>
+        </div>
+      </div>
+
+      <!-- Right — Timeline -->
+      <div class="about-right">
+        <div class="about-timeline">
+          <div class="atl-item">
+            <div class="atl-dot"></div>
+            <div class="atl-content">
+              <div class="atl-year">2024</div>
+              <div class="atl-title">Founded in Coimbatore</div>
+              <div class="atl-desc">AHP TECHNOLOGIES was born with a vision to deliver enterprise-grade IT solutions to businesses of all sizes.</div>
+            </div>
+          </div>
+          <div class="atl-item">
+            <div class="atl-dot"></div>
+            <div class="atl-content">
+              <div class="atl-year">2025</div>
+              <div class="atl-title">First 10 Clients & CRM Launch</div>
+              <div class="atl-desc">Delivered our flagship Custom CRM product and crossed 10 satisfied clients across Tamil Nadu.</div>
+            </div>
+          </div>
+          <div class="atl-item">
+            <div class="atl-dot"></div>
+            <div class="atl-content">
+              <div class="atl-year">2026</div>
+              <div class="atl-title">AI & Automation Division</div>
+              <div class="atl-desc">Launched our AI integration service — chatbots, ML pipelines and intelligent automation for modern businesses.</div>
+            </div>
+          </div>
+          <div class="atl-item">
+            <div class="atl-dot atl-dot-active"></div>
+            <div class="atl-content">
+              <div class="atl-year">2026 →</div>
+              <div class="atl-title">Scaling Across India</div>
+              <div class="atl-desc">Expanding our footprint with clients in Chennai, Bangalore, and beyond — building the next generation of digital products.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Tech stack bar -->
+    <div class="about-stack rv">
+      <div class="about-stack-label">Our Core Technologies</div>
+      <div class="about-stack-list">
+        <span class="stk">React.js</span><span class="stk">Next.js</span><span class="stk">Python</span>
+        <span class="stk">Node.js</span><span class="stk">PHP Laravel</span><span class="stk">AI / ML</span>
+        <span class="stk">MySQL</span><span class="stk">PostgreSQL</span><span class="stk">Figma</span>
+        <span class="stk">Photoshop</span><span class="stk">Premiere Pro</span><span class="stk">REST API</span>
+      </div>
+    </div>
+
+    <!-- divider -->
+    <div class="about-divider"></div>
+
+    <!-- Stats grid (existing) -->
     <div class="stats-grid">
       <div class="stat-item rv">
         <div class="stat-icon">🚀</div>
@@ -851,6 +1913,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
         <div class="stat-bar"><div class="stat-bar-fill" data-width="60"></div></div>
       </div>
     </div>
+
   </div>
 </div>
 
@@ -859,33 +1922,33 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
   <div class="container">
     <div class="section-header rv">
       <div class="section-label">Our Process</div>
-      <h2 class="section-h2">Our Simple, Smart &<br><span>Scalable Process</span></h2>
-      <p class="section-desc">A clear four-step process that takes your idea from brief to live product with zero guesswork.</p>
+      <h2 class="section-h2">From Idea to <span>Impact.</span></h2>
+      <p class="section-desc">Our simple and effective process ensures every project moves forward with clarity and confidence.</p>
     </div>
     <div class="process-grid">
       <div class="process-step rv">
         <div class="step-num">01</div>
         <span class="step-icon">🔍</span>
-        <div class="step-title">Discovery & Analysis</div>
-        <div class="step-desc">We assess your goals, map out requirements, and propose the best tech stack and timeline for your project.</div>
+        <div class="step-title">Discover</div>
+        <div class="step-desc">We understand your business, goals, challenges, and requirements.</div>
       </div>
       <div class="process-step rv">
         <div class="step-num">02</div>
-        <span class="step-icon">🎨</span>
-        <div class="step-title">Design & Architecture</div>
-        <div class="step-desc">Our designers and architects build wireframes, UI mockups, and a full technical blueprint before a single line of code is written.</div>
+        <span class="step-icon">🧭</span>
+        <div class="step-title">Strategize</div>
+        <div class="step-desc">We create a clear plan and identify the right technologies and solutions.</div>
       </div>
       <div class="process-step rv">
         <div class="step-num">03</div>
-        <span class="step-icon">⚙️</span>
-        <div class="step-title">Development & QA</div>
-        <div class="step-desc">Agile development in focused sprints with continuous testing and client feedback — no surprises at launch.</div>
+        <span class="step-icon">✏️</span>
+        <div class="step-title">Design &amp; Develop</div>
+        <div class="step-desc">Our team transforms ideas into functional, creative, and reliable digital solutions.</div>
       </div>
       <div class="process-step rv">
         <div class="step-num">04</div>
         <span class="step-icon">🚀</span>
         <div class="step-title">Launch & Support</div>
-        <div class="step-desc">We deploy, monitor, and provide ongoing support to ensure your product runs perfectly and scales as you grow.</div>
+        <div class="step-desc">We deliver your project and provide ongoing support to help you grow.</div>
       </div>
     </div>
   </div>
@@ -961,7 +2024,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
   <div class="container">
     <div class="section-header rv">
       <div class="section-label">Benefits</div>
-      <h2 class="section-h2">Why Working With SYJIVAN<br>Gives You an <span>Edge</span></h2>
+      <h2 class="section-h2">Why Working With AHP TECHNOLOGIES<br>Gives You an <span>Edge</span></h2>
       <p class="section-desc">Every project we take on is built to deliver measurable business impact — not just code.</p>
     </div>
     <div class="benefits-grid">
@@ -1011,66 +2074,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
   </div>
 </section>
 
-<!-- TEAM -->
-<section id="team" class="section" style="background:var(--bg);">
-  <div class="container">
-    <div class="section-header rv">
-      <div class="section-label">Our Team</div>
-      <h2 class="section-h2">Meet the <span>Minds</span><br>Behind SYJIVAN</h2>
-      <p class="section-desc">A passionate team of developers, designers, and strategists united by one goal — delivering exceptional work.</p>
-    </div>
-    <div class="team-grid" id="teamGrid">
-
-      <div class="team-card">
-        <div class="team-banner"><div class="team-banner-bg"></div></div>
-        <div class="team-body">
-          <div class="team-avatar">AJ</div>
-          <div class="team-name">Abisake J</div>
-          <div class="team-role">Co-Founder & Managing Director</div>
-          <div class="team-bio">Visionary leader steering SYJIVAN's strategy and client relationships. Ensures every project aligns with your business goals and is delivered with excellence.</div>
-          <div class="team-chips">
-            <span class="team-chip">Leadership</span>
-            <span class="team-chip">Strategy</span>
-            <span class="team-chip">Business Dev</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="team-card">
-        <div class="team-banner"><div class="team-banner-bg"></div></div>
-        <div class="team-body">
-          <div class="team-avatar">AJ</div>
-          <div class="team-name">Abishek J</div>
-          <div class="team-role">Full Stack Developer & Project Manager</div>
-          <div class="team-bio">The technical backbone of SYJIVAN. Architects full-stack solutions in React, Python, and Laravel while managing project delivery and client communication.</div>
-          <div class="team-chips">
-            <span class="team-chip">React</span>
-            <span class="team-chip">Python</span>
-            <span class="team-chip">Laravel</span>
-            <span class="team-chip">PM</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="team-card">
-        <div class="team-banner"><div class="team-banner-bg"></div></div>
-        <div class="team-body">
-          <div class="team-avatar">YI</div>
-          <div class="team-name">Yaswanth IJ</div>
-          <div class="team-role">Support Team Lead</div>
-          <div class="team-bio">The glue between clients and the team. Champions seamless communication, leads post-launch support, and ensures every client feels heard and valued.</div>
-          <div class="team-chips">
-            <span class="team-chip">Client Relations</span>
-            <span class="team-chip">Support</span>
-            <span class="team-chip">Operations</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- TESTIMONIALS -->
 <section class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
   <div class="container">
@@ -1079,9 +2082,9 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
       <h2 class="section-h2">Why Clients Love<br><span>Working With Us</span></h2>
     </div>
     <div class="testi-grid rv">
-      <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"SYJIVAN built our CRM in under 6 weeks. It completely transformed how our sales team operates — we wonder how we managed without it."</div><div class="testi-person"><div class="testi-av">RK</div><div><div class="testi-name">Ramesh Kumar</div><div class="testi-role">CEO, SalesKonnect Pvt Ltd</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"AHP TECHNOLOGIES built our CRM in under 6 weeks. It completely transformed how our sales team operates — we wonder how we managed without it."</div><div class="testi-person"><div class="testi-av">RK</div><div><div class="testi-name">Ramesh Kumar</div><div class="testi-role">CEO, SalesKonnect Pvt Ltd</div></div></div></div>
       <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"The AI chatbot they built for us handles 70% of customer queries automatically. Best ROI we've seen on a tech investment in years."</div><div class="testi-person"><div class="testi-av">PM</div><div><div class="testi-name">Priya Menon</div><div class="testi-role">Operations Head, TechXcel</div></div></div></div>
-      <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"Professional, budget-friendly, and on-time. SYJIVAN delivered a website that exceeded our expectations — our leads doubled in 2 months."</div><div class="testi-person"><div class="testi-av">AV</div><div><div class="testi-name">Arjun Venkat</div><div class="testi-role">Founder, NovaBrands</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><div class="testi-quote">"Professional, budget-friendly, and on-time. AHP TECHNOLOGIES delivered a website that exceeded our expectations — our leads doubled in 2 months."</div><div class="testi-person"><div class="testi-av">AV</div><div><div class="testi-name">Arjun Venkat</div><div class="testi-role">Founder, NovaBrands</div></div></div></div>
     </div>
   </div>
 </section>
@@ -1095,7 +2098,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
     </div>
     <div class="faq-list rv">
       <div class="faq-item open">
-        <button class="faq-q" onclick="toggleFaq(this)">What technologies does SYJIVAN work with?<span class="faq-icon">−</span></button>
+        <button class="faq-q" onclick="toggleFaq(this)">What technologies does AHP TECHNOLOGIES work with?<span class="faq-icon">−</span></button>
         <div class="faq-a">We specialize in React.js, JavaScript, Python, PHP Laravel, AI/ML, MySQL, Figma, Photoshop, and Premiere Pro. Our full-stack capability means we handle everything from the pixel to the database.</div>
       </div>
       <div class="faq-item">
@@ -1121,11 +2124,11 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 <!-- CTA -->
 <div class="cta-section">
   <div class="cta-box rv">
-    <h2 class="cta-h2">Let Us Build Your<br><span style="color:var(--green)">Next Big Thing</span></h2>
-    <p class="cta-desc">From idea to launch — we handle it all. Get in touch today and let's build something your clients will love.</p>
+    <h2 class="cta-h2">Ready to Build<br><span style="color:var(--accent)">Something Amazing?</span></h2>
+    <p class="cta-desc">Your next big idea deserves the right technology and creative direction. Let's work together to turn your vision into reality.</p>
     <div class="cta-actions">
-      <a href="#contact" class="btn-primary">Book a free call →</a>
-      <a href="mailto:syjivanofficial@gmail.com" class="btn-secondary">syjivanofficial@gmail.com</a>
+      <a href="#contact" class="btn-primary">Start Your Project <span aria-hidden="true">→</span></a>
+      <a href="#contact" class="btn-secondary">Contact Us</a>
     </div>
   </div>
 </div>
@@ -1139,8 +2142,30 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
     </div>
     <div class="contact-grid">
       <div class="rv-l">
-        <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">Office</div><div class="ci-val">32F/1, 4th Street, AMS Garden,<br>Nehru Nagar, Press Colony (PO),<br>Coimbatore – 641019</div></div></div>
-        <div class="contact-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-val"><a href="tel:+919894198661">+91 98941 98661</a><br><a href="tel:+919952229843">+91 99522 29843</a></div></div></div>
+        <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">Office</div><div class="ci-val">32F/1 - 4th Street, AMS Garden<br>Shanthimedu, Press Colony (PO)<br>Coimbatore - 641 019</div></div></div>
+
+        <!-- Google Map Card -->
+        <div class="map-card">
+          <div class="map-glow"></div>
+          <div class="map-frame-wrap">
+            <iframe
+              class="map-iframe"
+              src="https://www.google.com/maps?q=Shanthimedu,+Press+Colony,+Coimbatore,+Tamil+Nadu+641019&output=embed"
+              width="100%"
+              height="190"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-overlay-pin">
+              <span class="pin-dot"></span>
+              <span class="pin-ring"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-val"><a href="tel:+919894198661">+91 98941 98661</a><br><a href="tel:+99440 27765">+9199440 27765 </a></div></div></div>
         <div class="contact-item"><div class="ci-icon">✉️</div><div><div class="ci-label">Email</div><div class="ci-val"><a href="mailto:syjivanofficial@gmail.com">syjivanofficial@gmail.com</a></div></div></div>
         <div class="contact-item"><div class="ci-icon">🕐</div><div><div class="ci-label">Hours</div><div class="ci-val">Monday – Saturday<br>9:00 AM – 7:00 PM IST</div></div></div>
       </div>
@@ -1165,7 +2190,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
 <footer>
   <div class="footer-top">
     <div>
-      <div class="footer-brand-name"><div class="nav-logo-dot"></div>SYJIVAN</div>
+      <div class="footer-brand-name"><img class="brand-logo" src="ahp-logo.png" alt="">AHP TECHNOLOGIES</div>
       <p class="footer-brand-desc">Redefining Technology for Generations. We build the digital products that power your business growth.</p>
       <div class="footer-newsletter">
         <input type="email" placeholder="Join our newsletter">
@@ -1173,15 +2198,18 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:64px 48px
       </div>
     </div>
     <div class="footer-col"><h4>Services</h4><ul><li><a href="#services">Web Development</a></li><li><a href="#services">AI Solutions</a></li><li><a href="#services">CRM Systems</a></li><li><a href="#services">UI/UX Design</a></li><li><a href="#services">Video Editing</a></li></ul></div>
-    <div class="footer-col"><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#process">Our Process</a></li><li><a href="#portfolio">Case Studies</a></li><li><a href="#team">Our Team</a></li></ul></div>
-    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:syjivanofficial@gmail.com">Email Us</a></li><li><a href="tel:+919894198661">+91 98941 98661</a></li><li><a href="tel:+919952229843">+91 99522 29843</a></li><li><a href="#contact">Get a Quote</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#process">Our Process</a></li><li><a href="#portfolio">Case Studies</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:syjivanofficial@gmail.com">Email Us</a></li><li><a href="tel:+919894198661">+91 98941 98661</a></li><li><a href="tel:+9199440 27765">+9199440 27765</a></li><li><a href="#contact">Get a Quote</a></li></ul></div>
   </div>
   <div class="footer-bottom">
-    <span class="footer-copy">© 2026 SYJIVAN. All rights reserved. | Coimbatore, India</span>
+    <span class="footer-copy">© 2026 AHP TECHNOLOGIES. All rights reserved. | Coimbatore, India</span>
     <div class="footer-socials">
       <a class="fsoc" href="mailto:syjivanofficial@gmail.com" title="Email">✉</a>
       <a class="fsoc" href="tel:+919894198661" title="Call">📞</a>
       <a class="fsoc" href="#" title="LinkedIn">in</a>
+      <a class="fsoc fsoc-wa" href="https://wa.me/919894198661" target="_blank" rel="noopener" title="WhatsApp">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </a>
     </div>
   </div>
 </footer>
@@ -1411,42 +2439,13 @@ document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(function(el){obs.observe(el
 /* STAGGER */
 document.querySelectorAll('.svc-grid .svc-card,.testi-grid .testi-card,.benefits-grid .benefit,.process-grid .process-step').forEach(function(el,i){el.style.transitionDelay=(i*0.08)+'s';});
 
-/* TEAM CARDS — GSAP */
-if(typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined'){
-  gsap.registerPlugin(ScrollTrigger);
-  gsap.utils.toArray('#teamGrid .team-card').forEach(function(card,i){
-    gsap.to(card,{
-      opacity:1,y:0,
-      duration:0.8,
-      ease:'power3.out',
-      delay:i*0.15,
-      scrollTrigger:{
-        trigger:card,
-        start:'top 88%',
-        toggleActions:'play none none none'
-      }
-    });
-    /* 3D tilt on mousemove */
-    card.addEventListener('mousemove',function(e){
-      var r=card.getBoundingClientRect();
-      var cx=r.left+r.width/2, cy=r.top+r.height/2;
-      var dx=(e.clientX-cx)/(r.width/2);
-      var dy=(e.clientY-cy)/(r.height/2);
-      gsap.to(card,{rotateY:dx*8,rotateX:-dy*6,transformPerspective:800,ease:'power1.out',duration:0.3});
-    });
-    card.addEventListener('mouseleave',function(){
-      gsap.to(card,{rotateY:0,rotateX:0,ease:'elastic.out(1,0.5)',duration:0.8});
-    });
-  });
-}
-
 /* BENEFIT SPOTLIGHT */
 document.querySelectorAll('.benefit').forEach(function(card){
   card.addEventListener('mousemove',function(e){
     var r=card.getBoundingClientRect();
     var x=e.clientX-r.left, y=e.clientY-r.top;
     var spot=card.querySelector('.benefit-spot');
-    if(spot) spot.style.background='radial-gradient(circle 200px at '+x+'px '+y+'px,rgba(181,242,61,.11),transparent 70%)';
+    if(spot) spot.style.background='radial-gradient(circle 200px at '+x+'px '+y+'px,rgba(255,0,60,.11),transparent 70%)';
   });
   card.addEventListener('mouseleave',function(){
     var spot=card.querySelector('.benefit-spot');
@@ -1479,6 +2478,30 @@ if(cs){
   cs.addEventListener('mouseup',function(){isDown=false;});
   cs.addEventListener('mousemove',function(e){if(!isDown)return;e.preventDefault();var x=e.pageX-cs.offsetLeft;cs.scrollLeft=scrollL-(x-startX)*1.5;});
 }
+
+/* CASE CARD — scroll entrance */
+(function(){
+  var cards=document.querySelectorAll('.case-card');
+  if(!cards.length)return;
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('case-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.15,rootMargin:'0px 0px -40px 0px'});
+  cards.forEach(function(c){obs.observe(c);});
+})();
+
+/* CASE CARD — mouse spotlight */
+document.querySelectorAll('.case-card').forEach(function(card){
+  card.addEventListener('mousemove',function(e){
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--cx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--cy',(e.clientY-r.top)+'px');
+  });
+});
 
 /* FAQ */
 window.toggleFaq=function(btn){
@@ -1552,7 +2575,7 @@ document.querySelectorAll('.ptoggle-btn').forEach(function(btn){
     mouse.y=e.clientY-r.top;
   });
 
-  var glColors=['#fff9a0','#ffe566','#ffffff','#b5f23d','#64c8ff','#ffb347','#ff9de2'];
+  var glColors=['#fff9a0','#ffe566','#ffffff','#ff003c','#64c8ff','#ffb347','#ff9de2'];
 
   function spawnGlitter(x,y){
     for(var i=0;i<3;i++){
@@ -1721,6 +2744,211 @@ document.querySelectorAll('.ptoggle-btn').forEach(function(btn){
     requestAnimationFrame(loop);
   })();
 })();
+</script>
+
+
+<!-- WhatsApp Floating Button -->
+<a class="wa-float" href="https://wa.me/919894198661" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span class="wa-ring"></span>
+  <svg class="wa-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="16" cy="16" r="16" fill="#25D366"/>
+    <path d="M23.5 8.5A10.43 10.43 0 0 0 16 5.5C10.2 5.5 5.5 10.2 5.5 16c0 1.85.48 3.65 1.4 5.25L5.5 26.5l5.4-1.4A10.44 10.44 0 0 0 16 26.5c5.8 0 10.5-4.7 10.5-10.5 0-2.8-1.09-5.43-3-7.5zM16 24.7a8.67 8.67 0 0 1-4.4-1.2l-.32-.18-3.2.83.85-3.1-.2-.33A8.68 8.68 0 1 1 16 24.7zm4.76-6.5c-.26-.13-1.54-.76-1.78-.84-.24-.09-.41-.13-.58.13-.17.26-.66.84-.81 1.01-.15.17-.3.19-.56.06-.26-.13-1.1-.4-2.1-1.28-.77-.69-1.3-1.54-1.45-1.8-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.16.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.21-.5-.43-.43-.58-.44h-.5c-.17 0-.45.06-.68.32-.23.26-.9.88-.9 2.14 0 1.26.92 2.48 1.05 2.65.13.17 1.81 2.76 4.38 3.87.61.26 1.09.42 1.46.54.61.19 1.17.16 1.61.1.49-.08 1.54-.63 1.75-1.24.22-.6.22-1.12.15-1.24-.07-.11-.24-.17-.5-.3z" fill="#fff"/>
+  </svg>
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+</a>
+
+<!-- ═══════════════ CHATBOT ═══════════════ -->
+<div class="cb-wrap" id="cbWrap">
+
+  <!-- Toggle Button -->
+  <button class="cb-btn" id="cbBtn" aria-label="Open chat">
+    <span class="cb-btn-ring"></span>
+    <!-- Robot icon (open state) -->
+    <svg class="cb-icon cb-icon-open" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- antenna stem -->
+      <line x1="32" y1="5" x2="32" y2="14" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+      <!-- antenna circle -->
+      <circle cx="32" cy="4" r="4.5" stroke="#000000" stroke-width="3" fill="none"/>
+      <!-- ear left -->
+      <rect x="5" y="22" width="8" height="14" rx="3.5" stroke="#000000" stroke-width="3" fill="none"/>
+      <!-- ear right -->
+      <rect x="51" y="22" width="8" height="14" rx="3.5" stroke="#000000" stroke-width="3" fill="none"/>
+      <!-- head / speech bubble -->
+      <path d="M14 15 C14 11.69 16.69 9 20 9 H44 C47.31 9 50 11.69 50 15 V41 C50 44.31 47.31 47 44 47 H36 L28 56 L26 47 H20 C16.69 47 14 44.31 14 41 Z" stroke="#000000" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <!-- eye left — oval -->
+      <rect x="22" y="22" width="6" height="10" rx="3" fill="#000000"/>
+      <!-- eye right — oval -->
+      <rect x="36" y="22" width="6" height="10" rx="3" fill="#000000"/>
+      <!-- smile -->
+      <path d="M24 38 Q32 44 40 38" stroke="#000000" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </svg>
+    <!-- Close X (close state) -->
+    <svg class="cb-icon cb-icon-close" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18 6L6 18M6 6l12 12" stroke="#000000" stroke-width="2.8" stroke-linecap="round"/>
+    </svg>
+    <span class="cb-notif" id="cbNotif">1</span>
+  </button>
+
+  <!-- Chat Window -->
+  <div class="cb-window" id="cbWindow">
+    <div class="cb-head">
+      <div class="cb-head-avatar">
+        <div class="cb-bot-icon">
+          <svg viewBox="0 0 64 64" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- bg circle -->
+            <circle cx="32" cy="32" r="32" fill="#141414"/>
+            <!-- antenna stem -->
+            <line x1="32" y1="4" x2="32" y2="11" stroke="#ff003c" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- antenna circle -->
+            <circle cx="32" cy="3.5" r="3.5" stroke="#ff003c" stroke-width="2.5" fill="none" class="cb-antenna-dot"/>
+            <!-- ear left -->
+            <rect x="5" y="21" width="7" height="13" rx="3" stroke="#ff003c" stroke-width="2.2" fill="none"/>
+            <!-- ear right -->
+            <rect x="52" y="21" width="7" height="13" rx="3" stroke="#ff003c" stroke-width="2.2" fill="none"/>
+            <!-- head / speech bubble -->
+            <path d="M13 14 C13 10.96 15.46 8.5 18.5 8.5 H45.5 C48.54 8.5 51 10.96 51 14 V40 C51 43.04 48.54 45.5 45.5 45.5 H37 L30 54 L28.5 45.5 H18.5 C15.46 45.5 13 43.04 13 40 Z" stroke="#ff003c" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+            <!-- eye left oval -->
+            <rect x="21.5" y="21" width="6" height="10" rx="3" fill="#ff003c" class="cb-eye-l"/>
+            <!-- eye right oval -->
+            <rect x="36.5" y="21" width="6" height="10" rx="3" fill="#ff003c" class="cb-eye-r"/>
+            <!-- smile -->
+            <path d="M23.5 36.5 Q32 42.5 40.5 36.5" stroke="#ff003c" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span class="cb-bot-ring"></span>
+        </div>
+      </div>
+      <div class="cb-head-info">
+        <div class="cb-head-name">AHP TECHNOLOGIES Assistant</div>
+        <div class="cb-head-status"><span class="cb-status-dot"></span>Online — typically replies instantly</div>
+      </div>
+      <button class="cb-close-btn" id="cbCloseBtn" aria-label="Close chat">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="cb-messages" id="cbMessages">
+      <div class="cb-msg cb-msg-bot">
+        <div class="cb-bubble">👋 Hi! I'm the <strong>AHP TECHNOLOGIES Assistant</strong>. How can I help you today?</div>
+      </div>
+      <div class="cb-quick" id="cbQuick">
+        <button class="cb-qbtn" data-msg="What services do you offer?">Our Services</button>
+        <button class="cb-qbtn" data-msg="How much does it cost?">Pricing</button>
+        <button class="cb-qbtn" data-msg="How can I contact you?">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="cb-footer">
+      <input class="cb-input" id="cbInput" type="text" placeholder="Type a message…" autocomplete="off" maxlength="300"/>
+      <button class="cb-send" id="cbSend" aria-label="Send">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+<!-- ═══════════════ /CHATBOT ═══════════════ -->
+
+<script>
+/* ── CHATBOT LOGIC ── */
+(function(){
+  var btn=document.getElementById('cbBtn');
+  var win=document.getElementById('cbWindow');
+  var msgs=document.getElementById('cbMessages');
+  var input=document.getElementById('cbInput');
+  var sendBtn=document.getElementById('cbSend');
+  var closeBtn=document.getElementById('cbCloseBtn');
+  var notif=document.getElementById('cbNotif');
+  var quick=document.getElementById('cbQuick');
+  var isOpen=false;
+
+  /* knowledge base */
+  var KB=[
+    {k:['service','offer','do','provide','what'],r:'We offer: 🌐 <b>Web Development</b> (React, Next.js, Node.js), 🤖 <b>AI & Automation</b> (Python, ML), 📊 <b>Custom CRM Systems</b>, 🎨 <b>UI/UX Design</b> (Figma, Photoshop), and 🎬 <b>Video Editing & Motion</b>. Which interests you most?'},
+    {k:['price','cost','rate','budget','charge','quote','fee'],r:'Our pricing depends on project scope. A basic website starts around ₹15,000, CRM systems from ₹40,000, and AI integrations vary. 📩 <b>Get a free quote</b> — fill the contact form or reach us at <b>+91 98941 98661</b>.'},
+    {k:['contact','reach','phone','email','call','whatsapp','address','location','office'],r:'You can reach us at:<br>📞 <b>+91 98941 98661</b><br>✉️ <b>syjivanofficial@gmail.com</b><br>📍 32F/1, 4th Street, AMS Garden, Shanthimedu, Coimbatore – 641019<br>🕐 Mon–Sat, 9 AM – 7 PM IST'},
+    {k:['team','founder','who','people','staff','member'],r:'AHP TECHNOLOGIES is built by a passionate team of developers, designers, and AI specialists based in Coimbatore, India. We\'ve delivered 50+ projects and counting! 🚀'},
+    {k:['web','website','react','next','frontend','backend','node','javascript'],r:'We build fast, scalable websites using <b>React.js, Next.js, Node.js</b> and modern frameworks. From landing pages to enterprise portals — we\'ve got you covered. Want to discuss your project?'},
+    {k:['ai','automation','python','ml','machine','chatbot','bot'],r:'We build intelligent <b>AI solutions</b> — chatbots, automation scripts, ML-based tools, and API integrations using Python, Flask, and cloud AI services. Interested? Let\'s talk!'},
+    {k:['crm','dashboard','lead','pipeline','sales'],r:'Our <b>Custom CRM Systems</b> are tailored to your workflow — manage leads, track deals, automate follow-ups, and get real-time analytics. Clients report 60% less manual work!'},
+    {k:['design','ui','ux','figma','photoshop','logo','brand','video','edit'],r:'Our design team creates stunning <b>UI/UX designs</b> in Figma & Photoshop, and our video team handles <b>brand videos, reels, and motion graphics</b>. 🎨🎬'},
+    {k:['time','timeline','long','days','week','deliver','deadline'],r:'Timelines vary by project: simple websites in <b>5–7 days</b>, CRM systems in <b>3–6 weeks</b>, AI integrations in <b>2–4 weeks</b>. We always aim to deliver on time!'},
+    {k:['portfolio','case','project','work','done','example','client'],r:'We\'ve built CRM systems, AI chatbots, e-commerce platforms, and brand websites. Check out our <b>Case Studies section</b> on this page for real results. 📊'},
+    {k:['hello','hi','hey','good','morning','evening','hii'],r:'Hello there! 👋 Great to hear from you. I\'m here to help you learn about AHP TECHNOLOGIES\'s services. What would you like to know?'},
+    {k:['thank','thanks','ok','okay','great','perfect','awesome'],r:'You\'re welcome! 😊 Is there anything else I can help you with? Feel free to ask anytime.'},
+    {k:['bye','goodbye','see you','later','exit','close'],r:'Goodbye! 👋 Feel free to come back anytime. You can also reach us on WhatsApp at <b>+91 98941 98661</b>. Have a great day!'},
+  ];
+
+  function getBotReply(text){
+    var t=text.toLowerCase();
+    for(var i=0;i<KB.length;i++){
+      for(var j=0;j<KB[i].k.length;j++){
+        if(t.indexOf(KB[i].k[j])!==-1) return KB[i].r;
+      }
+    }
+    return "That's a great question! For detailed assistance, please contact us directly:<br>📞 <b>+91 98941 98661</b><br>✉️ <b>syjivanofficial@gmail.com</b><br>Or fill in the <b>contact form</b> on this page. We'll respond within 24 hours! 😊";
+  }
+
+  function addMsg(html,side){
+    var d=document.createElement('div');
+    d.className='cb-msg cb-msg-'+side;
+    d.innerHTML='<div class="cb-bubble">'+html+'</div>';
+    msgs.appendChild(d);
+    setTimeout(function(){d.classList.add('cb-msg-in');},10);
+    msgs.scrollTop=msgs.scrollHeight;
+  }
+
+  function showTyping(){
+    var t=document.createElement('div');
+    t.className='cb-msg cb-msg-bot cb-typing-wrap';
+    t.id='cbTyping';
+    t.innerHTML='<div class="cb-bubble cb-typing"><span></span><span></span><span></span></div>';
+    msgs.appendChild(t);
+    setTimeout(function(){t.classList.add('cb-msg-in');},10);
+    msgs.scrollTop=msgs.scrollHeight;
+    return t;
+  }
+
+  function sendMessage(text){
+    text=text.trim();
+    if(!text) return;
+    /* hide quick replies after first message */
+    if(quick) quick.style.display='none';
+    addMsg(text,'user');
+    input.value='';
+    var typing=showTyping();
+    var delay=700+Math.random()*600;
+    setTimeout(function(){
+      typing.remove();
+      addMsg(getBotReply(text),'bot');
+    },delay);
+  }
+
+  function toggleChat(){
+    isOpen=!isOpen;
+    win.classList.toggle('cb-open',isOpen);
+    btn.classList.toggle('cb-active',isOpen);
+    if(isOpen){
+      notif.style.display='none';
+      input.focus();
+    }
+  }
+
+  btn.addEventListener('click',toggleChat);
+  closeBtn.addEventListener('click',function(){isOpen=true;toggleChat();});
+  sendBtn.addEventListener('click',function(){sendMessage(input.value);});
+  input.addEventListener('keydown',function(e){if(e.key==='Enter')sendMessage(input.value);});
+
+  /* quick reply buttons */
+  msgs.addEventListener('click',function(e){
+    var qb=e.target.closest('.cb-qbtn');
+    if(qb) sendMessage(qb.getAttribute('data-msg'));
+  });
+
+  /* show notification badge after 3s */
+  setTimeout(function(){
+    if(!isOpen){ notif.style.display='flex'; }
+  },3000);
+})();
+
 </script>
 </body>
 </html>

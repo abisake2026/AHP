@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title">
+  <title id="title">Responsive website design illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#181818"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff003c" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ff003c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" rx="18" fill="url(#bg)"/>
+  <circle cx="518" cy="58" r="130" fill="url(#glow)"/>
+  <rect x="76" y="38" width="488" height="224" rx="12" fill="#090909" stroke="#424242"/>
+  <path d="M88 38h464a12 12 0 0 1 12 12v18H76V50a12 12 0 0 1 12-12Z" fill="#202020"/>
+  <circle cx="96" cy="53" r="4" fill="#ff003c"/>
+  <circle cx="111" cy="53" r="4" fill="#666"/>
+  <circle cx="126" cy="53" r="4" fill="#666"/>
+  <rect x="190" y="47" width="214" height="12" rx="6" fill="#111"/>
+  <rect x="96" y="84" width="122" height="164" rx="5" fill="#151515"/>
+  <rect x="110" y="99" width="63" height="8" rx="4" fill="#ff003c"/>
+  <rect x="110" y="119" width="88" height="6" rx="3" fill="#4a4a4a"/>
+  <rect x="110" y="137" width="72" height="6" rx="3" fill="#353535"/>
+  <rect x="110" y="168" width="94" height="55" rx="5" fill="#202020"/>
+  <path d="M110 211h94" stroke="#ff003c" stroke-width="2"/>
+  <rect x="238" y="91" width="186" height="11" rx="5.5" fill="#e1e1e1"/>
+  <rect x="238" y="113" width="121" height="7" rx="3.5" fill="#777"/>
+  <rect x="238" y="129" width="154" height="7" rx="3.5" fill="#4c4c4c"/>
+  <rect x="238" y="154" width="86" height="28" rx="6" fill="#ff003c"/>
+  <rect x="333" y="154" width="86" height="28" rx="6" fill="#202020" stroke="#454545"/>
+  <rect x="238" y="199" width="92" height="42" rx="6" fill="#191919" stroke="#303030"/>
+  <rect x="340" y="199" width="92" height="42" rx="6" fill="#191919" stroke="#303030"/>
+  <rect x="442" y="199" width="92" height="42" rx="6" fill="#191919" stroke="#303030"/>
+  <rect x="250" y="211" width="42" height="5" rx="2.5" fill="#777"/>
+  <rect x="352" y="211" width="42" height="5" rx="2.5" fill="#777"/>
+  <rect x="454" y="211" width="42" height="5" rx="2.5" fill="#777"/>
+</svg>

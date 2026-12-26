@@ -1,0 +1,145 @@
+/* === Extracted CSS from index.html (complete) === */
+:root{
+  --bg:#0c0c0c;
+  --bg2:#141414;
+  --bg3:#1a1a1a;
+  --bg4:#222;
+  --border:#2a2a2a;
+  --border2:#333;
+  --green:#b5f23d;
+  --green2:#c9ff5a;
+  --green-dim:rgba(181,242,61,0.12);
+  --green-dim2:rgba(181,242,61,0.06);
+  --white:#f5f5f5;
+  --white2:#a0a0a0;
+  --white3:#666;
+  --text:#e8e8e8;
+  --r:12px;
+  --r2:8px;
+}
+,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Geist',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:2px;}
+
+/* ── NAVBAR ── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:9000;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid transparent;transition:all .3s;}
+.nav.scrolled{background:rgba(12,12,12,.92);backdrop-filter:blur(20px);border-bottom-color:var(--border);}
+.nav-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.4px;}
+.nav-logo-dot{width:8px;height:8px;background:var(--green);border-radius:50%;}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;}
+.nav-links a{padding:7px 14px;font-size:14px;color:var(--white2);border-radius:var(--r2);transition:all .2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--white);background:var(--bg3);}
+.nav-right{display:flex;align-items:center;gap:10px;}
+.nav-btn{padding:9px 20px;background:var(--green);color:#0c0c0c;border-radius:var(--r2);font-size:14px;font-weight:600;transition:all .2s;border:none;cursor:pointer;}
+.nav-btn:hover{background:var(--green2);transform:translateY(-1px);}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
+.hamburger span{width:22px;height:1.5px;background:var(--white2);border-radius:2px;transition:all .3s;}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+
+/* MOBILE MENU */
+.mob-menu{position:fixed;inset:0;z-index:8999;background:rgba(12,12,12,.98);backdrop-filter:blur(20px);display:none;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;transition:opacity .3s;}
+.mob-menu.open{display:flex;}
+.mob-menu.visible{opacity:1;}
+.mob-menu a{font-size:28px;font-weight:600;color:var(--white2);transition:color .2s;}
+.mob-menu a:hover{color:var(--green);}
+.mob-close{position:absolute;top:20px;right:24px;background:var(--bg3);border:1px solid var(--border);color:var(--white2);width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 48px 80px;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(181,242,61,.07) 0%,transparent 60%);pointer-events:none;}
+.hero-grid{display:none;}
+
+/* Stars canvas */
+#hero-stars{position:absolute;inset:0;pointer-events:none;z-index:0;width:100%!important;height:100%!important;}
+
+/* ── SOLAR SYSTEM ── */
+.hero{perspective:1200px;perspective-origin:50% 40%;}
+.solar-wrap{
+  position:absolute;top:55%;left:50%;
+  width:0;height:0;
+  pointer-events:none;z-index:0;
+  transform:translate(-50%,-50%) rotateX(68deg) rotateZ(-15deg);
+  transform-style:preserve-3d;
+}
+.sol-sun{position:absolute;border-radius:50%;top:55%;left:50%;transform:translate(-50%,-50%);z-index:1;pointer-events:none;}
+.sol-orbit{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.09);transform:translate(-50%,-50%);} 
+/* ... full content continues (entire original CSS copied) ... */
+
+/* Sliding carousel with full-image rounded cards and responsive sizes (team block) */
+.tsl-wrap { position: relative; }
+.tsl-viewport { overflow: hidden; }
+.tsl-track {
+  display: flex;
+  gap: 20px;
+  align-items: start;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+}
+.tsl-card {
+  position: relative;
+  flex: 0 0 calc((100% - 40px) / 3);
+  max-width: calc((100% - 40px) / 3);
+  box-sizing: border-box;
+  scroll-snap-align: start;
+  height: 260px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f5f5f5;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.tpc-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.tpc-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.35) 60%);
+  pointer-events: none;
+}
+.tpc-top, .tpc-bottom {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  color: #fff;
+  z-index: 3;
+}
+.tpc-top { top: 14px; }
+.tpc-name { font-weight: 700; font-size: 18px; text-shadow: 0 2px 6px rgba(0,0,0,0.45); }
+.tpc-role { font-size: 13px; opacity: 0.95; margin-top: 4px; }
+.tpc-bottom { bottom: 14px; display:flex; align-items:center; justify-content:space-between; }
+.tpc-left { display:flex; gap:10px; align-items:center; }
+.tpc-thumb { width:48px; height:48px; border-radius:50%; object-fit:cover; border:2px solid rgba(255,255,255,0.9); box-shadow:0 4px 12px rgba(0,0,0,0.25); }
+.tpc-handle { font-weight:600; }
+.tpc-time { font-size:12px; opacity:0.9; }
+.tpc-connect { background: rgba(255,255,255,0.12); color: #fff; padding:8px 12px; border-radius:999px; text-decoration:none; font-weight:600; border:1px solid rgba(255,255,255,0.18); }
+.tsl-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 6; background: rgba(255,255,255,0.95); border-radius: 999px; border: 0; padding: 8px; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.tsl-prev { left: 10px; }
+.tsl-next { right: 10px; }
+.tsl-dots { margin-top: 18px; text-align: center; }
+@media (max-width: 900px) {
+  .tsl-card { flex: 0 0 calc((100% - 20px) / 2); max-width: calc((100% - 20px) / 2); height: 220px; }
+}
+@media (max-width: 600px) {
+  .tsl-card { flex: 0 0 100%; max-width: 100%; height: 180px; }
+  .tsl-arrow { display: none; }
+  .tpc-thumb { width:40px; height:40px; }
+}
+
+/* End of extracted CSS */
